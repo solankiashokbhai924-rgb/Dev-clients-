@@ -17,6 +17,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      pages_enabled: ${{ steps.pages.outputs.enabled }}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
 
@@ -42,6 +44,23 @@ jobs:
         env:
           CHROMIUM_PATH: /opt/google/chrome/chrome
 
+      - name: Check whether GitHub Pages is enabled
+        id: pages
+        run: |
+          code=$(curl -s -o /dev/null -w "%{http_code}" \
+            -H "Authorization: Bearer $GITHUB_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/pages")
+          echo "Pages API status: $code"
+          if [ "$code" = "404" ]; then
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "GitHub Pages is not enabled yet. Enable it in Settings -> Pages -> Source: GitHub Actions." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          fi
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
         with:
@@ -65,6 +84,11 @@ jobs:
 
   deploy:
     needs: build
+    # The Pages site has to be enabled once by a repository admin
+    # (Settings -> Pages -> Source: GitHub Actions). Until then the gh-pages
+    # branch above is still updated and the deploy job is skipped instead of
+    # failing the workflow.
+    if: needs.build.outputs.pages_enabled != 'false'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
