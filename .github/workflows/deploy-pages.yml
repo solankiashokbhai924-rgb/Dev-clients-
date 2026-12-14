@@ -31,11 +31,16 @@ jobs:
       - name: Build static site
         run: npm run build
 
-      - name: Unit, integration and e2e tests
-        run: |
-          node --test test/unit/*.test.mjs
-          node --test test/integration/*.test.mjs
-          node --test test/e2e/*.test.mjs
+      - name: Unit tests
+        run: node --test test/unit/*.test.mjs
+
+      - name: Integration tests
+        run: node --test test/integration/*.test.mjs
+
+      - name: E2E tests (headless Chrome)
+        run: node --test test/e2e/*.test.mjs
+        env:
+          CHROMIUM_PATH: /opt/google/chrome/chrome
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1

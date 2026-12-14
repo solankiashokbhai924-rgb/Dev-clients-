@@ -29,14 +29,16 @@ export function findBrowser() {
 }
 
 export function launchArgs(extra = []) {
+  // The --no-zygote / --single-process pair is only needed for the stripped
+  // @sparticuz/chromium build; full Chrome on CI/GitHub runners is more stable
+  // with the normal multi-process model.
+  const minimal = process.env.CHROMIUM_MINIMAL_ARGS === '1';
   return [
     '--no-sandbox',
     '--disable-setuid-sandbox',
     '--disable-gpu',
     '--disable-dev-shm-usage',
-    '--headless=new',
-    '--no-zygote',
-    '--single-process',
+    ...(minimal ? ['--no-zygote', '--single-process'] : []),
     '--disable-features=VizDisplayCompositor',
     '--font-render-hinting=none',
     ...extra
@@ -51,9 +53,12 @@ export async function launchBrowser({ width = 1440, height = 900, executablePath
     err.code = 'NO_BROWSER';
     throw err;
   }
+  // 'shell' pairs with the stripped binary (it emits plain --headless); full
+  // Chrome wants the normal headless mode.
+  const minimal = process.env.CHROMIUM_MINIMAL_ARGS === '1';
   const browser = await puppeteer.launch({
     executablePath: exe,
-    headless: 'shell',
+    headless: minimal ? 'shell' : true,
     args: launchArgs(),
     defaultViewport: { width, height, deviceScaleFactor: 1 }
   });
