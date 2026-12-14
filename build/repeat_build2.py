@@ -115,23 +115,23 @@ FIGMAP = {
  ("3","gear_train_cmp"):["reverted_vs_compound"], ("3","slip"):["belt_open"],
  ("3","governor"):["watt_governor"], ("3","vib_cause"):["vib_long_trans"],
  ("3","trammel"):["trammel"], ("3","brake_vs_dyn"):["prony_brake"],
- ("3","cam_terms"):["c_p1a"], ("3","brake_types"):["brake_block"],
+ ("3","cam_terms"):["c_p1a"], ("3","brake_types"):["brake_block","brake_internal","brake_band"],
  ("3","cam_function"):["disp_uv"], ("3","pt_class"):["constrained_types"],
  ("3","balancing_need"):["balance_polygon"], ("3","oldham"):["oldham"],
  ("3","gear_class"):["gear_compound6"], ("3","inv_sscm"):["slider_crank"],
  ("3","beam_engine"):["beam_engine"], ("3","scotch"):["scotch_yoke"],
  ("3","clutch_types"):["clutch_multi"], ("3","radial_cam"):["c_p1a"],
  ("3","up_uw"):["collar_bearing"], ("3","dscm"):["double_slider"],
- ("3","pair_class"):["constrained_types"], ("3","thrust"):["pivot_flat"],
+ ("3","pair_class"):["constrained_types"], ("3","thrust"):["collar_bearing","pivot_flat"],
  ("3","drive_sel"):["stepped_pulley"], ("3","belt_vr"):["belt_open"],
  ("3","vib_class"):["vib_types"], ("3","diff_band"):["brake_diff_band"],
  ("3","follower_motion"):["disp_shm"],
  ("4","clutch_single"):["clutch_single"], ("4","vib_types"):["vib_types"],
  ("4","quick_return"):["quick_return"], ("4","bal_same_plane"):["balance_polygon"],
  ("4","cone_clutch"):["clutch_cone"], ("4","epicyclic"):["epicyclic"],
- ("4","flywheel_num"):["flywheel_rim"], ("4","gear_adv"):["gear_simple"],
+ ("4","flywheel_num"):["flywheel_rim"], ("4","gear_adv"):["gear_simple","chain_drive"],
  ("4","inv_fourbar"):["fourbar_vel"], ("4","rope_brake"):["rope_brake"],
- ("4","thrust"):["pivot_conical"], ("4","tmd_4s"):["tmd_steam"],
+ ("4","thrust"):["pivot_flat","pivot_conical"], ("4","tmd_4s"):["tmd_steam"],
  ("4","bal_two_plane"):["two_plane"], ("4","brake_vs_dyn"):["prony_brake"],
  ("4","diff_band"):["brake_diff_band"], ("4","governor_cf"):["hartnell_governor"],
  ("4","pair_class"):["constrained_types"], ("4","static_dynamic_bal"):["balance_polygon"],
@@ -155,6 +155,11 @@ FIGMAP = {
  ("7","rope_brake"):["rope_brake"], ("7","pulley_drive"):["stepped_pulley"],
  ("7","gear_train_types"):["gtrain_s26b"], ("7","sscm_vel"):["vel_slider_crank"],
  ("7","kin_pair_class"):["constrained_types"],
+ ("3","friction"):["friction_block"],
+ ("4","chain_adv"):["chain_drive"], ("3","chain_adv"):["chain_drive"],
+ ("4","strut_machine"):["structure_vs_machine"], ("4","dyn_class"):["dyn_class_tree"],
+ ("7","fly_vs_gov"):["fly_vs_gov"], ("4","fly_vs_gov"):["fly_vs_gov"],
+ ("7","chain_adv"):["chain_drive"], ("3","machine_structure"):["structure_vs_machine"],
 }
 
 FNAME = {
@@ -208,6 +213,11 @@ FNAME = {
  "vel_slider_crank":"slider-crank velocity diagram",
  "epicyclic":"epicyclic gear train",
  "klein":"Klein's construction",
+ "chain_drive":"roller chain drive",
+ "friction_block":"friction forces on a block",
+ "structure_vs_machine":"structure vs machine",
+ "dyn_class_tree":"classification of dynamometers",
+ "fly_vs_gov":"flywheel vs governor",
 }
 GUFIG = {
  "constrained_types":"કાઇનેમેટિક પેર તથા કન્સ્ટ્રેઇન્ડ મોશન",
@@ -259,22 +269,30 @@ GUFIG = {
  "reverted_vs_compound":"રિવર્ટેડ / કમ્પાઉન્ડ ગિયર ટ્રેન",
  "gtrain_s23":"ગિયર ટ્રેન",
  "gtrain_s26b":"એપિસાયક્લિક ગિયર ટ્રેન",
+ "chain_drive":"ચેઇન ડ્રાઇવ",
+ "friction_block":"ઘર્ષણ (friction) — બ્લોક પર લાગતાં બળો",
+ "structure_vs_machine":"સ્ટ્રક્ચર vs મશીન",
+ "dyn_class_tree":"ડાયનામોમીટરનું વર્ગીકરણ",
+ "fly_vs_gov":"ફ્લાયવ્હીલ vs ગવર્નર",
 }
 
 _shown_figs = set()
 
-def figure_block(m, topic):
-    keys = [k for k in FIGMAP.get((str(m), topic), []) if k not in _shown_figs]
-    if not keys:
+def figure_block(m, topic, rep=False):
+    keys = FIGMAP.get((str(m), topic), [])
+    fresh = [k for k in keys if k not in _shown_figs]
+    if not fresh and not rep:
         return ""
+    keys = fresh if fresh else keys          # repeat-question card: show the figure again
+    shown_again = not fresh
     out = ['<div class="figwrap">']
     for k in keys:
         svg_txt = BF.FIGS.get(k)
         if not svg_txt:
             continue
         _shown_figs.add(k)
-        out.append('<figure class="fig">%s<figcaption>આકૃતિ %d — %s <span class="en">(%s)</span></figcaption></figure>'
-                   % (svg_txt, len(out), GUFIG.get(k, ""), FNAME.get(k, k)))
+        out.append('<figure class="fig">%s<figcaption>આકૃતિ %d%s — %s <span class="en">(%s)</span></figcaption></figure>'
+                   % (svg_txt, len(out), " (ફરી)" if shown_again else "", GUFIG.get(k, ""), FNAME.get(k, k)))
     out.append('</div>')
     return "".join(out)
 
@@ -360,7 +378,7 @@ for m in (3, 4, 7):
         else:
             shown[topic] = g["rank"]
         w('<div class="ans"><span class="lbl">જવાબ</span>' + ans + '</div>')
-        w(figure_block(m, topic))
+        w(figure_block(m, topic, rep=(g["count"] > 1)))
         w('<a class="top" href="#sec%d">↑ વિભાગની શરૂઆતે</a></div>' % m)
 
 w('<div class="card"><h2>ચકાસણી</h2><table>'

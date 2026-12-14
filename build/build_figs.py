@@ -49,6 +49,11 @@ for k, (segs, h, rb, kw, note) in cams.items():
 # displacement diagrams (theory)
 FIGS["flywheel_rim"] = EX.flywheel_rim()
 FIGS["cam_types"] = EX.cam_types()
+FIGS["chain_drive"] = EX.chain_drive()
+FIGS["friction_block"] = EX.friction_block()
+FIGS["structure_vs_machine"] = EX.structure_vs_machine()
+FIGS["dyn_class_tree"] = EX.dyn_class_tree()
+FIGS["fly_vs_gov"] = EX.fly_vs_gov()
 
 FIGS["disp_shm"]  = F.disp_diagram([(180, 'shm'), (180, 'dwell')], 40, "S.H.M. — sinusoidal displacement")
 FIGS["disp_uv"]   = F.disp_diagram([(180, 'uv'), (180, 'dwell')], 40, "Uniform velocity")
