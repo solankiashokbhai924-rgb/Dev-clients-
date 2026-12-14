@@ -1,6 +1,8 @@
 import os, json, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import figlib as F
+import camfig2 as CF
+import figextra as EX
 import figmech as M
 import figdrive as D
 import figdev as V
@@ -40,11 +42,14 @@ cams = {
 }
 
 for k, (segs, h, rb, kw, note) in cams.items():
-    roller = kw.get("roller", 0); flat = kw.get("flat", 0)
-    FIGS[k] = F.cam_figure(segs, h, rb, roller=roller, flat=flat,
-                           offset=kw.get("offset", 0), cw=kw.get("cw", True), note=note)
+    # v2 construction: verified profile geometry (knife-edge / roller / flat face, with offset)
+    FIGS[k] = CF.cam_figure(segs, h, rb, roller=kw.get("roller", 0), flat=kw.get("flat", 0),
+                            offset=kw.get("offset", 0), cw=kw.get("cw", True), note=note)
 
 # displacement diagrams (theory)
+FIGS["flywheel_rim"] = EX.flywheel_rim()
+FIGS["cam_types"] = EX.cam_types()
+
 FIGS["disp_shm"]  = F.disp_diagram([(180, 'shm'), (180, 'dwell')], 40, "S.H.M. — sinusoidal displacement")
 FIGS["disp_uv"]   = F.disp_diagram([(180, 'uv'), (180, 'dwell')], 40, "Uniform velocity")
 FIGS["disp_uarm"] = F.disp_diagram([(180, 'uarm'), (180, 'dwell')], 40, "Uniform acceleration & retardation")

@@ -66,7 +66,7 @@ def clutch_single():
     # flywheel
     b.append(P([(120, 66), (150, 66), (150, 204), (120, 204)], 1.8, close=True))
     b.append(Hatch(126, 70, 144, 76, 6))
-    b.append(T(135, 54, "flywheel (driving member)", 8.5, INK2))
+    b.append(T(96, 60, "flywheel (driving member)", 8.5, INK2))
     # friction plate
     b.append(P([(190, 74), (204, 74), (204, 196), (190, 196)], 1.8, close=True, fill="#fdeee4"))
     b.append(T(197, 218, "friction plate", 8, RED))
@@ -85,9 +85,10 @@ def clutch_single():
     b.append(T(390, 124, "driven shaft", 8.5, INK2))
     b.append(T(60, 124, "driving shaft", 8.5, INK2))
     # R1 R2 dims
-    b.append(L(140, 236, 214, 236, 0.9, RED))
-    b.append(L(140, 230, 140, 242, 0.8, RED)); b.append(L(214, 230, 214, 242, 0.8, RED))
-    b.append(T(177, 252, "r1 , r2", 9, RED))
+    # r1 = outer radius, r2 = inner radius of the friction lining (vertical dimensions)
+    b.append(Arrow(184, 135, 184, 74, 0.9, RED)); b.append(T(180, 98, "r1", 9, RED, anchor="end"))
+    b.append(Arrow(184, 135, 184, 116, 0.9, RED)); b.append(T(180, 128, "r2", 9, RED, anchor="end"))
+    b.append(L(184, 135, 204, 135, 0.8, RED, dash="3,2"))
     b.append(T(W/2, 22, "Single plate clutch (with notation)", 9.5, INK2, italic=True))
     b.append(T(W/2, 40, "uniform pressure : T = (2/3) μW (r1³−r2³)/(r1²−r2²)      uniform wear : T = ½ μW (r1+r2)", 8.5, INK2, italic=True))
     return svg(W, H, "".join(b))
@@ -242,7 +243,7 @@ def brake_internal():
     b.append(T(c[0], c[1] + 78, "cam / expander", 8.5, RED))
     b.append(pivot(c[0] - 70, c[1] + 24, 3))
     b.append(T(c[0] - 84, c[1] + 20, "pivot", 8.5, INK2, anchor="end"))
-    b.append(T(c[0] + 30, c[1] - 96, "drum", 9, INK2))
+    b.append(T(c[0] + 62, c[1] - 58, "drum", 9, INK2))
     b.append(T(W/2, 22, "Internal expanding shoe brake", 9.5, INK2, italic=True))
     b.append(T(W/2, 224, "shoes press the drum from inside → self-energizing effect", 9, INK2, italic=True))
     b.append(T(W/2, 242, "T$_B$ = μ·N·r (per shoe)", 9.5, INK, italic=True))

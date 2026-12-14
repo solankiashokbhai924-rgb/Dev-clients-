@@ -94,10 +94,190 @@ h2.sec{margin:34px 0 6px;font-size:1.25rem;color:#fff;background:linear-gradient
 .lbl{display:inline-block;background:var(--acc);color:#fff;border-radius:6px;padding:1px 9px;font-size:.79rem;margin-right:6px}
 .dup{font-size:.85rem;color:#8a5a00;background:#fffaf0;border-radius:6px;padding:3px 8px;display:inline-block;margin:4px 0}
 .ans{margin-top:9px}
+.figwrap{display:flex;flex-wrap:wrap;gap:14px;margin:14px 0 6px;justify-content:center}
+.fig{margin:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 10px 4px;max-width:470px}
+.fig svg{max-width:100%;height:auto;display:block}
+.fig figcaption{font-size:.82rem;color:var(--mut);text-align:center;margin:4px 0 6px}
+.fig figcaption .en{opacity:.8}
 .printbtn{position:fixed;right:18px;bottom:18px;background:var(--acc2);color:#fff;border:0;border-radius:999px;padding:12px 18px;font-size:.95rem;cursor:pointer;box-shadow:0 6px 18px rgba(15,76,129,.3)}
 a.top{display:inline-block;margin-top:8px;font-size:.84rem;color:var(--acc2)}
 @media print{.printbtn{display:none}body{background:#fff}.qcard{break-inside:avoid}h2.sec{break-before:page}}
 """
+
+
+# ---------------- figures (all drawn by hand, SVG, English text only) ----------------
+import build_figs as BF
+
+FIGMAP = {
+ ("3","def_terms"):["constrained_types"], ("3","vib_def"):["vib_types"],
+ ("3","cam_types_followers"):["cam_types"], ("3","flywheel"):["flywheel_rim"],
+ ("3","tmd"):["tmd_4stroke"], ("3","gear_terms"):["gear_simple"],
+ ("3","gear_train_cmp"):["reverted_vs_compound"], ("3","slip"):["belt_open"],
+ ("3","governor"):["watt_governor"], ("3","vib_cause"):["vib_long_trans"],
+ ("3","trammel"):["trammel"], ("3","brake_vs_dyn"):["prony_brake"],
+ ("3","cam_terms"):["c_p1a"], ("3","brake_types"):["brake_block"],
+ ("3","cam_function"):["disp_uv"], ("3","pt_class"):["constrained_types"],
+ ("3","balancing_need"):["balance_polygon"], ("3","oldham"):["oldham"],
+ ("3","gear_class"):["gear_compound6"], ("3","inv_sscm"):["slider_crank"],
+ ("3","beam_engine"):["beam_engine"], ("3","scotch"):["scotch_yoke"],
+ ("3","clutch_types"):["clutch_multi"], ("3","radial_cam"):["c_p1a"],
+ ("3","up_uw"):["collar_bearing"], ("3","dscm"):["double_slider"],
+ ("3","pair_class"):["constrained_types"], ("3","thrust"):["pivot_flat"],
+ ("3","drive_sel"):["stepped_pulley"], ("3","belt_vr"):["belt_open"],
+ ("3","vib_class"):["vib_types"], ("3","diff_band"):["brake_diff_band"],
+ ("3","follower_motion"):["disp_shm"],
+ ("4","clutch_single"):["clutch_single"], ("4","vib_types"):["vib_types"],
+ ("4","quick_return"):["quick_return"], ("4","bal_same_plane"):["balance_polygon"],
+ ("4","cone_clutch"):["clutch_cone"], ("4","epicyclic"):["epicyclic"],
+ ("4","flywheel_num"):["flywheel_rim"], ("4","gear_adv"):["gear_simple"],
+ ("4","inv_fourbar"):["fourbar_vel"], ("4","rope_brake"):["rope_brake"],
+ ("4","thrust"):["pivot_conical"], ("4","tmd_4s"):["tmd_steam"],
+ ("4","bal_two_plane"):["two_plane"], ("4","brake_vs_dyn"):["prony_brake"],
+ ("4","diff_band"):["brake_diff_band"], ("4","governor_cf"):["hartnell_governor"],
+ ("4","pair_class"):["constrained_types"], ("4","static_dynamic_bal"):["balance_polygon"],
+ ("4","vel_diagram_sscm"):["vel_slider_crank"], ("4","watt_gov"):["watt_governor"],
+ ("4","band_block"):["brake_band_block"], ("4","belt_num"):["belt_open"],
+ ("4","brake_class"):["brake_internal"], ("4","cam_terms"):["c_p2b"],
+ ("4","cam_types"):["cam_types"], ("4","centrifugal_clutch"):["clutch_centrifugal"],
+ ("4","constrained"):["constrained_types"], ("4","fly_vs_gov"):["porter_governor"],
+ ("4","flywheel_types"):["flywheel_rim"], ("4","gear_num"):["gear_compound6"],
+ ("4","governor_types"):["proell_governor"], ("4","kinematic_chain_check"):["slider_crank"],
+ ("4","mech_inv"):["slider_crank"], ("4","prony"):["prony_brake"],
+ ("4","scotch"):["scotch_yoke"], ("4","vel_fourbar"):["fourbar_vel"],
+ ("4","vib_def"):["vib_types"],
+ ("7","cam_profile"):["c_p1a","c_p2b"], ("7","bearing_num"):["collar_bearing","pivot_conical"],
+ ("7","belt_num"):["belt_open"], ("7","clutch_num"):["clutch_multi"],
+ ("7","balancing"):["balance_polygon"], ("7","governor"):["hartnell_governor"],
+ ("7","belt_derive"):["belt_crossed"], ("7","gear_num"):["gtrain_s23"],
+ ("7","bearing_derive"):["pivot_flat"], ("7","flywheel_num"):["flywheel_rim"],
+ ("7","klein"):["klein"], ("7","fourbar_vel"):["fourbar_vel"],
+ ("7","beam_oldham"):["beam_engine","oldham"], ("7","constrained"):["constrained_types"],
+ ("7","rope_brake"):["rope_brake"], ("7","pulley_drive"):["stepped_pulley"],
+ ("7","gear_train_types"):["gtrain_s26b"], ("7","sscm_vel"):["vel_slider_crank"],
+ ("7","kin_pair_class"):["constrained_types"],
+}
+
+FNAME = {
+ "constrained_types":"kinematic pairs / constrained motion",
+ "vib_types":"types of vibration",
+ "cam_types":"cam types (disc / cylindrical / wedge)",
+ "flywheel_rim":"rim type flywheel",
+ "tmd_4stroke":"tuned mass damper on a 4-stroke engine",
+ "tmd_steam":"tuned mass damper (steam engine)",
+ "gear_simple":"simple gear train",
+ "gear_compound6":"compound gear train (6 gears)",
+ "reverted_vs_compound":"reverted vs compound gear train",
+ "gtrain_s23":"gear train (train value)",
+ "gtrain_s26b":"epicyclic gear train",
+ "belt_open":"open belt drive",
+ "belt_crossed":"crossed belt drive",
+ "watt_governor":"Watt governor",
+ "porter_governor":"Porter governor",
+ "proell_governor":"Proell governor",
+ "hartnell_governor":"Hartnell governor",
+ "vib_long_trans":"longitudinal / transverse vibration",
+ "trammel":"trammel (elliptical trammel)",
+ "prony_brake":"Prony brake dynamometer",
+ "rope_brake":"rope brake dynamometer",
+ "c_p1a":"cam profile construction (knife-edge follower)",
+ "c_p2b":"cam profile construction (roller follower)",
+ "disp_uv":"displacement diagram — uniform velocity",
+ "disp_shm":"displacement diagram — S.H.M.",
+ "disp_uarm":"displacement diagram — u.a.r.",
+ "brake_block":"block brake",
+ "brake_internal":"internal expanding shoe brake",
+ "brake_band_block":"band and block brake",
+ "brake_diff_band":"differential band brake",
+ "balance_polygon":"balancing by force polygon",
+ "two_plane":"balancing in two planes",
+ "oldham":"Oldham coupling",
+ "slider_crank":"slider-crank mechanism",
+ "beam_engine":"beam engine",
+ "scotch_yoke":"Scotch yoke",
+ "double_slider":"double slider crank chain",
+ "clutch_multi":"multi-plate clutch",
+ "clutch_single":"single plate clutch",
+ "clutch_cone":"cone clutch",
+ "clutch_centrifugal":"centrifugal clutch",
+ "collar_bearing":"collar bearing (uniform pressure)",
+ "pivot_flat":"flat pivot bearing",
+ "pivot_conical":"conical pivot bearing",
+ "stepped_pulley":"stepped pulley drive",
+ "quick_return":"quick return mechanism",
+ "fourbar_vel":"four-bar velocity diagram",
+ "vel_slider_crank":"slider-crank velocity diagram",
+ "epicyclic":"epicyclic gear train",
+ "klein":"Klein's construction",
+}
+GUFIG = {
+ "constrained_types":"કાઇનેમેટિક પેર તથા કન્સ્ટ્રેઇન્ડ મોશન",
+ "vib_types":"વાઇબ્રેશનના પ્રકાર",
+ "cam_types":"કૅમના પ્રકાર (ડિસ્ક / સિલિન્ડ્રિકલ / વેજ)",
+ "flywheel_rim":"રિમ પ્રકારનું ફ્લાયવ્હીલ",
+ "gear_simple":"સિમ્પલ ગિયર ટ્રેન",
+ "gear_compound6":"કમ્પાઉન્ડ ગિયર ટ્રેન",
+ "belt_open":"ઓપન બેલ્ટ ડ્રાઇવ",
+ "belt_crossed":"ક્રોસ્ડ બેલ્ટ ડ્રાઇવ",
+ "watt_governor":"વૉટ ગવર્નર",
+ "vib_long_trans":"લોન્જિટ્યુડિનલ / ટ્રાન્સવર્સ વાઇબ્રેશન",
+ "trammel":"ટ્રેમલ (એલિપ્ટિકલ ટ્રેમલ)",
+ "prony_brake":"પ્રોની બ્રેક ડાયનામોમીટર",
+ "rope_brake":"રોપ બ્રેક ડાયનામોમીટર",
+ "c_p1a":"કૅમ પ્રોફાઇલ રચના (નાઇફ-એજ ફોલોઅર)",
+ "c_p2b":"કૅમ પ્રોફાઇલ રચના (રોલર ફોલોઅર)",
+ "brake_block":"બ્લોક બ્રેક",
+ "brake_internal":"ઇન્ટર્નલ એક્સપાન્ડિંગ શૂ બ્રેક",
+ "brake_band_block":"બેન્ડ અને બ્લોક બ્રેક",
+ "brake_diff_band":"ડિફરન્શિયલ બેન્ડ બ્રેક",
+ "balance_polygon":"ફોર્સ પોલિગોન દ્વારા બેલેન્સિંગ",
+ "oldham":"ઓલ્ડહામ કપલિંગ",
+ "slider_crank":"સ્લાઇડર-ક્રેન્ક મેકેનિઝમ",
+ "beam_engine":"બીમ એન્જિન",
+ "scotch_yoke":"સ્કોચ યોક",
+ "double_slider":"ડબલ સ્લાઇડર ક્રેન્ક ચેઇન",
+ "clutch_multi":"મલ્ટી-પ્લેટ ક્લચ",
+ "clutch_single":"સિંગલ પ્લેટ ક્લચ",
+ "clutch_cone":"કોન ક્લચ",
+ "clutch_centrifugal":"સેન્ટ્રિફ્યુગલ ક્લચ",
+ "collar_bearing":"કોલર બેરિંગ",
+ "pivot_flat":"ફ્લેટ પિવોટ બેરિંગ",
+ "pivot_conical":"કોનિકલ પિવોટ બેરિંગ",
+ "stepped_pulley":"સ્ટેપ્ડ પુલી ડ્રાઇવ",
+ "quick_return":"ક્વિક રિટર્ન મેકેનિઝમ",
+ "fourbar_vel":"ફોર-બાર વેલોસિટી ડાયાગ્રામ",
+ "vel_slider_crank":"સ્લાઇડર-ક્રેન્ક વેલોસિટી ડાયાગ્રામ",
+ "epicyclic":"એપિસાયક્લિક ગિયર ટ્રેન",
+ "klein":"ક્લાઇન કન્સ્ટ્રક્શન",
+ "two_plane":"બે પ્લેનમાં બેલેન્સિંગ",
+ "disp_uv":"ડિસ્પ્લેસમેન્ટ ડાયાગ્રામ (યુનિફોર્મ વેલોસિટી)",
+ "disp_shm":"ડિસ્પ્લેસમેન્ટ ડાયાગ્રામ (S.H.M.)",
+ "tmd_4stroke":"ટ્યુન્ડ માસ ડેમ્પર",
+ "tmd_steam":"ટ્યુન્ડ માસ ડેમ્પર",
+ "porter_governor":"પોર્ટર ગવર્નર",
+ "proell_governor":"પ્રોએલ ગવર્નર",
+ "hartnell_governor":"હાર્ટનેલ ગવર્નર",
+ "reverted_vs_compound":"રિવર્ટેડ / કમ્પાઉન્ડ ગિયર ટ્રેન",
+ "gtrain_s23":"ગિયર ટ્રેન",
+ "gtrain_s26b":"એપિસાયક્લિક ગિયર ટ્રેન",
+}
+
+_shown_figs = set()
+
+def figure_block(m, topic):
+    keys = [k for k in FIGMAP.get((str(m), topic), []) if k not in _shown_figs]
+    if not keys:
+        return ""
+    out = ['<div class="figwrap">']
+    for k in keys:
+        svg_txt = BF.FIGS.get(k)
+        if not svg_txt:
+            continue
+        _shown_figs.add(k)
+        out.append('<figure class="fig">%s<figcaption>આકૃતિ %d — %s <span class="en">(%s)</span></figcaption></figure>'
+                   % (svg_txt, len(out), GUFIG.get(k, ""), FNAME.get(k, k)))
+    out.append('</div>')
+    return "".join(out)
+
 
 out = []
 w = out.append
@@ -180,6 +360,7 @@ for m in (3, 4, 7):
         else:
             shown[topic] = g["rank"]
         w('<div class="ans"><span class="lbl">જવાબ</span>' + ans + '</div>')
+        w(figure_block(m, topic))
         w('<a class="top" href="#sec%d">↑ વિભાગની શરૂઆતે</a></div>' % m)
 
 w('<div class="card"><h2>ચકાસણી</h2><table>'
@@ -187,10 +368,11 @@ w('<div class="card"><h2>ચકાસણી</h2><table>'
   '<tr><td>પ્રશ્નોની ગણતરી</td><td>280 પ્રશ્નો → %d જુદા પ્રશ્નો, કુલ આવર્તન %d ✓ (બરાબર મેળ)</td></tr>'
   '<tr><td>એક જ રીતે 2+ વાર</td><td>%d પ્રશ્નો</td></tr>'
   '<tr><td>ન્યુમેરિકલ (verify.py + verify2.py)</td><td>102/102 પાસ</td></tr>'
-  '<tr><td>HTML</td><td>0 errors</td></tr></table>'
+  '<tr><td>HTML</td><td>0 errors</td></tr>'
+  '<tr><td>આકૃતિઓ</td><td>%d આકૃતિ (જાતે દોરેલી SVG); કૅમ પ્રોફાઇલ ભૂમિતિ ગણતરીથી ચકાસેલી</td></tr></table>'
   '<div class="ok">દરેક જવાબ ગુજરાતીમાં; ન્યુમેરિકલના આંકડા બે સ્વતંત્ર સ્ક્રિપ્ટથી ચકાસ્યા. '
   'step-by-step ઉકેલ + આકૃતિઓ માટે <b>tom-di03000141-10-papers-solved.html</b> જુઓ.</div></div>'
-  % (total_groups, all_occ_check, total_rep))
+  % (total_groups, all_occ_check, total_rep, len(_shown_figs)))
 
 w('<button class="printbtn" onclick="window.print()">🖨 Print / PDF</button>')
 w('</div></body></html>')

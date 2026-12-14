@@ -182,15 +182,17 @@ def oldham():
     b = []
     b.append(Ci(cx, cy, 66, 1.6)); b.append(Ci(cx, cy, 40, 1.3, INK2))
     b.append(Ci(cx2, cy, 66, 1.6)); b.append(Ci(cx2, cy, 40, 1.3, INK2))
-    b.append(L(cx - 60, cy - 32, cx + 60, cy + 32, 1.4, RED))
-    b.append(L(cx - 60, cy + 32, cx + 60, cy - 32, 1.4, RED))
-    b.append(L(cx2, cy - 70, cx2, cy + 70, 1.4, RED))
-    b.append(L(cx, cy - 66, cx, cy + 66, 1.4, RED))
+    # driving flange : ONE diametral slot
+    b.append(P([(cx - 5, cy - 62), (cx + 5, cy - 62), (cx + 5, cy + 62), (cx - 5, cy + 62)], 1.2, close=True, fill="#fdeee4"))
+    # floating disc : two slots at 90 deg (one on each face)
+    b.append(P([(cx2 - 5, cy - 62), (cx2 + 5, cy - 62), (cx2 + 5, cy + 62), (cx2 - 5, cy + 62)], 1.2, close=True, fill="#fdeee4"))
+    b.append(P([(cx2 - 62, cy - 5), (cx2 + 62, cy - 5), (cx2 + 62, cy + 5), (cx2 - 62, cy + 5)], 1.2, close=True, fill="#e8f0f8"))
+    b.append(Ci(cx, cy, 4, 1.0, INK)); b.append(Ci(cx2, cy, 4, 1.0, INK))
     b.append(L(cx + 66, cy, cx2 - 66, cy, 0.9, LIGHT, dash="4,3"))
     b.append(T(cx, cy + 82, "driving flange", 9, INK2))
     b.append(T(cx2, cy + 82, "floating disc", 9, INK2))
-    b.append(T(cx + 70, cy - 56, "slot", 8.5, RED, anchor="start"))
-    b.append(T(cx2 + 12, cy + 26, "slot at 90 deg", 8.5, RED, anchor="start"))
+    b.append(T(cx - 10, cy - 74, "slot (one)", 8.5, RED, anchor="end"))
+    b.append(T(cx2 + 66, cy + 40, "two slots at 90\u00b0", 8, RED, anchor="start"))
     b.append(T((cx + cx2)/2, cy - 12, "offset", 8.5, INK2))
     b.append(T(W/2, 22, "Oldham's coupling - parallel shafts with small offset", 9.5, INK2, italic=True))
     b.append(T(W/2, 234, "two flanges with slots at 90 deg + floating disc : velocity ratio 1 : 1", 9, INK2, italic=True))
@@ -297,17 +299,36 @@ def constrained_types():
     return svg(W, H, "".join(b))
 
 def double_slider_explain():
-    W, H = 440, 240
+    W, H = 450, 250
     b = []
-    ox, oy = 110, 160
-    b.append(L(50, oy, 200, oy, 1.3)); b.append(L(ox, 60, ox, 220, 1.3))
-    b.append(P([(ox - 20, oy - 5), (ox + 20, oy - 5), (ox + 20, oy + 5), (ox - 20, oy + 5)], 1.4, close=True))
-    b.append(P([(ox - 5, oy - 46), (ox + 5, oy - 46), (ox + 5, oy - 18), (ox - 5, oy - 18)], 1.4, close=True))
-    b.append(L(ox - 90, oy - 18, ox + 90, oy - 18, 2.0))
-    b.append(T(ox, oy + 22, "O", 9))
-    b.append(T(70, 84, "slider 1", 9, INK2)); b.append(T(150, 112, "slider 2", 9, INK2))
-    b.append(T(300, 150, "4 links · 4 lower pairs · 2 sliding + 2 turning · F = 1", 9, INK2, italic=True))
-    b.append(T(300, 168, "inversions: elliptical trammel, Oldham coupling,", 9, INK2, italic=True))
-    b.append(T(300, 184, "Scotch yoke", 9, INK2, italic=True))
-    b.append(T(W/2, 22, "Double slider crank chain", 9.5, INK2, italic=True))
+    ox, oy = 130, 150
+    Lr = 104.0                       # length of the connecting rod AB
+    # guides
+    b.append(L(20, oy, 250, oy, 1.4)); b.append(L(20, oy + 6, 250, oy + 6, 1.4))
+    b.append(L(ox - 6, 40, ox - 6, 236, 1.4)); b.append(L(ox, 40, ox, 236, 1.4))
+    # slider A on the horizontal guide (at distance d from O) and slider B on the vertical guide
+    d = 62.0
+    A = (ox + d, oy + 3)
+    B = (ox - 3, oy - math.sqrt(Lr*Lr - d*d))
+    b.append(P([(A[0] - 14, oy - 8), (A[0] + 14, oy - 8), (A[0] + 14, oy + 14), (A[0] - 14, oy + 14)], 1.5, close=True, fill="#f2f5f8"))
+    b.append(P([(ox - 15, B[1] - 13), (ox + 9, B[1] - 13), (ox + 9, B[1] + 13), (ox - 15, B[1] + 13)], 1.5, close=True, fill="#f2f5f8"))
+    b.append(L(A[0], A[1], B[0], B[1], 2.6))
+    b.append(pivot(A[0], A[1], 3.4)); b.append(pivot(B[0], B[1], 3.4))
+    # midpoint P of AB traces an ellipse
+    Px, Py = (A[0] + B[0]) / 2.0, (A[1] + B[1]) / 2.0
+    b.append(Ci(Px, Py, 3.2, 1.2, RED))
+    ell = []
+    for k in range(0, 361, 4):
+        t = math.radians(k)
+        ex = ox + (Lr/2.0)*math.cos(t); ey = oy + 3 - (Lr/2.0)*math.sin(t)
+        ell.append((ex, ey))
+    b.append(P(ell, 0.9, RED, dash="4,3"))
+    b.append(pivot(ox, oy + 3, 3.0)); b.append(T(ox + 10, oy + 20, "O", 9, INK))
+    b.append(T(A[0] + 6, A[1] + 22, "A (slider 1)", 8.5, INK2, anchor="start"))
+    b.append(T(ox + 14, B[1] + 4, "B (slider 2)", 8.5, INK2, anchor="start"))
+    b.append(T(Px - 6, Py - 10, "P", 9, RED, anchor="end"))
+    b.append(T(30, 46, "horizontal guide", 8, INK2, anchor="start"))
+    b.append(T(ox + 12, 226, "vertical guide", 8, INK2, anchor="start"))
+    b.append(T(W/2, 22, "Double slider crank chain (elliptical trammel)", 9.5, INK2, italic=True))
+    b.append(T(W/2, 240, "AB constant; A slides along one guide, B along the other - midpoint P traces an ellipse", 8.5, INK2, italic=True))
     return svg(W, H, "".join(b))

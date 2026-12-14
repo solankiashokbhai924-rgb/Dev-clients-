@@ -1,5 +1,5 @@
 """Hand-drawn style SVG figure library for the GTU TOM solutions booklet."""
-import math, json, os
+import math, json, os, re
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "figs")
 os.makedirs(OUT, exist_ok=True)
@@ -7,6 +7,40 @@ os.makedirs(OUT, exist_ok=True)
 INK = "#1f2d3a"; INK2 = "#4a5a6a"; LIGHT = "#8fa1b3"; RED = "#b3391c"; BLUE = "#1b5e8a"
 FONT = "'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive"
 _seed = [1]
+_SUB = {"1":"\u2081","2":"\u2082","3":"\u2083","4":"\u2084","5":"\u2085",
+        "A":"\u1d00","a":"\u2090","e":"\u2091","m":"\u2098","n":"\u2099",
+        "o":"\u2092","s":"\u209b","x":"\u2093","B":"B"}
+_SUP = {"n":"\u207f","2":"\u00b2","3":"\u00b3","1":"\u00b9","-":"\u207b","0":"\u2070"}
+
+def _plain_sub(t):
+    return "".join(_SUB.get(ch, ch) for ch in t)
+
+def _plain_sup(t):
+    return "".join(_SUP.get(ch, ch) for ch in t)
+
+def fixmath(s):
+    """Turn pseudo-LaTeX like T$_1$, e$^{\u03bc\u03b8}$, $^n$ into plain SVG-safe text."""
+    def sub(m):
+        body = m.group(1).strip("{}")
+        if len(body) == 1:
+            ch = _SUB.get(body)
+            if ch:
+                return ch
+        if body.isalnum() and len(body) <= 3:
+            return "_" + body
+        return "_" + body
+    def sup(m):
+        body = m.group(1).strip("{}")
+        if all(ch in _SUP for ch in body):
+            return _plain_sup(body)
+        return "^(" + body + ")"
+    s = re.sub(r"\$_\{([^}$]+)\}\$", sub, s)
+    s = re.sub(r"\$_([A-Za-z0-9])\$", sub, s)
+    s = re.sub(r"\$\^\{([^}$]+)\}\$", sup, s)
+    s = re.sub(r"\$\^([A-Za-z0-9])\$", sup, s)
+    s = s.replace("$", "")
+    return s
+
 
 def svg(w, h, body, extra=""):
     _seed[0] += 3
@@ -15,11 +49,11 @@ def svg(w, h, body, extra=""):
             f'xmlns="http://www.w3.org/2000/svg" role="img" {extra}>'
             f'<defs><filter id="{rid}" x="-8%" y="-8%" width="116%" height="116%">'
             f'<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="{_seed[0]}" result="n"/>'
-            f'<feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/>'
+            f'<feDisplacementMap in="SourceGraphic" in2="n" scale="0.9" xChannelSelector="R" yChannelSelector="G"/>'
             f'</filter>'
             f'<marker id="ah{rid}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">'
             f'<path d="M0,1 L9,5 L0,9" fill="none" stroke="{INK}" stroke-width="1.7"/></marker></defs>'
-            f'<g filter="url(#{rid})">{body}</g></svg>')
+            f'<g filter="url(#{rid})">{fixmath(body)}</g></svg>')
 
 # ---------------- primitives ----------------
 def L(x1, y1, x2, y2, w=1.2, c=INK, dash=None, op=1.0):
@@ -131,7 +165,7 @@ def disp_at(x0, y0, w, hgt, segs, h_lift, title="", show_lift=True):
     b = [L(ox, oy, ox + Wd, oy, 1.2), L(ox, oy, ox, oy - Hd, 1.2)]
     b.append(Arrow(ox + Wd, oy, ox + Wd + 12, oy, 1.1))
     b.append(Arrow(ox, oy - Hd, ox, oy - Hd - 10, 1.1))
-    b.append(T(ox + Wd + 6, oy + 13, "360\u00b0", 8, INK2))
+    b.append(T(ox + Wd + 4, oy + 25, "360\u00b0", 7.5, INK2, anchor="start"))
     b.append(T(ox - 10, oy + 3, "0", 8, INK2))
     if show_lift:
         b.append(T(ox - 16, oy - Hd + 4, "h", 11, INK, italic=True))
