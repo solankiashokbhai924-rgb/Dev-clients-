@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DevClients AI — Liquid-glass super-coding AI</title>
+  <meta name="description" content="DevClients AI — a liquid-glass, bring-your-own-key AI workspace for OpenAI GPT-6, Anthropic Claude 5 and Google Gemini 4 with Super Coder mode. Your keys stay on your device.">
+  <meta name="theme-color" content="#0b1020">
+  <meta property="og:title" content="DevClients AI — Liquid-glass super-coding AI">
+  <meta property="og:description" content="One workspace for GPT-6, Claude 5 and Gemini 4. Streaming answers, verified providers, private by design.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Animated aurora backdrop behind the glass -->
+  <div class="aurora" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <span class="orb orb-4"></span>
+    <span class="grain"></span>
+  </div>
+
+  <div class="app-shell" id="app">
+    <!-- ============ SIDEBAR ============ -->
+    <aside class="sidebar glass" id="sidebar" aria-label="Chats">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="34" height="34" role="img" aria-label="DevClients AI logo">
+            <defs>
+              <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#8b5cff"/>
+                <stop offset=".5" stop-color="#3fa9ff"/>
+                <stop offset="1" stop-color="#2de2c4"/>
+              </linearGradient>
+            </defs>
+            <rect x="3" y="3" width="42" height="42" rx="14" fill="url(#lg1)"/>
+            <path d="M17 17l-6 7 6 7M31 17l6 7-6 7M26 14l-4 20" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <strong data-i18n="appName">DevClients AI</strong>
+          <small data-i18n="tagline">Liquid-glass AI workspace</small>
+        </div>
+        <button class="icon-btn sidebar-close" id="sidebarClose" aria-label="Close sidebar" hidden><span data-icon="close" data-icon-size="18"></span></button>
+      </div>
+
+      <button class="btn-primary new-chat-btn" id="newChatBtn">
+        <span data-icon="plus" data-icon-size="17"></span> <span data-i18n="newChat">New chat</span>
+      </button>
+
+      <div class="search-wrap">
+        <span class="search-icon" data-icon="search" data-icon-size="16"></span>
+        <input id="searchInput" class="search-input" type="search" autocomplete="off" data-i18n-placeholder="searchChats" placeholder="Search chats…" aria-label="Search chats">
+      </div>
+
+      <nav class="chat-list" id="chatList" aria-label="Chat history"></nav>
+
+      <div class="sidebar-footer">
+        <button class="ghost-btn" id="openSettingsBtn">
+          <span data-icon="settings" data-icon-size="15"></span> <span data-i18n="settings">Settings</span>
+        </button>
+        <button class="ghost-btn lang-toggle" id="langToggle" title="Switch language / ભાષા બદલો">
+          <span data-icon="globe" data-icon-size="15"></span> <span id="langToggleLabel">ગુજરાતી</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Backdrop for mobile sidebar -->
+    <div class="sidebar-backdrop" id="sidebarBackdrop" hidden></div>
+
+    <!-- ============ MAIN ============ -->
+    <main class="main" id="main">
+      <header class="topbar glass">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open sidebar"><span data-icon="menu" data-icon-size="19"></span></button>
+
+        <div class="model-picker" id="modelPicker">
+          <button class="picker-btn" id="modelBtn" aria-haspopup="listbox" aria-expanded="false">
+            <span class="provider-dot" id="providerDot"></span>
+            <span class="picker-text">
+              <span class="picker-label" id="modelBtnLabel">GPT-6.2 Sol</span>
+              <span class="picker-sub" id="providerBtnLabel">OpenAI</span>
+            </span>
+            <span class="chev" data-icon="chevronDown" data-icon-size="14"></span>
+          </button>
+          <div class="dropdown glass" id="modelMenu" role="listbox" hidden></div>
+        </div>
+
+        <button class="mode-pill" id="modeBtn" aria-haspopup="listbox" aria-expanded="false">
+          <span id="modeIcon"></span> <span id="modeLabel">Super Coder</span> <span class="chev" data-icon="chevronDown" data-icon-size="14"></span>
+        </button>
+        <div class="dropdown glass" id="modeMenu" role="listbox" hidden></div>
+
+        <div class="topbar-spacer"></div>
+
+        <span class="verify-pill" id="verifyPill" title="Direct TLS connection to the official provider endpoint">
+          <span class="verify-shield" data-icon="shield" data-icon-size="14"></span>
+          <span data-i18n="verified">Verified</span>
+        </span>
+
+        <button class="icon-btn" id="topSettingsBtn" aria-label="Settings" title="Settings"><span data-icon="settings" data-icon-size="18"></span></button>
+      </header>
+
+      <!-- Empty state / welcome -->
+      <section class="welcome" id="welcome">
+        <div class="welcome-inner">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span id="heroBadgeText">GPT-6 · Claude 5 · Gemini 4 — one workspace</span>
+          </div>
+          <h1 class="hero-title" data-i18n="heroTitle">Super-coding AI, in liquid glass.</h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">One workspace for GPT-6, Claude 5 and Gemini 4 — streaming answers, verified providers, and your keys stay private.</p>
+
+          <div class="hero-actions">
+            <button class="btn-primary btn-glow" id="connectHeroBtn">
+              <span data-icon="key" data-icon-size="16"></span> <span data-i18n="connectCta">Add API key</span>
+            </button>
+            <button class="btn-glass" id="demoHeroBtn">
+              <span data-icon="play" data-icon-size="15"></span> <span data-i18n="tryDemo">Try demo</span>
+            </button>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card glass">
+              <span class="feature-icon" data-icon="lock" data-icon-size="17"></span>
+              <h3 data-i18n="featurePrivateTitle">Private by design</h3>
+              <p data-i18n="featurePrivateBody">Keys live only in this browser (localStorage). Requests go direct to the provider.</p>
+            </article>
+            <article class="feature-card glass">
+              <span class="feature-icon" data-icon="zap" data-icon-size="17"></span>
+              <h3 data-i18n="featureStreamTitle">Instant streaming</h3>
+              <p data-i18n="featureStreamBody">Token-by-token answers with live token &amp; cost counters.</p>
+            </article>
+            <article class="feature-card glass">
+              <span class="feature-icon" data-icon="code" data-icon-size="17"></span>
+              <h3 data-i18n="featureCoderTitle">Super Coder mode</h3>
+              <p data-i18n="featureCoderBody">Battle-tested prompts for building, debugging, testing and reviewing code.</p>
+            </article>
+            <article class="feature-card glass">
+              <span class="feature-icon" data-icon="checkCircle" data-icon-size="17"></span>
+              <h3 data-i18n="featureVerifiedTitle">Verified providers</h3>
+              <p data-i18n="featureVerifiedBody">Official API endpoints, live connection test, transparent model catalog.</p>
+            </article>
+          </div>
+
+          <div class="welcome-chips">
+            <span class="chips-label" data-i18n="welcomeChips">Try one of these</span>
+            <div class="chips" id="welcomeChips"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chat thread -->
+      <section class="messages" id="messages" aria-live="polite" hidden></section>
+
+      <!-- Composer -->
+      <footer class="composer-wrap" id="composerWrap">
+        <div class="quick-actions" id="quickActions"></div>
+        <form class="composer glass" id="composer" autocomplete="off">
+          <div class="attachments" id="attachments" hidden></div>
+          <div class="composer-row">
+            <button type="button" class="icon-btn attach-btn" id="attachBtn" data-i18n-title="attachTip" title="Attach a text file as context" aria-label="Attach file"><span data-icon="paperclip" data-icon-size="18"></span></button>
+            <input type="file" id="fileInput" hidden multiple accept=".txt,.md,.js,.ts,.tsx,.jsx,.py,.json,.html,.css,.java,.c,.cpp,.cs,.go,.rs,.php,.sql,.yml,.yaml,.xml,.csv,.log,.sh">
+            <textarea id="promptInput" class="prompt-input" rows="1" data-i18n-placeholder="composerPlaceholder" placeholder="Ask anything — or describe the app you want to build…" aria-label="Message"></textarea>
+            <button type="submit" class="send-btn" id="sendBtn" aria-label="Send" data-i18n-title="send" title="Send">
+              <span class="send-icon" data-icon="send" data-icon-size="18"></span>
+            </button>
+            <button type="button" class="send-btn stop-btn" id="stopBtn" aria-label="Stop" data-i18n-title="stop" title="Stop" hidden>
+              <span data-icon="stop" data-icon-size="16"></span>
+            </button>
+          </div>
+        </form>
+        <div class="composer-foot">
+          <span data-i18n="keyboardHint">Enter to send · Shift+Enter for new line</span>
+          <span class="status-inline" id="statusInline" role="status"></span>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- ============ SETTINGS MODAL ============ -->
+  <div class="modal-backdrop" id="settingsModal" hidden>
+    <div class="modal glass-strong" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+      <header class="modal-head">
+        <h2 id="settingsTitle" data-i18n="settingsTitle">Settings</h2>
+        <button class="icon-btn" id="closeSettingsBtn" aria-label="Close"><span data-icon="close" data-icon-size="18"></span></button>
+      </header>
+      <div class="tabs" role="tablist">
+        <button class="tab active" role="tab" data-tab="connection" data-i18n="tabConnection">Connection</button>
+        <button class="tab" role="tab" data-tab="model" data-i18n="tabModel">Model</button>
+        <button class="tab" role="tab" data-tab="appearance" data-i18n="tabAppearance">Appearance</button>
+        <button class="tab" role="tab" data-tab="data" data-i18n="tabData">Data</button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Connection tab -->
+        <section class="tab-panel active" data-panel="connection">
+          <div class="provider-tabs" id="providerTabs"></div>
+          <div class="provider-info" id="providerInfo"></div>
+
+          <label class="field">
+            <span class="field-label" data-i18n="apiKey">API key</span>
+            <div class="input-row">
+              <input type="password" id="apiKeyInput" class="text-input" spellcheck="false" autocomplete="off" placeholder="sk-…">
+              <button type="button" class="btn-glass small" id="toggleKeyBtn" data-i18n="show">Show</button>
+            </div>
+            <span class="field-hint" data-i18n="apiKeyHint">Stored only in this browser. Never sent to our servers.</span>
+          </label>
+
+          <label class="field" id="baseUrlField" hidden>
+            <span class="field-label" data-i18n="customBaseUrl">Base URL</span>
+            <input type="url" id="baseUrlInput" class="text-input" spellcheck="false" autocomplete="off" placeholder="http://localhost:11434/v1">
+            <span class="field-hint" data-i18n="customBaseUrlHint">OpenAI-compatible endpoint, e.g. http://localhost:11434/v1</span>
+          </label>
+
+          <label class="field" id="customModelField" hidden>
+            <span class="field-label">Model ID</span>
+            <input type="text" id="customModelInput" class="text-input" spellcheck="false" autocomplete="off" placeholder="qwen3:8b">
+          </label>
+
+          <div class="test-row">
+            <button type="button" class="btn-glass" id="testConnBtn" data-i18n="testConnection">Test connection</button>
+            <span class="test-result" id="testConnResult" role="status"></span>
+          </div>
+          <p class="tiny-note"><span data-icon="lock" data-icon-size="13" style="vertical-align:-2px"></span> <span id="providerSecurityNote">Requests go directly from your browser to the provider over HTTPS.</span></p>
+        </section>
+
+        <!-- Model tab -->
+        <section class="tab-panel" data-panel="model">
+          <label class="field">
+            <span class="field-label" data-i18n="temperature">Creativity (temperature)</span>
+            <div class="range-row">
+              <input type="range" id="temperatureRange" min="0" max="1" step="0.05" value="0.4">
+              <output id="temperatureOut" class="range-out">0.4</output>
+            </div>
+            <span class="field-hint" data-i18n="temperatureHint">Lower = precise code, higher = creative writing</span>
+          </label>
+
+          <label class="field">
+            <span class="field-label" data-i18n="maxTokens">Max output tokens</span>
+            <input type="number" id="maxTokensInput" class="text-input" min="256" max="128000" step="256" value="8192">
+          </label>
+
+          <label class="field">
+            <span class="field-label" data-i18n="customPrompt">Extra instructions</span>
+            <textarea id="customPromptInput" class="text-input textarea" rows="3" data-i18n-placeholder="customPromptHint" placeholder="Always added to every chat (e.g. “Use TypeScript, no classes”)."></textarea>
+            <span class="field-hint" data-i18n="customPromptHint">Always added to every chat (e.g. “Use TypeScript, no classes”).</span>
+          </label>
+        </section>
+
+        <!-- Appearance tab -->
+        <section class="tab-panel" data-panel="appearance">
+          <div class="field">
+            <span class="field-label" data-i18n="theme">Theme</span>
+            <div class="segmented" id="themeSeg" role="radiogroup">
+              <button type="button" data-theme-choice="dark" class="seg active" data-i18n="themeDark">Dark</button>
+              <button type="button" data-theme-choice="light" class="seg" data-i18n="themeLight">Light</button>
+              <button type="button" data-theme-choice="system" class="seg" data-i18n="themeSystem">System</button>
+            </div>
+          </div>
+          <div class="field">
+            <span class="field-label" data-i18n="language">Language</span>
+            <div class="segmented" id="langSeg" role="radiogroup">
+              <button type="button" data-lang-choice="en" class="seg active">English</button>
+              <button type="button" data-lang-choice="gu" class="seg">ગુજરાતી</button>
+            </div>
+            <span class="field-hint" data-i18n="langHint">Interface &amp; assistant reply language</span>
+          </div>
+        </section>
+
+        <!-- Data tab -->
+        <section class="tab-panel" data-panel="data">
+          <p class="tiny-note" data-i18n="dataNote">Chats and settings are stored only in this browser.</p>
+          <div class="data-actions">
+            <button type="button" class="btn-glass" id="exportDataBtn" data-i18n="exportData">Export all data</button>
+            <label class="btn-glass file-label">
+              <span data-i18n="importData">Import data</span>
+              <input type="file" id="importDataInput" accept="application/json,.json" hidden>
+            </label>
+            <button type="button" class="btn-danger" id="clearChatsBtn" data-i18n="clearChats">Delete all chats</button>
+            <button type="button" class="btn-danger" id="resetAllBtn" data-i18n="clearAll">Reset app</button>
+          </div>
+          <p class="tiny-note" id="storageStats"></p>
+        </section>
+      </div>
+
+      <footer class="modal-foot">
+        <span class="save-note" id="saveNote"></span>
+        <button class="btn-primary" id="saveSettingsBtn" data-i18n="save">Save</button>
+      </footer>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <div class="sr-only" id="liveRegion" aria-live="polite"></div>
+
+  <noscript><p style="padding:2rem;color:#fff">DevClients AI needs JavaScript enabled to run.</p></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
