@@ -55,7 +55,8 @@ C3 = {
 <tr><td>ભારે, મોટો; engine ની બહાર/શાફ્ટ પર</td><td>હલકો, નાનો; spindle પર લગાડેલો</td></tr>
 <tr><td>Energy સંગ્રહ = flywheel નું કામ</td><td>Energy સંગ્રહ નહીં, ફક્ત નિયંત્રણ</td></tr></table>
 <p><b>મુખ્ય સૂત્રો:</b> ΔE = I·ω²·C<sub>s</sub> (speed fluctuation), I = m·k², અને rim માટે v = πDN/60.</p>
-"""),
+
+{{FIG:flywheel_rim}}"""),
 
 "tmd": ("Turning Moment Diagram (TMD) — ઉપયોગ અને four-stroke engine નો TMD", """
 <p><b>ઉપયોગ (use):</b> Turning moment (crank effort) ને crank angle સામે દોરેલો આલેખ = TMD (કે crank-effort diagram). તેના ઉપયોગ:</p>
@@ -172,7 +173,10 @@ C3 = {
 <li><b>Eddy current / magnetic brake:</b> ચુંબકીય ક્ષેત્રથી (ઘર્ષણ વગર) — dynamometer માં.</li>
 </ul>
 <p><b>મુખ્ય સૂત્ર:</b> braking torque T = μ·W·r (block brake, એક બાજુ), band brake માટે T = (T₁ − T₂)·r જ્યાં T₁/T₂ = e<sup>μθ</sup>.</p>
-"""),
+
+{{FIG:brake_block}}
+{{FIG:brake_internal}}
+{{FIG:brake_band}}"""),
 
 "cam_function": ("Cam — કાર્ય અને ઘટકો (components)", """
 <p><b>કાર્ય:</b> Cam એ એવો ભ્રમણ કરતો (કે આગળ-પાછળ જતો) ભાગ છે, જેનાથી <b>ફરતી ગતિને follower ની ઇચ્છિત ગતિમાં</b> (સીધી લાઇનમાં ઊપર-નીચે કે oscillating) ફેરવી શકાય. Cam નો આકાર ગમે તે ગતિ-નિયમ (SHM, uniform velocity, uniform acceleration, cycloidal) આપવા માટે ઘડી શકાય — એટલે તે <b>programmable ગતિ</b> આપે છે.</p>
@@ -235,7 +239,8 @@ C3 = {
 <li>વધુ શક્તિ (motor size) ની જરૂર પડે.</li>
 </ul>
 <p>ઉપાય: lubrication, યોગ્ય material, surface finish, ball/roller bearing વાપરવા.</p>
-"""),
+
+{{FIG:friction_block}}"""),
 
 "gear_class": ("Gear નું classification (વર્ગીકરણ)", """
 <ul>
@@ -330,7 +335,8 @@ C3 = {
 <li><b>3) Oldham coupling:</b> coupler (વચ્ચેની disc) ને ફરતી રાખીને બે સમાંતર શાફ્ટને જોડવા; offset હોવા છતાં સરખી ઝડપ.</li>
 </ul>
 <p><b>યાદ રાખો:</b> single slider crank = 1 slider; double slider crank = 2 sliders જે લંબ દિશામાં સરકે.</p>
-"""),
+
+{{FIG:double_slider}}"""),
 
 "pair_class": ("Kinematic pair નું વર્ગીકરણ; Lower pair અને Higher pair", """
 <p><b>વર્ગીકરણ:</b></p>
@@ -413,5 +419,8 @@ C3 = {
 <li><b>4) Cycloidal motion:</b> સૌથી સરળ — શરૂઆત અને અંતે પ્રવેગ શૂન્ય, કોઈ jerk નહીં; પણ દોરવું અઘરું, વધુ કોણ જરૂરી.</li>
 </ul>
 <p><b>સરખામણી:</b> max velocity — UV સૌથી ઓછું, SHM વધુ; max acceleration — UV અનંત, SHM સૌથી વધુ, cycloidal સૌથી ઓછું. ઊંચી ઝડપના engine valve માટે cycloidal/UAR, સામાન્ય માટે SHM.</p>
-"""),
+
+{{FIG:disp_shm}}
+{{FIG:disp_uv}}
+{{FIG:disp_uarm}}"""),
 }

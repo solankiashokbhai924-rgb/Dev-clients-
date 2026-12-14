@@ -123,7 +123,8 @@ C7 = {
 <p>એ વખતે P<sub>max</sub> = (T<sub>max</sub> − T<sub>max</sub>/3)(1 − 1/e<sup>μθ</sup>)·v.</p>
 <p><b>3) Band & block brake:</b> એક block માટે સંતુલન થી T₁/T₂ = (1 + μ sin θ)/(1 − μ sin θ); n blocks માટે ઘાત n → <b>T<sub>n</sub>/T<sub>0</sub> = [(1+μ sin θ)/(1−μ sin θ)]<sup>n</sup></b>.</p>
 <p><b>4) પટ્ટાની લંબાઈ:</b> open belt: L = 2C + (π/2)(d₁+d₂) + (d₂−d₁)²/(4C); crossed: L = 2C + (π/2)(d₁+d₂) + (d₁+d₂)²/(4C).</p>
-"""),
+
+{{FIG:belt_crossed}}"""),
 
 "gear_num": ("Gear train ના numerical (6 વાર) — compound train, બે સમાંતર શાફ્ટ, machine tool", """
 <p><b>મુખ્ય સૂત્રો:</b> TV = (T<sub>driver</sub>/T<sub>driven</sub>) નો ગુણાકાર; N<sub>last</sub> = N<sub>first</sub> × TV; બે સમાંતર શાફ્ટ માટે r₁ + r₂ = C અને m·T₁/2 + m·T₂/2 = C, અને T₁/T₂ = N₂/N₁.</p>

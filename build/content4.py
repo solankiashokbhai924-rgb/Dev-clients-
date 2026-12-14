@@ -56,7 +56,8 @@ C4 = {
 <p><b>ફાયદા:</b> (1) Slip નહીં — <b>positive</b> velocity ratio. (2) ટૂંકા centre distance પર belt કરતાં વધુ power. (3) ઓછું initial tension, bearing પર ઓછો ભાર. (4) ઉષ્મા/તેલ/ભેજથી ઓછું અસર પામે. (5) એક chain થી અનેક શાફ્ટ ચલાવી શકાય. (6) ઓછી જગ્યામાં મોટું ratio, લાંબું આયુષ્ય. (7) 100% efficiency સુધી (belt કરતાં વધુ).</p>
 <p><b>ગેરફાયદા:</b> (1) વજન અને ખર્ચ વધુ. (2) lubrication જરૂરી. (3) અવાજ અને સમય જતાં chain stretch → adjustment. (4) ઊંચી ઝડપે chordal action/vibration; ઊંચી speed માટે યોગ્ય નહીં. (5) તૂટે તો જોખમ — cover જરૂરી. (6) લાંબા અંતર માટે યોગ્ય નહીં. (7) પર્યાવરણમાં ધૂળ/કણ જાય તો ઘસારો.</p>
 <p><b>પ્રકાર:</b> roller chain (સામાન્ય), silent/inverted tooth chain (શાંત, ઊંચી ઝડપ), block chain, detachable chain. <b>ઉપયોગ:</b> સાયકલ, બાઇક, કન્વેયર, ટાઇમિંગ, ખેતીના સાધનો.</p>
-"""),
+
+{{FIG:chain_drive}}"""),
 
 "cone_clutch": ("Cone clutch — રચના, કાર્ય, લાભ-ગેરલાભ", """
 <p><b>રચના:</b> એક <b>શંકુ આકારનો (cone)</b> ભાગ (લાકડું/લેદર/ફેબ્રિક lining ચઢેલો) જે બીજા <b>ખોખરા (funnel-shaped)</b> ભાગમાં બરાબર બેસે. ફ્લાયવ્હીલ સાથે ખોખરો ભાગ જોડાયેલો; શંકુ ભાગ સ્પ્રિંગના બળથી અંદર દબાયેલો રહે. Pedal/lever થી શંકુને પાછો ખેંચીને clutch છૂટું કરાય.</p>
@@ -127,7 +128,8 @@ C4 = {
 <tr><td>ઉદા.: પુલ, ટ્રસ, મકાન ફ્રેમ, ટેબલ</td><td>ઉદા.: IC engine, lathe, crane, વોશિંગ મશીન</td><td>ઉદા.: four bar chain, slider crank, cam-follower</td></tr>
 <tr><td>ભાગ સ્થિર, ઘસારો નહીં</td><td>ભાગ ઘસાય, lubrication જરૂરી</td><td>ભાગ ઘસાય, પણ power transmission નહીં</td></tr></table>
 <p><b>સંબંધ:</b> દરેક machine માં એક કે વધુ mechanism હોય; દરેક mechanism એ kinematic chain નું એક link fix કરીને બનેલું; અને structure માં ગતિ જ નથી એટલે એ mechanism નથી. ઉદા.: સાયકલ — frame = structure, પેડલ-ચેઇન-ચક્ર = mechanism, આખું સાયકલ = machine.</p>
-"""),
+
+{{FIG:structure_vs_machine}}"""),
 
 "thrust": ("Thrust bearing ના પ્રકારો અને તેમના ઉપયોગ (4 marks)", """
 <p><b>થ્રસ્ટ બેરિંગ</b> = <b>અક્ષીય (axial) ભાર</b> ઊંચકતું bearing; ઊભી શાફ્ટ કે axial thrust વાળી શાફ્ટ માટે.</p>
@@ -205,7 +207,8 @@ C4 = {
 </ul>
 <p><b>3) Driving dynamometer</b> — કેટલાક કિસ્સામાં મશીનને ચલાવવા માટે પોતે motor તરીકે કામ કરે (motoring test).</p>
 <p><b>મુખ્ય સૂત્ર:</b> B.P. = 2πNT/60 watt; Prony/rope માં T = (W − S)·R.</p>
-"""),
+
+{{FIG:dyn_class_tree}}"""),
 
 "governor_cf": ("Centrifugal governor — સિદ્ધાંત, કાર્ય અને શબ્દાવલિ", """
 <p><b>સિદ્ધાંત:</b> Governor ના બોલ (fly-ball) ફરતા હોય ત્યારે તેના પર <b>કેન્દ્રત્યાગી બળ</b> F<sub>c</sub> = m·ω²·r લાગે. આ બળ બોલને બહાર ધકેલે, જ્યારે બોલનું વજન અને arm નું તાણ તેને અંદર ખેંચે. સંતુલન પર:</p>
@@ -325,7 +328,8 @@ C4 = {
 <p><b>Cam:</b> (1) Radial/disc cam (2) Cylindrical cam (3) End cam (4) Wedge cam (5) Globoidal cam. ગતિ પ્રમાણે: rotating cam, translating cam.</p>
 <p><b>Follower:</b> સંપર્ક પ્રમાણે — knife-edge, roller, flat-faced (mushroom), spherical-faced. ગતિ પ્રમાણે — reciprocating, oscillating. લાઇન પ્રમાણે — radial, off-set.</p>
 <p><b>સમજૂતી — Radial (disc) cam + knife-edge follower:</b> ગોળ disc જે શાફ્ટ પર ફરે; તેનું profile કેન્દ્રથી જુદા અંતરે હોવાથી follower ઊપર-નીચે થાય. Knife-edge follower નો છેડો ધારદાર હોય: લાભ — સૌથી સરળ, ઓછું વજન, ચોક્કસ ગતિ; ગેરલાભ — ધાર ઝડપથી ઘસાય, ઊંચી ઝડપ/ભાર માટે યોગ્ય નહીં. Roller follower આ જ જગ્યાએ વધુ ટકે.</p>
-"""),
+
+{{FIG:cam_types}}"""),
 
 "centrifugal_clutch": ("Centrifugal clutch — રચના અને કાર્ય", """
 <p><b>રચના:</b> એક outer drum (જે gearbox શાફ્ટ સાથે જોડાયેલો) અને engine શાફ્ટ પર લગાડેલી plate પર <b>sprung shoes</b> (ઘણા ભારે block), જે radial દિશામાં ખસી શકે.</p>
@@ -352,7 +356,8 @@ C4 = {
 <tr><td>Energy સંગ્રહ = મુખ્ય કામ</td><td>Energy સંગ્રહ નહીં, ફક્ત નિયંત્રણ</td></tr>
 <tr><td>ન હોય તો engine ધ્રૂજે, પણ speed સ્થિર રહી શકે</td><td>ન હોય તો load વધતાં engine ધીમું પડે કે બંધ થાય</td></tr></table>
 <p>બંને સાથે જ વપરાય: flywheel દરેક ચક્રની અંદરની ધ્રુજારી સંભાળે, governor લાંબા ગાળાની mean speed.</p>
-"""),
+
+{{FIG:fly_vs_gov}}"""),
 
 "flywheel_types": ("Flywheel ના પ્રકારો અને કાર્ય", """
 <p><b>કાર્ય:</b> વધારાની energy kinetic energy રૂપે સંગ્રહવી અને જરૂર પડે ત્યારે આપવી — જેથી speed ની fluctuation ઘટે અને engine સરખી રીતે ચાલે.</p>
@@ -366,7 +371,8 @@ C4 = {
 <li><b>6) High-velocity flywheel (composite/advanced):</b> energy storage માટે (flywheel battery), vacuum માં ઊંચી ઝડપે.</li>
 </ul>
 <p><b>પસંદગી:</b> જરૂરી I, ઝડપ (rim speed v = πDN/60), material ની σ = ρv² મર્યાદા, જગ્યા અને ખર્ચ પ્રમાણે. ઊંચી v માટે cast iron ને બદલે steel/composite વપરાય.</p>
-"""),
+
+{{FIG:flywheel_rim}}"""),
 
 "gear_num": ("Compound gear train નું numerical — verified જવાબ", """
 <p><b>પેપર 4 (W-2025 OLD) Q.4(b):</b> gear A–F ના દાંત 20, 50, 25, 75, 26, 65; N<sub>A</sub> = 975 rpm. N<sub>F</sub> અને speed ratio શોધો.</p>
@@ -394,7 +400,8 @@ C4 = {
 <li><b>2) Inertia governor</b> — ફરતા ભાગોના <b>inertia</b> નો ઉપયોગ (ઝડપ બદલાય ત્યારે જ પ્રતિક્રિયા — ઝડપી પણ ઓછી ચોકસાઈ).</li>
 </ul>
 <p><b>શબ્દાવલિ:</b> height (h), equilibrium speed, mean equilibrium speed, sleeve lift, sensitiveness, stability, isochronism, hunting, governor effort અને power.</p>
-"""),
+
+{{FIG:porter_governor}}"""),
 
 "hydro": ("Hydrodynamic lubrication નો સિદ્ધાંત (4 marks)", """
 <p><b>સિદ્ધાંત:</b> જ્યારે શાફ્ટ (journal) bearing માં ફરે છે, ત્યારે lubricant (તેલ) શાફ્ટની સપાટી સાથે ખેંચાઈને બે સપાટી વચ્ચે <b>પાતળું પટલ (film)</b> બનાવે. શાફ્ટ ની ઝડપ વધતાં તેલ <b>wedge</b> આકારે ભરાય અને દબાણ ઊભું કરે, જેથી શાફ્ટ ઊંચકાઈ જાય — સપાટીઓ સ્પર્શે જ નહીં.</p>
