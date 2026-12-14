@@ -1829,7 +1829,7 @@
   "marks": 7,
   "text": "Explain the function of flywheel. State the difference between flywheel and governor.",
   "or": false,
-  "topic": "governor"
+  "topic": "fly_vs_gov"
  },
  {
   "paper": 5,
@@ -1989,7 +1989,7 @@
   "marks": 7,
   "text": "Explain function of flywheel and difference between flywheel and governor.",
   "or": false,
-  "topic": "governor"
+  "topic": "fly_vs_gov"
  },
  {
   "paper": 7,
