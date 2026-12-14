@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOM (DI03000141 / 4331901) — છેલ્લા 10 વર્ષનાં પેપર: બધા પ્રશ્નોના verified ઉકેલ + આકૃતિઓ</title>
+<style>
+  :root{
+    --ink:#16202b; --muted:#5b6b7c; --line:#d8e0e8; --bg:#f6f8fb;
+    --brand:#0f4c81; --brand2:#0b7a5b; --warn:#8a4b00; --warnbg:#fff6e6;
+    --sollbg:#eef7f2; --qbg:#ffffff; --accent:#c2410c;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Noto Sans Gujarati","Shruti","Nirmala UI",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    line-height:1.7;font-size:16px;}
+  .wrap{max-width:1080px;margin:0 auto;padding:24px 18px 80px}
+  header.hero{background:linear-gradient(135deg,#0f4c81,#0b7a5b);color:#fff;border-radius:16px;padding:26px 24px;box-shadow:0 10px 24px rgba(15,76,129,.18)}
+  header.hero h1{margin:0 0 8px;font-size:1.45rem;line-height:1.35}
+  header.hero .sub{opacity:.96;font-size:.98rem}
+  .badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .badge{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:4px 10px;border-radius:999px;font-size:.82rem}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:18px 0;box-shadow:0 2px 8px rgba(16,32,48,.04)}
+  h2{font-size:1.22rem;margin:6px 0 10px;color:var(--brand);border-bottom:3px solid #e7eef5;padding-bottom:8px}
+  h3{font-size:1.05rem;margin:16px 0 8px;color:#123}
+  h4{font-size:.97rem;margin:14px 0 6px;color:var(--brand2)}
+  p{margin:8px 0}
+  ul,ol{margin:8px 0 8px 22px;padding:0}
+  li{margin:4px 0}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.93rem}
+  th,td{border:1px solid var(--line);padding:7px 10px;vertical-align:top;text-align:left}
+  th{background:#eef3f8;color:#123;font-weight:600}
+  tbody tr:nth-child(even){background:#fafcfe}
+  .toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin-top:10px}
+  .toc a{display:block;text-decoration:none;color:var(--brand);background:#f2f7fb;border:1px solid #dbe7f1;border-radius:10px;padding:9px 12px;font-size:.92rem}
+  .toc a:hover{background:#e6f0f8}
+  .note{background:var(--warnbg);border-left:5px solid #f0a202;border-radius:8px;padding:12px 14px;margin:14px 0;font-size:.95rem;color:#4a2f00}
+  .ok{background:#eef7f2;border-left:5px solid #0b7a5b;border-radius:8px;padding:12px 14px;margin:14px 0;font-size:.95rem;color:#0b3d2c}
+  .paper{border:2px solid #dfe7ee;border-radius:16px;overflow:hidden;margin:26px 0;background:#fff}
+  .paper-head{background:#0f4c81;color:#fff;padding:12px 18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;align-items:center}
+  .paper-head h2{color:#fff;border:0;margin:0;padding:0;font-size:1.08rem}
+  .paper-head .meta{font-size:.82rem;opacity:.95}
+  .paper-body{padding:6px 18px 18px}
+  .qhead{display:flex;gap:10px;align-items:baseline;margin:20px 0 4px;padding:8px 12px;background:#eef3f8;border-radius:8px;border-left:4px solid var(--brand);font-size:.98rem}
+  .qhead .qn{font-weight:700;color:var(--brand);white-space:nowrap}
+  .qhead .qm{margin-left:auto;font-size:.85rem;color:var(--muted);white-space:nowrap}
+  .sol{background:var(--sollbg);border:1px solid #cfe6da;border-left:4px solid var(--brand2);border-radius:10px;padding:12px 14px;margin:8px 0 4px}
+  .sol .lbl{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.4px;color:#0b6b50;background:#d8efe4;border-radius:6px;padding:2px 8px;margin-bottom:6px}
+  .step{margin:6px 0;padding-left:14px;border-left:2px dashed #c3d6e6}
+  code,.m{font-family:"Cambria Math",Cambria,"DejaVu Serif",Georgia,serif;background:#f4f7fa;border:1px solid #e3ebf2;border-radius:4px;padding:1px 5px;font-size:.95em}
+  p.m{display:block;text-align:center;font-size:1.02em;padding:6px 8px}
+  .ans{font-weight:700;color:#0b5d43}
+  .or{text-align:center;font-weight:700;color:var(--accent);margin:16px 0;letter-spacing:2px;font-size:.9rem}
+  .kbd{font-size:.87rem;color:var(--muted)}
+  figure.fig{margin:14px 0;padding:8px;background:#fff;border:1px solid #e3ebf2;border-radius:10px;text-align:center}
+  figure.fig svg{max-width:100%;height:auto}
+  footer{margin-top:30px;color:var(--muted);font-size:.88rem;text-align:center}
+  .printbtn{position:fixed;right:18px;bottom:18px;background:var(--brand);color:#fff;border:0;border-radius:999px;padding:12px 20px;font-size:.95rem;cursor:pointer;box-shadow:0 8px 20px rgba(15,76,129,.3)}
+  .top{position:fixed;left:18px;bottom:18px;background:#fff;color:var(--brand);border:1px solid #cfe0ee;border-radius:999px;padding:10px 16px;font-size:.9rem;text-decoration:none;box-shadow:0 6px 16px rgba(16,32,48,.12)}
+  @media print{
+    body{background:#fff;font-size:11pt}
+    .printbtn,.toc,.top{display:none}
+    .card,.paper{box-shadow:none}
+    .paper{break-inside:auto;border:1px solid #999}
+    .paper-head{background:#0f4c81!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .sol{background:#f4f8f6!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    figure.fig{break-inside:avoid}
+    a{color:var(--ink);text-decoration:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <h1>Theory of Machines and Mechanisms — DI03000141 (old code 4331901)<br>છેલ્લા 10 વર્ષનાં GTU પેપર · બધા પ્રશ્નોના verified ઉકેલ + હાથે દોરેલી આકૃતિઓ</h1>
+  <div class="sub">GTU Diploma Sem-3 Mechanical · 10 papers (Summer 2023 → Summer 2026) · દરેક પ્રશ્નનો જવાબ ગુજરાતીમાં · ન્યુમેરિકલ સ્ટેપ-બાય-સ્ટેપ ગણીને ચકાસેલા · cam profile, velocity diagram, clutch/brake, gear train, balancing ની આકૃતિઓ સાથે</div>
+  <div class="badges">
+    <span class="badge">10 papers · 70 marks દરેક</span>
+    <span class="badge">Q1(a)3 + (b)4 + (c)7</span>
+    <span class="badge">Q2–Q5 (3+4+7) OR સાથે</span>
+    <span class="badge">100+ જવાબ</span>
+    <span class="badge">બધી આકૃતિઓ આ ડોક્યુમેન્ટમાં જ</span>
+  </div>
+</header>
+
+<div class="card">
+  <h2>આ ડોક્યુમેન્ટ કેવી રીતે વાપરવું</h2>
+  <ul>
+    <li>નીચે <b>10 પેપર</b> છે — દરેક પેપરમાં પ્રશ્ન જેમ છે તેમ (English) પછી <b>ગુજરાતીમાં સંપૂર્ણ ઉકેલ</b>.</li>
+    <li>ન્યુમેરિકલ પ્રશ્નોમાં દરેક step અલગ લખેલો છે અને અંતે <span class="ans">જવાબ</span> લીલા રંગમાં — બધા આંકડા ફરી ગણીને ચકાસેલા છે.</li>
+    <li>દરેક graphical પ્રશ્ન (cam profile, velocity diagram, clutch, brake, gear train, balancing polygon, governor) સાથે <b>હાથે દોરેલા જેવી આકૃતિ</b> આપેલી છે — પરીક્ષામાં એ જ પદ્ધતિથી દોરવાનું.</li>
+    <li>જ્યાં પ્રશ્નમાં data અધૂરો હોય ત્યાં <b>assumption સ્પષ્ટ લખેલી</b> છે (GTU પેપરમાં “make suitable assumptions” લખેલું હોય છે).</li>
+    <li>મોબાઇલમાં ખોલો તો આકૃતિઓ zoom કરી શકાય; print કરવા નીચે જમણે આપેલું બટન વાપરો.</li>
+  </ul>
+  <div class="ok"><b>Verified કેવી રીતે?</b> દરેક ન્યુમેરિકલ અલગ Python સ્ક્રિપ્ટ (<code>build/verify.py</code>) થી ફરી ગણીને મેળવવામાં આવ્યા છે — torque, tension, પાવર, teeth, radius, mass વગેરેના આંકડા સીધા સૂત્રમાં મૂકીને ચકાસ્યા છે. કોઈ આંકડો ધારેલો નથી.</div>
+</div>
+
+<div class="card">
+  <h2>પેપર ઇન્ડેક્સ</h2>
+  <div class="toc">
+    <a href="#p1">Paper 1 — Summer 2026 (4331901)</a>
+    <a href="#p2">Paper 2 — Winter 2024 (4331901)</a>
+    <a href="#p3">Paper 3 — Summer 2023 (4331901)</a>
+    <a href="#p4">Paper 4 — Winter 2025 (4331901, OLD)</a>
+    <a href="#p5">Paper 5 — Summer 2024 (4331901)</a>
+    <a href="#p6">Paper 6 — Winter 2022 (4331901)</a>
+    <a href="#p7">Paper 7 — Summer 2025 (4331901)</a>
+    <a href="#p8">Paper 8 — Winter 2023 (4331901)</a>
+    <a href="#p9">Paper 9 — Winter 2025 (DI03000141)</a>
+    <a href="#p10">Paper 10 — Summer 2026 (DI03000141)</a>
+  </div>
+  <h4>પેપરનું સ્વરૂપ (દરેક પેપરમાં એ જ)</h4>
+  <table>
+    <thead><tr><th>પ્રશ્ન</th><th>પ્રકાર</th><th>માર્ક્સ</th></tr></thead>
+    <tbody>
+      <tr><td>Q.1 (a), (b)</td><td>ટૂંકી વ્યાખ્યા / ભેદ / સૂચિ</td><td>3 + 4</td></tr>
+      <tr><td>Q.1 (c)</td><td>Cam profile દોરવાનું (OR સાથે)</td><td>7</td></tr>
+      <tr><td>Q.2 (a), (b), (c)</td><td>Mechanism / velocity diagram + friction (theory કે numerical)</td><td>3 + 4 + 7</td></tr>
+      <tr><td>Q.3 (a), (b), (c)</td><td>Clutch / brake / bearing (derivation કે numerical)</td><td>3 + 4 + 7</td></tr>
+      <tr><td>Q.4 (a), (b), (c)</td><td>Belt / gear train / flywheel / governor</td><td>3 + 4 + 7</td></tr>
+      <tr><td>Q.5 (a), (b), (c)</td><td>Vibration / balancing / governor</td><td>3 + 4 + 7</td></tr>
+    </tbody>
+  </table>
+</div>

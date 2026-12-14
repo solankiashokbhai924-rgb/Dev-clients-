@@ -1,0 +1,282 @@
+<section class="paper" id="p9">
+  <div class="paper-head"><h2>Paper 9 — Winter 2025 (DI03000141, new code)</h2><span class="meta">70 marks · 3 hours</span></div>
+  <div class="paper-body">
+
+    <div class="qhead"><span class="qn">Q.1 (a)</span><span>Define: 1) Element 2) Structure 3) Machine.</span><span class="qm">03</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <ol>
+        <li><b>Element (link):</b> machine નો સૌથી નાનો rigid ભાગ જે બીજા ભાગ સાથે સાપેક્ષ ગતિ કરે કે ન કરે પણ જેના પરના બે બિંદુ વચ્ચેનું અંતર ન બદલાય.</li>
+        <li><b>Structure:</b> links નું એવું જોડાણ જેમાં કોઈ સાપેક્ષ ગતિ શક્ય ન હોય (F = 0) — ભાર સહન કરવા માટે (bridge, truss).</li>
+        <li><b>Machine:</b> links નું એવું જોડાણ જેમાં સાપેક્ષ ગતિ થાય (F ≥ 1) અને ઉપયોગી કાર્ય કરે / ઊર્જા રૂપાંતર કરે (lathe, pump, engine).</li>
+      </ol>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.1 (b)</span><span>Explain any one inversion of four bar chain mechanism with figure.</span><span class="qm">04</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p><b>Beam engine</b> (four bar chain નું inversion — beam fixed link): beam ના મધ્ય pivot પર oscillate; એક છેડે crank + connecting rod અને બીજા છેડે piston rod. Crank ની rotary ગતિ → beam oscillating → piston reciprocating.</p>
+      <figure class="fig">{{FIG:beam_engine}}</figure>
+      <p class="kbd">બીજા inversions: coupling rod of locomotive (double crank), Watt straight-line mechanism, pantograph.</p>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.1 (c)</span><span>Explain single slider crank mechanism and its velocity diagram with neat sketch.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p><b>રચના:</b> 4 links — frame (fixed), crank OA = r, connecting rod AB = l, slider B. F = 3(4−1) − 2(4) = 1.</p>
+      <p>Slider નું displacement: x = r(1 − cosθ) + l(1 − √(1 − (r/l)² sin²θ))</p>
+      <h4>Velocity diagram</h4>
+      <ol>
+        <li>v<sub>A</sub> = ω·r, OA ને લંબ → o થી oa દોરો.</li>
+        <li>v<sub>B</sub> ની દિશા line of stroke ની સમાંતર; o માંથી તે રેખા દોરો.</li>
+        <li>a માંથી AB ને લંબ રેખા દોરો; છેદબિંદુ b.</li>
+        <li>ob = v<sub>B</sub> (slider નો વેગ), ab = v<sub>BA</sub> ⇒ ω<sub>AB</sub> = ab/AB.</li>
+        <li>Acceleration: a<sub>B</sub> = a<sub>A</sub> + a<sup>r</sup><sub>BA</sub> + a<sup>t</sup><sub>BA</sub>, જ્યાં a<sup>r</sup><sub>BA</sub> = v<sub>BA</sub>²/AB.</li>
+      </ol>
+      <figure class="fig">{{FIG:vel_slider_crank}}</figure>
+    </div>
+
+    <div class="or">OR</div>
+
+    <div class="qhead"><span class="qn">Q.1 (c) OR</span><span>Classify Kinematic Pair and explain any one from each classification.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <table>
+        <thead><tr><th>Classification</th><th>પ્રકાર</th><th>ઉદાહરણ</th></tr></thead>
+        <tbody>
+          <tr><td>સંપર્ક પ્રમાણે</td><td>Lower pair / Higher pair</td><td>shaft-bearing / cam-follower</td></tr>
+          <tr><td>ગતિ પ્રમાણે</td><td>Sliding, Turning, Rolling, Screw, Spherical</td><td>piston-cylinder, shaft-bearing, wheel-road, nut-bolt, ball-socket</td></tr>
+          <tr><td>Constraint પ્રમાણે</td><td>Completely / Incompletely / Successfully constrained</td><td>piston-cylinder / square block on round shaft / foot-step shaft</td></tr>
+          <tr><td>DOF પ્રમાણે</td><td>Class I (1 DOF) … Class V (5 DOF)</td><td>turning pair = class I, sphere-plane = class III</td></tr>
+          <tr><td>જોડાણ પ્રમાણે</td><td>Closed / Unclosed (force closed)</td><td>shaft-bearing / cam with spring follower</td></tr>
+        </tbody>
+      </table>
+      <figure class="fig">{{FIG:constrained_types}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.2 (a)</span><span>State types of thrust bearing and explain any one with figure.</span><span class="qm">03</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p><b>Types:</b> foot step, collar (single/multi), flat pivot, conical pivot, Michell tilting pad, ball/roller thrust bearing.</p>
+      <p><b>Conical pivot (વિગત):</b> shaft નો છેડો શંકુ આકારનો; bearing માં શંકુ જેવી સીટ. દબાણ વધુ સમાન રહે અને shaft સ્વયં કેન્દ્રિત થાય. Torque: UP → T = (2/3)μW r/sinα ; UW → T = ½μW r/sinα.</p>
+      <figure class="fig">{{FIG:pivot_conical}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.2 (b)</span><span>Enlist types of CAM and Follower and explain any one CAM &amp; Follower.</span><span class="qm">04</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p><b>Cams:</b> disc/plate, cylindrical, wedge, spherical, globoidal. <b>Followers:</b> knife-edge, roller, flat-faced, spherical-faced; radial/offset; reciprocating/oscillating.</p>
+      <p><b>Disc cam:</b> ફરતી પ્લેટ પર profile બનાવેલી હોય; સૌથી વધુ વપરાય. <b>Roller follower:</b> rolling સંપર્ક થી ઘસારો ઓછો; profile = pitch curve ની inner envelope.</p>
+      <figure class="fig">{{FIG:c_p9b}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.2 (c)</span><span>Cam: knife-edge, lift 50 mm, SHM 120° rise, dwell 30°, return 120° UAR, dwell 90°; min dia 50 mm, axis through cam axis, CCW.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p>h = 50, r<sub>b</sub> = 25, CCW, offset 0.</p>
+      <ol>
+        <li>Base circle R25 અને prime circle R75 દોરો; 360° ને 30° ના 12 ભાગમાં વહેંચો.</li>
+        <li>Displacement diagram: 120° SHM, 30° dwell, 120° UAR fall (60° acc + 60° ret), 90° dwell.</li>
+        <li>CCW હોવાથી બિંદુઓ ઘડિયાળની દિશામાં લેવાય (angle = −90° − θ).</li>
+        <li>દરેક સ્થિતિ પર (25 + s) અંતરે બિંદુ → smooth profile.</li>
+      </ol>
+      <figure class="fig">{{FIG:c_p9a}}</figure>
+    </div>
+
+    <div class="or">OR</div>
+
+    <div class="qhead"><span class="qn">Q.2 (a) OR</span><span>Explain Selection Criteria for Drive Selection in Power Transmission.</span><span class="qm">03</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <ul>
+        <li><b>Power અને torque</b> કેટલું transmit કરવાનું છે.</li>
+        <li><b>Speed અને speed ratio</b> (ચોક્કસ ratio જોઈએ તો gear/chain, flexible જોઈએ તો belt).</li>
+        <li><b>Shafts વચ્ચેનું અંતર</b> — વધુ હોય તો belt/rope, ઓછું હોય તો gear.</li>
+        <li><b>Shafts ની ગોઠવણી</b> — સમાંતર/છેદતા/offset.</li>
+        <li><b>Environment</b> — dust, moisture, temperature, corrosive.</li>
+        <li><b>Cost, maintenance, space, life</b> અને <b>slip ની જરૂરિયાત</b> (overload protection).</li>
+      </ul>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.2 (b) OR</span><span>Define: 1) Base circle 2) Cam profile 3) Lift 4) Dwell.</span><span class="qm">04</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <ul>
+        <li><b>Base circle:</b> cam ના કેન્દ્રથી સૌથી નાનું વર્તુળ (follower lowest position ને સ્પર્શે).</li>
+        <li><b>Cam profile:</b> cam ની બહારની સપાટીનો આકાર જે follower ની ગતિ નક્કી કરે.</li>
+        <li><b>Lift (stroke):</b> follower નું મહત્તમ displacement (highest − lowest position).</li>
+        <li><b>Dwell:</b> cam ફરતું હોવા છતાં follower સ્થિર રહે તે સમય/કોણ.</li>
+      </ul>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.2 (c) OR</span><span>Roller follower cam: lift 25 mm, roller dia 16 mm, least radius 32 mm, SHM 120° rise, dwell 30°, 90° UV fall, dwell 120°.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p>h = 25, r<sub>b</sub> = 32, roller r = 8 ⇒ pitch radius 40, max 65.</p>
+      <ol>
+        <li>Base circle R32, pitch circle R40, roller R8 દોરો; 360° ને 30° ભાગમાં વહેંચો.</li>
+        <li>Displacement diagram: 120° SHM, 30° dwell, 90° UV fall, 120° dwell.</li>
+        <li>દરેક સ્થિતિ પર roller centre (40 + s) અંતરે → pitch curve.</li>
+        <li>Roller વર્તુળોની inner envelope = cam profile.</li>
+      </ol>
+      <figure class="fig">{{FIG:c_p9b}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.3 (a)</span><span>Explain velocity ratio of simple belt drive with figure.</span><span class="qm">03</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p>Belt slip વગર: પરિઘીય વેગ સરખો ⇒ πD<sub>1</sub>N<sub>1</sub> = πD<sub>2</sub>N<sub>2</sub></p>
+      <p class="m">⇒ N<sub>2</sub>/N<sub>1</sub> = D<sub>1</sub>/D<sub>2</sub></p>
+      <p>Slip s હોય તો: N<sub>2</sub>/N<sub>1</sub> = (D<sub>1</sub>/D<sub>2</sub>)(1 − s). Belt ની ઝડપ v = πD<sub>1</sub>N<sub>1</sub>/60.</p>
+      <figure class="fig">{{FIG:belt_open}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.3 (b)</span><span>Explain single plate clutch with figure.</span><span class="qm">04</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p>Flywheel (driving) + friction plate (driven, splined) + pressure plate + springs + cover + release bearing. Springs દબાવે ત્યારે engaged; pedal દબાવતાં disengaged. T = ½μW(r<sub>1</sub>+r<sub>2</sub>) (UW).</p>
+      <figure class="fig">{{FIG:clutch_single}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.3 (c)</span><span>Conical bearing: axial load 15 kN, outer radius = 3 × inner, cone angle 120°, μ = 0.05, 120 rpm, p = 0.35 MN/m². Find radii and power lost (uniform pressure).</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <div class="step"><b>Step 1 — Pressure-area સંબંધ:</b> W = p·π(r<sub>o</sub>² − r<sub>i</sub>²) ⇒ 15 000 = 0.35×10⁶ × π (r<sub>o</sub>² − r<sub>i</sub>²)<br>
+      ⇒ r<sub>o</sub>² − r<sub>i</sub>² = 0.013642 m²</div>
+      <div class="step"><b>Step 2 — r<sub>o</sub> = 3r<sub>i</sub>:</b> 9r<sub>i</sub>² − r<sub>i</sub>² = 8r<sub>i</sub>² = 0.013642 ⇒ r<sub>i</sub> = <b>41.29 mm</b>, r<sub>o</sub> = <b>123.88 mm</b></div>
+      <div class="step"><b>Step 3 — Torque (UP, conical):</b> α = 60°, sinα = 0.866<br>
+      T = (2/3)μW(r<sub>o</sub>³ − r<sub>i</sub>³)/[(r<sub>o</sub>² − r<sub>i</sub>²)·sinα]<br>
+      = (2/3)(0.05)(15 000)(0.0019019 − 0.0000704)/(0.013642 × 0.866) = 500 × 0.13426/0.866 = <b>77.48 N·m</b></div>
+      <div class="step"><b>Step 4 — Power:</b> ω = 2π×120/60 = 12.566 rad/s ⇒ P = 77.48 × 12.566 = 974 W</div>
+      <p class="ans">જવાબ: r<sub>i</sub> = 41.29 mm, r<sub>o</sub> = 123.88 mm, T = 77.48 N·m, P = 0.97 kW.</p>
+      <figure class="fig">{{FIG:pivot_conical}}</figure>
+    </div>
+
+    <div class="or">OR</div>
+
+    <div class="qhead"><span class="qn">Q.3 (a) OR</span><span>Differentiate between brake and Dynamometer.</span><span class="qm">03</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p>Brake — ઝડપ ઘટાડવા/રોકવા (energy waste); dynamometer — torque/power માપવા (energy શોષાય પણ ધ્યેય માપન). Brake: block/band/disc. Dynamometer: Prony, rope brake, eddy current.</p>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.3 (b) OR</span><span>Explain equation of force for differential band brake with figure.</span><span class="qm">04</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p>Band ના બંને છેડા lever સાથે જોડાય; fulcrum વિશે moments:</p>
+      <p class="m">P·a = T<sub>1</sub>·x − T<sub>2</sub>·y</p>
+      <p>જ્યાં T<sub>1</sub>/T<sub>2</sub> = e<sup>μθ</sup>, અને brake torque T = (T<sub>1</sub> − T<sub>2</sub>)r.</p>
+      <ul>
+        <li>જો T<sub>1</sub>x = T<sub>2</sub>y થાય તો P = 0 — brake <b>self-locking</b>.</li>
+        <li>જો T<sub>1</sub>x &lt; T<sub>2</sub>y થાય તો brake સ્વયં લાગી જાય (self-energizing) — ટાળવું.</li>
+        <li>Drum ની ફરવાની દિશા બદલાય તો T<sub>1</sub>, T<sub>2</sub> ની ભૂમિકા બદલાય.</li>
+      </ul>
+      <figure class="fig">{{FIG:brake_diff_band}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.3 (c) OR</span><span>Multi-plate clutch: 55 kW at 1800 rpm, p ≤ 160 kN/m², external dia 130 mm, internal dia = 0.7 × external, μ = 0.1, uniform pressure → plates.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <div class="step"><b>Step 1 — Torque:</b> T = 55 000/(2π×1800/60) = <b>291.8 N·m</b></div>
+      <div class="step"><b>Step 2 — Radii:</b> r<sub>o</sub> = 65 mm = 0.065 m, r<sub>i</sub> = 0.7×65 = 45.5 mm = 0.0455 m</div>
+      <div class="step"><b>Step 3 — Axial force (UP):</b> W = pπ(r<sub>o</sub>² − r<sub>i</sub>²) = 160 000 × π × (0.004225 − 0.002070) = <b>1083.1 N</b></div>
+      <div class="step"><b>Step 4 — Torque per pair:</b> T<sub>1</sub> = (2/3)μW(r<sub>o</sub>³ − r<sub>i</sub>³)/(r<sub>o</sub>² − r<sub>i</sub>²)<br>
+      = (2/3)(0.1)(1083.1)(180 424/2154.75 mm) = (2/3)(108.31)(0.08373) = <b>6.05 N·m</b></div>
+      <div class="step"><b>Step 5 — Pairs:</b> n = 291.8/6.05 = <b>48.3 ⇒ 49 pairs</b></div>
+      <div class="step"><b>Step 6 — Plates:</b> plates = n + 1 = <b>50</b></div>
+      <p class="ans">જવાબ: 50 plates (49 pairs). નોંધ: plate નો વ્યાસ નાનો (130 mm) અને permissible pressure ઓછું (0.16 N/mm²) હોવાથી axial force માત્ર 1083 N મળે — તેથી ઘણા plates જરૂરી બને છે.</p>
+      <figure class="fig">{{FIG:clutch_multi}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.4 (a)</span><span>State types of flywheel and functions of flywheel.</span><span class="qm">03</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p><b>Types:</b> solid disc flywheel, rim (spoked) flywheel, split flywheel, high-velocity flywheel.</p>
+      <p><b>Functions:</b> speed fluctuation ઘટાડવી, વધારાની ઊર્જા સંગ્રહવી/પૂરી પાડવી, શોક/આંચકા શોષવા, engine ને સ્મૂથ ચલાવવું (I = ΔE/(ω²C<sub>s</sub>)).</p>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.4 (b)</span><span>Explain simple Watt governor with figure.</span><span class="qm">04</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p>Spindle ના ઉપરના pivot થી બે arms વડે balls; નીચેના links વડે sleeve. Speed વધે → balls બહાર (r વધે) → sleeve નીચે → throttle ઘટે. mω²r = W tanα ; h = g/ω² = 895/N².</p>
+      <figure class="fig">{{FIG:watt_governor}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.4 (c)</span><span>Pulley 2.0 m dia at 250 rpm transmits 40 kW; arc of contact = 11/24 of circumference, μ = 0.3 → tensions.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <div class="step"><b>Step 1:</b> v = π×2.0×250/60 = <b>26.18 m/s</b></div>
+      <div class="step"><b>Step 2:</b> T<sub>1</sub> − T<sub>2</sub> = 40 000/26.18 = <b>1527.9 N</b></div>
+      <div class="step"><b>Step 3:</b> θ = (11/24)×360° = 165° = 2.8798 rad ; μθ = 0.8639 ⇒ e<sup>μθ</sup> = <b>2.3725</b></div>
+      <div class="step"><b>Step 4:</b> T<sub>2</sub> = 1527.9/1.3725 = <b>1113.2 N</b>, T<sub>1</sub> = 2.3725 × 1113.2 = <b>2641.1 N</b></div>
+      <p class="ans">જવાબ: T<sub>1</sub> = 2641.1 N, T<sub>2</sub> = 1113.2 N.</p>
+    </div>
+
+    <div class="or">OR</div>
+
+    <div class="qhead"><span class="qn">Q.4 (a) OR</span><span>Define: 1) Module 2) Pitch 3) Circular pitch.</span><span class="qm">03</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <ul>
+        <li><b>Module (m):</b> m = d/T (mm) — gear ની size નું મુખ્ય માપ.</li>
+        <li><b>Pitch (pitch of gear):</b> pitch circle પર એક દાંત અને તેના પડોશી દાંતના સંબંધિત બિંદુ વચ્ચેનું અંતર (કે દાંતની ગોઠવણીનું માપ).</li>
+        <li><b>Circular pitch (p<sub>c</sub>):</b> p<sub>c</sub> = πd/T = πm — pitch circle પરનું ચાપ-અંતર.</li>
+      </ul>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.4 (b) OR</span><span>Draw turning moment diagram of four stroke cycle engine. Also state use of TMD.</span><span class="qm">04</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p>720° માં એક મોટું positive loop (expansion) અને ત્રણ નાના negative loops. <b>ઉપયોગ:</b> work per cycle (ક્ષેત્રફળ), mean torque, ΔE ⇒ flywheel, engine uniformity નું મૂલ્યાંકન.</p>
+      <figure class="fig">{{FIG:tmd_4stroke}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.4 (c) OR</span><span>Engine 120 rpm, 300 kW, C<sub>e</sub> = 0.1, speed ±5%, k = 2 m → mass of flywheel.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <div class="step">ω = 2π×120/60 = 12.566 rad/s ; T<sub>mean</sub> = 300 000/12.566 = 23 873 N·m</div>
+      <div class="step">W<sub>cycle</sub> (4-stroke = 4π) = 23 873 × 12.566 = <b>300 000 J</b> ; ΔE = 0.1×300 000 = <b>30 000 J</b></div>
+      <div class="step">C<sub>s</sub> = 0.10 ; I = 30 000/(157.9 × 0.10) = <b>1900 kg·m²</b></div>
+      <div class="step">m = I/k² = 1900/4 = <b>475 kg</b></div>
+      <p class="ans">જવાબ: m = 475 kg (I = 1900 kg·m²).</p>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.5 (a)</span><span>Explain need of balancing. Describe the effect of unbalance.</span><span class="qm">03</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p><b>જરૂરિયાત:</b> ફરતા કે આગળ-પાછળ જતા masses નું unbalance → shaft પર અસંતુલિત centrifugal force/couple → vibration. તેથી bearing load, ઘસારો અને noise ઘટાડવા balancing જરૂરી.</p>
+      <p><b>અસરો:</b> vibration અને noise, bearing પર વધારાનો ભાર, ઘસારો/થાક (fatigue), energy loss, ઉષ્મા, મશીનની accuracy ઘટે, foundation પર આંચકા, આખરે ભાગ તૂટે.</p>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.5 (b)</span><span>Explain the balancing of single rotating mass by two masses rotating in different planes.</span><span class="qm">04</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p>m mass r પર ફરે; તેને બે planes માં m<sub>1</sub> (r<sub>1</sub>) અને m<sub>2</sub> (r<sub>2</sub>) વડે સંતુલિત કરવું.</p>
+      <p class="m">Force balance: m r = m<sub>1</sub>r<sub>1</sub> + m<sub>2</sub>r<sub>2</sub> (vector)</p>
+      <p class="m">Couple balance: m r·a = m<sub>1</sub>r<sub>1</sub>·b + m<sub>2</sub>r<sub>2</sub>·c (reference plane થી અંતર)</p>
+      <p>બંને masses 180° વિરુદ્ધ દિશામાં રાખવાથી ΣF = 0 અને ΣM = 0.</p>
+      <figure class="fig">{{FIG:two_plane}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.5 (c)</span><span>Analyze the steps for analytical method for balancing several masses in one plane.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <ol>
+        <li>દરેક mass અને તેના radius of rotation નોંધો; m·r ગણો.</li>
+        <li>એક સંદર્ભ દિશા લઈને દરેક mass નો કોણ θ નક્કી કરો.</li>
+        <li>દરેક m·r ના ઘટકો: X<sub>i</sub> = m<sub>i</sub>r<sub>i</sub>cosθ<sub>i</sub>, Y<sub>i</sub> = m<sub>i</sub>r<sub>i</sub>sinθ<sub>i</sub>.</li>
+        <li>બેરજોડ: ΣX અને ΣY.</li>
+        <li>R = √(ΣX² + ΣY²) ; θ<sub>R</sub> = tan⁻¹(ΣY/ΣX) (ચતુર્થ પ્રમાણે ખૂણો સુધારો).</li>
+        <li>m<sub>b</sub> = R/r<sub>b</sub> ; દિશા = θ<sub>R</sub> + 180°.</li>
+        <li>ચકાસણી: બળ અને couple બંને સંતુલિત (એક plane હોવાથી couple શૂન્ય).</li>
+      </ol>
+      <figure class="fig">{{FIG:balance_polygon}}</figure>
+    </div>
+
+    <div class="or">OR</div>
+
+    <div class="qhead"><span class="qn">Q.5 (a) OR</span><span>Give Classification of Vibration.</span><span class="qm">03</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p>(1) Free / forced (2) Damped / undamped (3) Longitudinal / transverse / torsional (4) Linear / non-linear (5) Deterministic / random (6) Single DOF / multi DOF / continuous.</p>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.5 (b) OR</span><span>Describe: 1) Degree of freedom 2) Cycle 3) Amplitude 4) Resonance.</span><span class="qm">04</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <ul>
+        <li><b>DOF:</b> સિસ્ટમના mass ની સ્થિતિ નક્કી કરવા જરૂરી સ્વતંત્ર coordinates ની સંખ્યા.</li>
+        <li><b>Cycle:</b> એક પૂરી દોલન-પ્રક્રિયા (સંતુલન → એક છેડો → બીજો છેડો → સંતુલન).</li>
+        <li><b>Amplitude:</b> સંતુલન સ્થિતિથી મહત્તમ displacement.</li>
+        <li><b>Resonance:</b> forcing frequency = natural frequency થતાં amplitude અત્યંત વધે તે સ્થિતિ.</li>
+      </ul>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.5 (c) OR</span><span>Describe graphical method for balancing several masses in one plane.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <ol>
+        <li>Scale નક્કી કરો (1 cm = k kg·m).</li>
+        <li>સંદર્ભ દિશા પર m<sub>1</sub>r<sub>1</sub> નો vector oa દોરો.</li>
+        <li>ક્રમશઃ ab, bc, cd — દરેક mass ના સાપેક્ષ કોણે.</li>
+        <li>છેલ્લા બિંદુથી o સુધી closing side = R.</li>
+        <li>m<sub>b</sub> = R/r<sub>b</sub> ; દિશા R થી 180° વિરુદ્ધ.</li>
+        <li>Polygon બંધ થાય એટલે Σmr = 0 — balancing પૂર્ણ.</li>
+      </ol>
+      <figure class="fig">{{FIG:balance_polygon}}</figure>
+    </div>
+
+  </div>
+</section>

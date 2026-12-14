@@ -1,0 +1,371 @@
+<section class="paper" id="p2">
+  <div class="paper-head"><h2>Paper 2 — Winter 2024 (4331901)</h2><span class="meta">70 marks · 3 hours</span></div>
+  <div class="paper-body">
+
+    <div class="qhead"><span class="qn">Q.1 (a)</span><span>Define: 1) Sliding pair 2) Higher pair 3) Mechanism.</span><span class="qm">03</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <ol>
+        <li><b>Sliding pair:</b> જ્યારે બે links એવી રીતે જોડાયેલા હોય કે તેમાં ફક્ત <b>સરકવાની (sliding)</b> ગતિ શક્ય હોય અને ફરવાની (turning) ગતિ ન હોય, ત્યારે તેને sliding pair કહે છે. તે lower pair છે (1 DOF). દા.ત. piston અને cylinder, slider અને guide, machine bed પર slide થતો tail stock.</li>
+        <li><b>Higher pair:</b> જ્યારે બે links વચ્ચે <b>બિંદુ કે રેખા</b> (point or line contact) જેટલો જ સંપર્ક હોય, ત્યારે તેને higher pair કહે છે. તેમાં બે પ્રકારની ગતિ (sliding + rolling) શક્ય હોય — DOF = 2. દા.ત. cam અને follower, બે gear ના દાંત, belt અને pulley, ball bearing માં ball અને race.</li>
+        <li><b>Mechanism:</b> જ્યારે kinematic chain ના એક link ને સ્થિર (fixed) રાખવામાં આવે, ત્યારે મળતી સિસ્ટમને mechanism કહે છે. Mechanism ને એક DOF હોય છે અને તે power/ગતિ transmit કરે. દા.ત. slider crank mechanism, four bar mechanism.</li>
+      </ol>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.1 (b)</span><span>State the types of quick return motion mechanisms and explain any one with neat figure.</span><span class="qm">04</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p><b>Types of quick return mechanisms:</b></p>
+      <ol>
+        <li><b>Whitworth quick return mechanism</b> (crank fixed — single slider crank inversion)</li>
+        <li><b>Crank and slotted lever quick return mechanism</b> (connecting rod fixed)</li>
+        <li><b>Drag link (quick return) mechanism</b></li>
+      </ol>
+      <h4>Whitworth quick return mechanism — કાર્ય</h4>
+      <ul>
+        <li>Crank O<sub>1</sub>A એ fixed link પર સતત ફરે છે; તેના પર slider B છે જે slotted lever O<sub>2</sub>C માં સરકે.</li>
+        <li>તેથી O<sub>2</sub>C oscillate થાય; lever ના છેડે connecting rod વડે ram જોડાય → ram reciprocate થાય.</li>
+        <li>Crank ના બે dead-centre positions વચ્ચેનો ખૂણો 2α હોય તો cutting time ∝ (360° − 2α) અને return time ∝ 2α.</li>
+        <li><b>Quick return ratio Q = (360° − 2α)/2α</b> ; Q &gt; 1 એટલે return stroke ઝડપી — shaper, slotter માં ઉપયોગ.</li>
+      </ul>
+      <figure class="fig">{{FIG:quick_return}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.1 (c)</span><span>Cam profile: knife-edge follower, lift 30 mm, SHM 120° rise, dwell 30°, return with uniform acceleration &amp; retardation 120°, dwell. Min diameter 50 mm, follower axis through cam axis, CCW.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p>h = 30 mm, r<sub>b</sub> = 25 mm (min dia 50), CCW, offset = 0.</p>
+      <table>
+        <thead><tr><th>Angle</th><th>Motion</th></tr></thead>
+        <tbody>
+          <tr><td>0°–120°</td><td>Rise — S.H.M.</td></tr>
+          <tr><td>120°–150°</td><td>Dwell (top)</td></tr>
+          <tr><td>150°–270°</td><td>Return — uniform acceleration &amp; retardation (U.A.R.)</td></tr>
+          <tr><td>270°–360°</td><td>Dwell (bottom)</td></tr>
+        </tbody>
+      </table>
+      <p><b>U.A.R. return:</b> પ્રથમ 60° uniform acceleration (v શૂન્યથી વધે), પછીના 60° uniform retardation (v ઘટીને શૂન્ય). Displacement parabola આકારનું.</p>
+      <h4>Steps</h4>
+      <ol>
+        <li>Base circle R25 અને prime circle (25+30 = 55) દોરો.</li>
+        <li>Cam ને 30° ના 12 ભાગમાં વહેંચો.</li>
+        <li>Displacement diagram: 120° SHM, 30° dwell, 120° U.A.R., 90° dwell.</li>
+        <li>દરેક 30° પર (25 + s) અંતરે બિંદુ લેવું — CCW હોવાથી બિંદુઓ ઘડિયાળની દિશામાં લેવાય.</li>
+        <li>બિંદુઓને smooth curve વડે જોડો → profile.</li>
+      </ol>
+      <figure class="fig">{{FIG:c_p2a}}</figure>
+    </div>
+
+    <div class="or">OR</div>
+
+    <div class="qhead"><span class="qn">Q.1 (c) OR</span><span>Roller follower (16 mm dia) cam: lift 25 mm, least radius 32 mm, axis through cam centre; SHM 120° rise, dwell 30°, 120° fall, dwell 90°.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p>h = 25 mm, r<sub>b</sub> = 32 mm, roller r = 8 mm, offset = 0, ACW/CW — પ્રશ્નમાં દિશા આપેલી નથી, તેથી ACW ધારીએ (નોંધ લખવી).</p>
+      <p>Pitch circle radius = 32 + 8 = 40 mm; pitch curve મહત્તમ radius = 40 + 25 = 65 mm.</p>
+      <h4>Steps</h4>
+      <ol>
+        <li>Base circle R32, pitch circle R40, roller R8 દોરો.</li>
+        <li>360° ને 30° ના 12 ભાગમાં વહેંચો.</li>
+        <li>Displacement diagram: 120° SHM rise, 30° dwell, 120° fall, 90° dwell.</li>
+        <li>દરેક સ્થિતિમાં roller નું કેન્દ્ર (40 + s) અંતરે મૂકો → pitch curve.</li>
+        <li>દરેક કેન્દ્ર પર R8 વર્તુળ દોરી inner envelope = cam profile.</li>
+      </ol>
+      <figure class="fig">{{FIG:c_p2b}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.2 (a)</span><span>Draw neat diagram of elliptical trammel.</span><span class="qm">03</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p><b>Elliptical trammel</b> એ double slider crank chain નું inversion છે જેમાં <b>connecting rod fixed</b> (frame) હોય છે. બે sliders બે પરસ્પર લંબ grooves (x અને y axis) માં સરકે છે અને તેમને જોડતી rod પરનું કોઈ બિંદુ P દીર્ઘવૃત્ત (ellipse) દોરે છે.</p>
+      <p class="m">x²/a² + y²/b² = 1</p>
+      <p>જ્યાં a, b = P બિંદુના rod પરના સ્થાન પ્રમાણે મળતા અર્ધવ્યાસ. ઉપયોગ: ellipse દોરવા માટેનાં યંત્રો.</p>
+      <figure class="fig">{{FIG:trammel}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.2 (b)</span><span>Differentiate between Mechanism and Inversion.</span><span class="qm">04</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <table>
+        <thead><tr><th>Mechanism</th><th>Inversion</th></tr></thead>
+        <tbody>
+          <tr><td>Kinematic chain ના એક link ને fixed કરતાં મળતી સિસ્ટમ.</td><td>એ જ kinematic chain ના <b>બીજા</b> link ને fixed કરતાં મળતી નવી સિસ્ટમ.</td></tr>
+          <tr><td>એક chain માંથી એક mechanism મળે.</td><td>એક જ chain માંથી links ની સંખ્યા જેટલા inversions મળે (દા.ત. 4 links → 4 inversions).</td></tr>
+          <tr><td>ઉદાહરણ: slider crank mechanism.</td><td>ઉદાહરણ: તે જ chain ના inversions — engine, Whitworth QR, oscillating cylinder, hand pump.</td></tr>
+          <tr><td>Link ની લંબાઈ/ગણતરી બદલાતી નથી.</td><td>Inversion થી ગતિનો પ્રકાર (motion conversion) બદલાય છે.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.2 (c)</span><span>Vertical shaft on flat foot step bearing: d = 90 mm, 600 rpm, axial load 10 kN, μ = 0.05 (uniform pressure). Find power lost in friction.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <div class="step"><b>Step 1 — Torque (UP):</b> T = (2/3)μWR = (2/3)(0.05)(10 000)(0.045) = <b>15 N·m</b></div>
+      <div class="step"><b>Step 2 — Angular velocity:</b> ω = 2π×600/60 = 62.832 rad/s</div>
+      <div class="step"><b>Step 3 — Power:</b> P = Tω = 15 × 62.832 = 942.5 W = <b>0.94 kW</b></div>
+      <p class="ans">જવાબ: P = 0.94 kW (T = 15 N·m).</p>
+      <figure class="fig">{{FIG:pivot_flat}}</figure>
+    </div>
+
+    <div class="or">OR</div>
+
+    <div class="qhead"><span class="qn">Q.2 (a) OR</span><span>Draw neat diagram of Scotch yoke mechanism.</span><span class="qm">03</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p><b>Scotch yoke</b> એ double slider crank chain નું inversion છે જેમાં <b>slider (fixed) ને બદલે frame fixed</b> રહે અને crank pin ને yoke ના slot માં સરકવા દે. Crank નું ફરવું yoke ની સીધી રેખામાં થતી ગતિમાં ફેરવાય છે.</p>
+      <p class="m">x = r cos θ , v = rω sin θ , a = rω² cos θ</p>
+      <p>એટલે yoke ની ગતિ <b>pure S.H.M.</b> છે (slider crank માં connecting rod ના કારણે થોડું વિચલન હોય, અહીં નહીં). ઉપયોગ: reciprocating pump, valve actuator, testing machines.</p>
+      <figure class="fig">{{FIG:scotch_yoke}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.2 (b) OR</span><span>Differentiate between completely constrained motion and successfully constrained motion.</span><span class="qm">04</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <table>
+        <thead><tr><th>Completely constrained motion</th><th>Successfully constrained motion</th></tr></thead>
+        <tbody>
+          <tr><td>Link ની ગતિ <b>ફક્ત એક જ દિશામાં</b> થાય — inaccessible constraints દ્વારા; બીજી કોઈ ગતિ શક્ય નહીં.</td><td>ગતિ સૈદ્ધાંતિક રીતે એક કરતાં વધુ દિશામાં શક્ય હોય, પણ <b>બાહ્ય બળ/વજન</b> ના કારણે ફક્ત એક દિશામાં જ થાય.</td></tr>
+          <tr><td>દા.ત. shaft અને bearing (ફક્ત rotation), connecting rod અને piston (ફક્ત sliding).</td><td>દા.ત. foot step bearing માં shaft (વજન ના કારણે ફક્ત નીચે દબાય), horizontal engine માં piston, bushed pin joint.</td></tr>
+          <tr><td>Constraint સંપૂર્ણ ભૌમિક છે.</td><td>Constraint બળ આધારિત (force closed) છે.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.2 (c) OR</span><span>Multi-collar bearing: 6 collars, inner radius 80 mm, outer radius 100 mm, μ = 0.06, axial load 20 kN, 600 rpm, uniform wear. Find power lost.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <div class="step"><b>Step 1 — Torque per collar (UW):</b> T = ½μW(r<sub>1</sub> + r<sub>2</sub>) = 0.5 × 0.06 × 20 000 × (0.10 + 0.08) = <b>108 N·m</b></div>
+      <div class="step"><b>Step 2 — Total (6 collars):</b> T<sub>tot</sub> = 6 × 108 = <b>648 N·m</b></div>
+      <div class="step"><b>Step 3 — Power:</b> ω = 62.832 rad/s ⇒ P = 648 × 62.832 = 40 715 W = <b>40.72 kW</b></div>
+      <p class="ans">જવાબ: P = 40.72 kW (T = 108 N·m પ્રતિ collar).</p>
+      <figure class="fig">{{FIG:collar_bearing}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.3 (a)</span><span>Explain various types of cams and followers with neat sketches.</span><span class="qm">03</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <table>
+        <thead><tr><th>Cam ના પ્રકાર</th><th>લક્ષણ</th></tr></thead>
+        <tbody>
+          <tr><td>Disc / plate cam</td><td>સામાન્ય રીતે વપરાતો; ફરતી પ્લેટ પર profile</td></tr>
+          <tr><td>Cylindrical cam</td><td>cylinder ની સપાટી પર slot → follower axial દિશામાં ખસે</td></tr>
+          <tr><td>Wedge cam</td><td>આગળ-પાછળ સરકતો wedge; follower ઊંચો-નીચો</td></tr>
+          <tr><td>Spherical / globoidal cam</td><td>ગોળાકાર સપાટી, roller follower સાથે</td></tr>
+        </tbody>
+      </table>
+      <table>
+        <thead><tr><th>Follower ના પ્રકાર</th><th>લક્ષણ</th></tr></thead>
+        <tbody>
+          <tr><td>Knife-edge</td><td>સૌથી સરળ, પણ ઝડપી ઘસારો</td></tr>
+          <tr><td>Roller</td><td>ઘસારો ઓછો, વધુ ઉપયોગી</td></tr>
+          <tr><td>Flat-faced / mushroom</td><td>ચપટી સપાટી; side thrust ઓછું</td></tr>
+          <tr><td>Spherical faced</td><td>offset દૂર કરવા માટે</td></tr>
+        </tbody>
+      </table>
+      <p>Follower ની ગતિ પ્રમાણે: reciprocating (સીધી લાઇનમાં) અને oscillating (ઝૂલતો). Position પ્રમાણે: radial (axis માંથી પસાર) અને offset (axis થી અંતરે).</p>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.3 (b)</span><span>State the various types of thrust bearing and their applications.</span><span class="qm">04</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <table>
+        <thead><tr><th>Type</th><th>વર્ણન / ઉપયોગ</th></tr></thead>
+        <tbody>
+          <tr><td><b>Foot step bearing</b></td><td>ઊભી shaft નો નીચેનો છેડો flat પડ પર ટેકવાય — vertical pump, propeller shaft.</td></tr>
+          <tr><td><b>Collar bearing</b></td><td>shaft પર એક/અનેક collar; thrust વધુ હોય ત્યાં — ship thrust shaft, steam turbine.</td></tr>
+          <tr><td><b>Flat pivot bearing</b></td><td>શંકુ આકારના પિવોટનો ચપટો છેડો — નાના ભાર માટે.</td></tr>
+          <tr><td><b>Conical pivot bearing</b></td><td>શંકુ આકારનો pivot — મોટા ભાર માટે વધુ સારું (દબાણ વધુ સમાન).</td></tr>
+          <tr><td><b>Michell / tilting pad bearing</b></td><td>hydrodynamic lubrication થી ખૂબ ઓછું ઘર્ષણ — મોટા turbine/generator.</td></tr>
+          <tr><td><b>Ball/roller thrust bearing</b></td><td>rolling contact — automobile clutch release, gear box.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.3 (c)</span><span>Derive the expression for friction torque for a collar thrust bearing assuming uniform pressure.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p>r<sub>1</sub> = બહારની ત્રિજ્યા, r<sub>2</sub> = અંદરની ત્રિજ્યા, W = axial load, p = દબાણ (uniform).</p>
+      <p>r પર પહોળાઈ dr નો ring: dA = 2πr dr; dW = p 2πr dr; dF = μdW; dT = dF·r = 2πμp r² dr.</p>
+      <p>Uniform pressure: p = W/[π(r<sub>1</sub>² − r<sub>2</sub>²)]</p>
+      <p class="m">T = ∫<sub>r₂</sub><sup>r₁</sup> 2πμp r² dr = (2/3)πμp(r<sub>1</sub>³ − r<sub>2</sub>³)
+        = <b>(2/3)μW (r<sub>1</sub>³ − r<sub>2</sub>³)/(r<sub>1</sub>² − r<sub>2</sub>²)</b></p>
+      <p>n collars હોય તો T<sub>total</sub> = nT ; power P = Tω = 2πNT/60.</p>
+    </div>
+
+    <div class="or">OR</div>
+
+    <div class="qhead"><span class="qn">Q.3 (a) OR</span><span>What is the function of cam? What are the components of cam mechanism?</span><span class="qm">03</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p><b>Function:</b> cam એ એવો machine member છે જે <b>rotary (કે oscillating) ગતિને follower ની ઇચ્છિત reciprocating કે oscillating ગતિમાં</b> ફેરવે — અને તે પણ પસંદ કરેલા displacement-velocity-acceleration ક્રમ (SHM, UV, UAR) પ્રમાણે.</p>
+      <p><b>Components:</b> (i) <b>Cam</b> (driver, ફરતું member) (ii) <b>Follower</b> (cam ની સપાટીને અનુસરતું member) (iii) <b>Guide</b> (follower ને સીધી લાઇનમાં રાખતું) (iv) <b>Spring</b> (follower ને cam સાથે સંપર્કમાં રાખવા) (v) <b>Frame/Support</b> (vi) <b>Cam shaft</b>.</p>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.3 (b) OR</span><span>Explain the principle of working of hydrodynamic lubrication.</span><span class="qm">04</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <ul>
+        <li>જ્યારે shaft journal માં ફરે છે, ત્યારે તે oil ને સાથે ખેંચે છે (viscous drag) અને journal અને bearing વચ્ચે <b>wedge આકારનું oil film</b> બને.</li>
+        <li>Journal ની ધરી bearing ની ધરીથી થોડી ખસે (eccentricity) — આંચકા પાસે oil નું દબાણ વધે.</li>
+        <li>જ્યારે oil film નું દબાણ load ને ટેકો આપે એટલું થાય, ત્યારે બે સપાટી સંપૂર્ણપણે અલગ રહે — ધાતુ સંપર્ક ન થાય એટલે ઘર્ષણ ખૂબ ઓછું, ઘસારો લગભગ શૂન્ય.</li>
+        <li>શરતો: પૂરતી speed, યોગ્ય viscosity નું oil, યોગ્ય clearance, load ની મર્યાદા અને oil નો સતત પુરવઠો.</li>
+        <li>ઉપયોગ: turbine, engine main bearing, Michell bearing, gear box.</li>
+      </ul>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.3 (c) OR</span><span>Derive the expression for friction torque for a flat pivot bearing assuming uniform wear.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p>Flat pivot ની ત્રિજ્યા R, load W, μ. Uniform wear ⇒ p·r = C (સ્થિર).</p>
+      <p class="m">W = ∫<sub>0</sub><sup>R</sup> p 2πr dr = 2πC∫dr = 2πC·R ⇒ C = W/(2πR)</p>
+      <p class="m">T = ∫<sub>0</sub><sup>R</sup> μp 2πr·r dr = 2πμC∫ r dr = 2πμC (R²/2)</p>
+      <p class="m">T = 2πμ [W/(2πR)] (R²/2) = <b>½ μWR</b></p>
+      <p>Power lost: P = Tω = ½μWR (2πN/60).</p>
+      <p class="kbd">Uniform pressure સાથે T = ⅔μWR — એટલે uniform wear માં ≤ torque, વ્યવહારમાં સાચું.</p>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.4 (a)</span><span>Give the classification of mechanical power transmission and state the advantages of belt drive.</span><span class="qm">03</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p><b>Classification of mechanical power transmission:</b></p>
+      <ol>
+        <li><b>Belt drive</b> — flat, V-belt, timing belt</li>
+        <li><b>Rope drive</b> — fibre, wire rope</li>
+        <li><b>Chain drive</b> — roller chain, silent chain</li>
+        <li><b>Gear drive</b> — spur, helical, bevel, worm</li>
+        <li><b>Clutch/coupling</b> વડે સીધું transmission</li>
+      </ol>
+      <p><b>ફાયદા (belt drive):</b></p>
+      <ul>
+        <li>લાંબા અંતર (C = 10 m સુધી) માટે યોગ્ય, ઓછી cost.</li>
+        <li>આંચકા/શોક શોષે (elastic), ઓવરલોડ પર slip થઈ ભાગોને બચાવે.</li>
+        <li>નીરવ (smooth &amp; quiet) ગતિ, ઓછું maintenance, lubrication ની જરૂર નહીં.</li>
+        <li>Shafts વચ્ચે થોડું misalignment/અંતર સાંખી લે.</li>
+      </ul>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.4 (b)</span><span>Discuss the advantages of gear drive.</span><span class="qm">04</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <ul>
+        <li><b>Positive drive</b> — slip થતું નથી, velocity ratio ચોક્કસ (belt માં slip શક્ય).</li>
+        <li>ખૂબ <b>ઊંચી power</b> (હજારો kW) અને ઊંચી speed સાથે પણ transmission શક્ય.</li>
+        <li><b>Compact</b> — ઓછી જગ્યામાં મોટો speed reduction; shaft અંતર ઓછું.</li>
+        <li>ઊંચી <b>efficiency</b> (spur gear 98–99%).</li>
+        <li>મોટા speed ratio શક્ય (worm gear 100:1 સુધી).</li>
+        <li>ટકાઉ (durable), લાંબું આયુષ્ય, precise timing (timing gears).</li>
+        <li>મર્યાદા: ચોક્કસ manufacturing, ઘોંઘાટ, lubrication જરૂરી, ઓવરલોડ પર ભાગ તૂટવાનો ભય.</li>
+      </ul>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.4 (c)</span><span>Prove that 2.3 log (T<sub>1</sub>/T<sub>2</sub>) = μθ for a flat belt drive.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p>(સંપૂર્ણ derivation Paper 1 Q4(c) માં છે.) મુખ્ય પગલાં:</p>
+      <ol>
+        <li>ચાપ પર element dθ: radial સંતુલન → R<sub>N</sub> = T dθ</li>
+        <li>Tangential સંતુલન → dT = μR<sub>N</sub> = μT dθ</li>
+        <li>dT/T = μ dθ ⇒ ln(T<sub>1</sub>/T<sub>2</sub>) = μθ</li>
+        <li>ln x = 2.3026 log<sub>10</sub> x મૂકતાં: 2.3026 log<sub>10</sub>(T<sub>1</sub>/T<sub>2</sub>) = μθ</li>
+        <li>⇒ <b>2.3 log<sub>10</sub>(T<sub>1</sub>/T<sub>2</sub>) = μθ</b> (સાબિત)</li>
+      </ol>
+      <p>આ સૂત્રથી T<sub>1</sub>/T<sub>2</sub> મળે → P = (T<sub>1</sub> − T<sub>2</sub>)v.</p>
+      <figure class="fig">{{FIG:belt_open}}</figure>
+    </div>
+
+    <div class="or">OR</div>
+
+    <div class="qhead"><span class="qn">Q.4 (a) OR</span><span>Define slip in belt drive and explain the effects of slip.</span><span class="qm">03</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p><b>Slip:</b> belt અને pulley વચ્ચે પૂરતું ઘર્ષણ ન હોવાથી belt pulley પર સરકી જાય છે — એટલે belt ની ઝડપ pulley ની પરિભ્રમણ ઝડપ કરતાં ઓછી થાય. તેને slip કહે છે. Slip % = (v<sub>pulley</sub> − v<sub>belt</sub>)/v<sub>pulley</sub> × 100.</p>
+      <p><b>અસરો:</b> driven pulley ની speed ઘટે; velocity ratio ઘટે — N<sub>2</sub>/N<sub>1</sub> = (D<sub>1</sub>/D<sub>2</sub>)(1 − s); power transmission અને efficiency ઘટે; belt ગરમ થાય, ઘસારો અને noise વધે.</p>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.4 (b) OR</span><span>Explain the construction and working of epicyclic gear train with neat figure.</span><span class="qm">04</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p><b>Epicyclic (planetary) gear train</b> માં gears ની ધરી પોતે ફરે છે — એટલે કે planet gears sun ની આસપાસ ફરે (epicycle).</p>
+      <ul>
+        <li><b>Sun gear (S)</b> — કેન્દ્રમાં; <b>Planet gears (P)</b> — sun અને ring વચ્ચે mesh થતા, arm પર લાગેલા; <b>Ring/annular gear (R)</b> — બહારની બાજુ આંતરિક દાંતવાળો.</li>
+        <li>Arm (carrier) planet ને ધરી પર રાખે અને ફરે. કોઈ એક member fixed રાખીને બીજા બે વચ્ચે ગતિ મળે.</li>
+        <li>ટેબ્યુલર પદ્ધતિથી ગણતરી: arm fixed માનીને, પછી arm નું ફરવું ઉમેરવું.</li>
+        <li>સંબંધ: <b>N<sub>S</sub>T<sub>S</sub> + N<sub>A</sub>(T<sub>P</sub> + T<sub>S</sub>) = N<sub>R</sub>T<sub>R</sub></b> (અથવા N<sub>R</sub> = N<sub>A</sub> + T<sub>S</sub>/T<sub>R</sub>(N<sub>S</sub> − N<sub>A</sub>) જેવા રૂપમાં).</li>
+        <li>ઉપયોગ: automobile differential, હેવી vehicle નું gear box, lathe back gear, wind turbine.</li>
+      </ul>
+      <figure class="fig">{{FIG:epicyclic}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.4 (c) OR</span><span>Pulley 1.5 m dia at 300 rpm transmits 35 kW; arc of contact = 11/24 of circumference, μ = 0.3. Find tensions.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <div class="step"><b>Step 1 — Belt velocity:</b> v = πDN/60 = π×1.5×300/60 = <b>23.562 m/s</b></div>
+      <div class="step"><b>Step 2 — Transmitted tension:</b> T<sub>1</sub> − T<sub>2</sub> = P/v = 35 000/23.562 = 1485.4 N</div>
+      <div class="step"><b>Step 3 — Arc of contact:</b> θ = (11/24)×360° = <b>165°</b> = 2.8798 rad</div>
+      <div class="step"><b>Step 4 — Tension ratio:</b> μθ = 0.3 × 2.8798 = 0.8639 ⇒ T<sub>1</sub>/T<sub>2</sub> = e<sup>0.8639</sup> = <b>2.3725</b></div>
+      <div class="step"><b>Step 5 — Tensions:</b> 2.3725T<sub>2</sub> − T<sub>2</sub> = 1485.4 ⇒ T<sub>2</sub> = 1485.4/1.3725 = <b>1082.3 N</b><br>T<sub>1</sub> = 2.3725 × 1082.3 = <b>2567.8 N</b></div>
+      <p class="ans">જવાબ: T<sub>1</sub> = 2567.8 N, T<sub>2</sub> = 1082.3 N (v = 23.56 m/s, T<sub>1</sub> − T<sub>2</sub> = 1485.4 N).</p>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.5 (a)</span><span>State the different types of flywheels and explain any one in detail with sketch.</span><span class="qm">03</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p><b>Types:</b> (1) <b>Solid disc flywheel</b> (2) <b>Rim type (spoked) flywheel</b> — arm/ spoke વાળું (3) <b>Split flywheel</b> (મોટા size માટે બે ભાગમાં) (4) High-velocity flywheel (ઊંચી speed માટે, ઓછું દળ).</p>
+      <h4>Rim type flywheel (વિગત)</h4>
+      <ul>
+        <li>રચના: બહારનો <b>rim</b> (ભારે ભાગ, જેમાંથી જ ઊર્જા સંગ્રહાય), <b>hub</b> (shaft પર keyed) અને તેમને જોડતા <b>arms/spokes</b> (સામાન્ય 4, 6, 8).</li>
+        <li>દળ મોટા ભાગે rim માં કેન્દ્રિત હોવાથી જડત્વ (I = mD²/4) વધુ મળે.</li>
+        <li>Rim પર ઊંચી speed ને કારણે <b>centrifugal/hoop stress</b> લાગે: σ = ρv², t માટે σ<sub>t</sub> ≤ 4–7 N/mm².</li>
+        <li>Arm માં tensile/compressive stress અને shear stress થાય, એટલે arms ની ગણતરી કરાય.</li>
+      </ul>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.5 (b)</span><span>Explain the principle and working of centrifugal governor.</span><span class="qm">04</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p><b>Principle:</b> જ્યારે mass ફરે ત્યારે centrifugal force લાગે. Governor માં balls (masses) spindle સાથે links વડે જોડેલા હોય છે. Speed વધતાં balls બહાર જાય (radius r વધે) અને sleeve ઊપર/નીચે ખસે; આ ગતિ દ્વારા throttle valve નિયંત્રિત થાય.</p>
+      <p class="m">સંતુલન: mω²r = W tan α (Watt governor), જ્યાં α = link નો vertical સાથેનો ખૂણો</p>
+      <p class="m">h = g/ω² = 895/N² (metre માં, N rpm)</p>
+      <ul>
+        <li>Speed વધે → r વધે → sleeve ઊંચે → engine ને fuel ઓછું → speed ઘટે.</li>
+        <li>Speed ઘટે → balls અંદર → sleeve નીચે → fuel વધે → speed વધે.</li>
+        <li>પ્રકાર: Watt, Porter, Proell, Hartnell (spring loaded), Wilson-Hartnell.</li>
+      </ul>
+      <figure class="fig">{{FIG:watt_governor}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.5 (c)</span><span>Engine 90 rpm produces 295 kW; coefficient of fluctuation of energy 0.1 and speed within ±5% of mean. Find mass of flywheel, radius of gyration 2 m.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <div class="step"><b>Step 1 — Mean torque:</b> ω = 2π×90/60 = 9.4248 rad/s ⇒ T<sub>mean</sub> = 295 000/9.4248 = 31 301 N·m</div>
+      <div class="step"><b>Step 2 — Work per cycle (4-stroke, 1 cycle = 2 rev = 4π rad):</b> W = T<sub>mean</sub> × 4π = <b>393 360 J</b></div>
+      <div class="step"><b>Step 3 — Fluctuation of energy:</b> ΔE = C<sub>e</sub>·W = 0.1 × 393 360 = <b>39 336 J</b></div>
+      <div class="step"><b>Step 4 — Coefficient of fluctuation of speed:</b> speed ±5% ⇒ C<sub>s</sub> = (N<sub>1</sub> − N<sub>2</sub>)/N = 10/100 = <b>0.10</b></div>
+      <div class="step"><b>Step 5 — Inertia:</b> I = ΔE/(ω²C<sub>s</sub>) = 39 336/(88.83 × 0.10) = <b>4428.5 kg·m²</b></div>
+      <div class="step"><b>Step 6 — Mass:</b> m = I/k² = 4428.5/2² = <b>1107 kg</b></div>
+      <p class="ans">જવાબ: m ≈ 1107 kg (I = 4428.5 kg·m²).</p>
+      <p class="kbd">જો cycle = 1 revolution ધારીએ (steam engine) તો W = 196 680 J, ΔE = 19 668 J, I = 2214 kg·m², m = 554 kg — પ્રશ્નમાં engine નો પ્રકાર ન હોવાથી assumption સ્પષ્ટ લખવો.</p>
+    </div>
+
+    <div class="or">OR</div>
+
+    <div class="qhead"><span class="qn">Q.5 (a) OR</span><span>Explain static balancing and dynamic balancing.</span><span class="qm">03</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <table>
+        <thead><tr><th>Static balancing</th><th>Dynamic balancing</th></tr></thead>
+        <tbody>
+          <tr><td>જ્યારે શરીર સ્થિર હોય ત્યારે ગુરુત્વાકર્ષણ કે centrifugal force નું સંતુલન — <b>ΣF = 0</b>.</td><td>જ્યારે શરીર ફરે ત્યારે forces <b>અને couples</b> બંનેનું સંતુલન — ΣF = 0 અને ΣM = 0.</td></tr>
+          <tr><td>એક જ plane માં ફરતા masses માટે પૂરતું (Σmr = 0).</td><td>અલગ plane માં ફરતા masses માટે જરૂરી; નહીં તો shaft માં vibration થાય.</td></tr>
+          <tr><td>સરળ, સસ્તું; ફક્ત એક plane નું.</td><td>જટિલ (couple polygon), પણ ઊંચી speed માટે અનિવાર્ય.</td></tr>
+        </tbody>
+      </table>
+      <p>નોંધ: static balanced હોય તે dynamic balanced હોઈ શકે નહીં; dynamic balanced હોય તો static પણ balanced હોય.</p>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.5 (b) OR</span><span>Define vibration and state the different types of vibrating systems.</span><span class="qm">04</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p><b>Vibration:</b> સંતુલન સ્થિતિ (mean position) ની આસપાસ શરીરની આગળ-પાછળ થતી નિયમિત/અનિયમિત ગતિને vibration (કંપન) કહે છે.</p>
+      <p><b>Types (વર્ગીકરણ):</b></p>
+      <ol>
+        <li><b>Free (natural) vibration:</b> બાહ્ય બળ દૂર થયા પછી સિસ્ટમ પોતાની natural frequency પર થાય. દા.ત. spring માંથી લટકતું mass.</li>
+        <li><b>Forced vibration:</b> સતત બાહ્ય periodic force ના કારણે થાય; frequency = forcing frequency. દા.ત. engine ના unbalance થી machine frame નું કંપન.</li>
+        <li><b>Damped vibration:</b> ઘર્ષણ/અવરોધ ના કારણે amplitude સમય સાથે ઘટે.</li>
+        <li><b>Undamped vibration:</b> energy loss ન હોય તો amplitude સ્થિર રહે.</li>
+        <li>વધુ પ્રકાર: <b>Longitudinal</b> (આડું, spring), <b>Transverse</b> (શાફ્ટનું bending), <b>Torsional</b> (શાફ્ટનું વળવું).</li>
+      </ol>
+      <figure class="fig">{{FIG:vib_types}}</figure>
+    </div>
+
+    <div class="qhead"><span class="qn">Q.5 (c) OR</span><span>Explain the graphical method of balancing several masses revolving in the same plane.</span><span class="qm">07</span></div>
+    <div class="sol"><span class="lbl">જવાબ</span>
+      <p>એક plane માં ફરતા masses m<sub>1</sub>, m<sub>2</sub>, m<sub>3</sub>, m<sub>4</sub> અને radii r<sub>1</sub>…r<sub>4</sub>, angles θ<sub>1</sub>…θ<sub>4</sub>. કારણ કે ω સરખું છે, દરેક centrifugal force ∝ m r.</p>
+      <ol>
+        <li>Scale પસંદ કરો (દા.ત. 1 cm = 100 kg·mm).</li>
+        <li>કોઈ સંદર્ભ દિશા (દા.ત. m<sub>1</sub> ની દિશા) લો; તેના પર m<sub>1</sub>r<sub>1</sub> જેટલી લંબાઈનો vector oa દોરો.</li>
+        <li>a થી આગળ m<sub>2</sub>r<sub>2</sub> ને તેના angle પ્રમાણે (સાપેક્ષ ખૂણો) vector ab દોરો; પછી bc = m<sub>3</sub>r<sub>3</sub>, cd = m<sub>4</sub>r<sub>4</sub>.</li>
+        <li>છેલ્લા બિંદુ d થી પ્રથમ બિંદુ o સુધીની રેખા = <b>closing side R</b> = unbalanced m·r.</li>
+        <li>Balancing mass m<sub>b</sub> radius r<sub>b</sub> પર: m<sub>b</sub>r<sub>b</sub> = R (scale માંથી) અને દિશા R થી 180° વિરુદ્ધ.</li>
+        <li>ચકાસણી: polygon બંધ થાય (Σmr = 0) એટલે balancing સાચી.</li>
+      </ol>
+      <p><b>Analytical ચકાસણી:</b> Σ m r cosθ = 0 અને Σ m r sinθ = 0.</p>
+      <figure class="fig">{{FIG:balance_polygon}}</figure>
+      <p class="kbd">ઉદાહરણ (Paper 10 Q5(c)): m<sub>1</sub>=12/40 kg·mm, 0°; m<sub>2</sub>=10/50, 60°; m<sub>3</sub>=18/60, 135°; m<sub>4</sub>=15/30, 270° → R = 747.45 kg·mm, m<sub>b</sub> = 7.474 kg at 272.58°.</p>
+    </div>
+
+  </div>
+</section>
