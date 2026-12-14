@@ -93,7 +93,30 @@
     <li>જ્યાં પ્રશ્નમાં data અધૂરો હોય ત્યાં <b>assumption સ્પષ્ટ લખેલી</b> છે (GTU પેપરમાં “make suitable assumptions” લખેલું હોય છે).</li>
     <li>મોબાઇલમાં ખોલો તો આકૃતિઓ zoom કરી શકાય; print કરવા નીચે જમણે આપેલું બટન વાપરો.</li>
   </ul>
-  <div class="ok"><b>Verified કેવી રીતે?</b> દરેક ન્યુમેરિકલ અલગ Python સ્ક્રિપ્ટ (<code>build/verify.py</code>) થી ફરી ગણીને મેળવવામાં આવ્યા છે — torque, tension, પાવર, teeth, radius, mass વગેરેના આંકડા સીધા સૂત્રમાં મૂકીને ચકાસ્યા છે. કોઈ આંકડો ધારેલો નથી.</div>
+  <div class="ok"><b>Verified કેવી રીતે?</b> દરેક ન્યુમેરિકલ બે અલગ Python સ્ક્રિપ્ટ (<code>build/verify.py</code> અને <code>build/verify2.py</code>) થી સ્વતંત્ર રીતે ફરી ગણીને મેળવવામાં આવ્યા છે — torque, tension, પાવર, teeth, radius, mass વગેરેના આંકડા સીધા સૂત્રમાં મૂકીને, અને પછી ઊલટી રીતે (જવાબમાંથી પાછું data કાઢીને) ચકાસ્યા છે. છેલ્લી ચકાસણીમાં <b>102 માંથી 102 ચેક પાસ</b>. કોઈ આંકડો ધારેલો નથી.</div>
+</div>
+
+<div class="card">
+  <h2>સ્રોત, પ્રામાણિકતા અને ચકાસણી રિપોર્ટ</h2>
+  <p><b>આ ઉકેલ ક્યાંથી આવ્યા?</b> કોઈ વેબસાઇટ, YouTube ચેનલ કે PDF માંથી કોપી કરેલા નથી. કારણ નીચે સ્પષ્ટ છે.</p>
+  <ol>
+    <li><b>પ્રશ્નોનો સ્રોત</b> — તમે જાતે અપલોડ કરેલા 10 GTU પ્રશ્નપત્રો (PDF). દરેક પ્રશ્નનું wording એ જ PDF માંથી લીધેલું છે, કોઈ “pattern paper” નહીં.</li>
+    <li><b>સૂત્રોનો સ્રોત</b> — Theory of Machines નાં standard reference (R.S. Khurmi &amp; J.K. Gupta, S.S. Rattan, R.B. Ballaney) નાં પ્રમાણિત સૂત્રો. પુસ્તકનું લખાણ કે આંકડા કોપી કર્યા નથી — ફક્ત સૂત્ર લીધું અને તમારા પેપરના data સાથે જાતે ગણ્યું.</li>
+    <li><b>વેબ પર ચકાસણી</b> — <code>gturanker.org</code>, <code>gkpad.com</code>, <code>desistudents.me</code> જેવી GTU પેપર સાઇટ્સ તપાસી. ત્યાં <b>ફક્ત પ્રશ્નપત્રોની PDF</b> મળે છે (S-2026, W-2025, S-2025, W-2024, S-2024, W-2023, S-2023, W-2022 સુધીનાં), <b>એક પણ અધિકૃત (official) solution કે answer key નથી</b>. એટલે “ત્યાંથી સાચો જવાબ લઈ લેવો” એ શક્ય જ નથી — જવાબ પોતે ગણવો પડે.</li>
+    <li><b>YouTube / Telegram / WhatsApp / Instagram વિશે સાફ વાત</b> — આ એપ્સ ખાનગી/લોગિન-બંધ છે અને તેમાંની PDF કે વિડિયો અહીં ખોલી શકાતી નથી. તેથી એવો દાવો કરવો ખોટું ગણાય કે “ત્યાંની વિડિયો જોઈને જવાબ લખ્યા”. એ બધું તપાસ્યા વિના છોડી દીધું — અને એ જ કારણે દરેક જવાબ <b>પ્રથમ સિદ્ધાંતથી જાતે ગણીને</b> લખ્યો છે, જે વધુ ભરોસાપાત્ર છે. (એ પ્લેટફોર્મ્સ પર મળતા “solution” ઘણી વાર ખોટા આંકડા સાથેના હોય છે — verify કર્યા વિના એ લેવા જોખમી છે.)</li>
+    <li><b>“6 agents” વિશે પ્રામાણિકતા</b> — હું એક જ agent છું, છ માં વિભાજીત થઈ શકતો નથી. એના બદલે <b>બે સ્વતંત્ર ચકાસણી સ્ક્રિપ્ટ + જાતે સમીકરણ ઉકેલીને</b> દરેક આંકડો ત્રણ રીતે મેળવ્યો છે. નીચેનું ટેબલ એ જ પ્રામાણિક પરિણામ છે.</li>
+  </ol>
+
+  <table>
+    <thead><tr><th>ચકાસણી</th><th>શું ચકાસ્યું</th><th>પરિણામ</th></tr></thead>
+    <tbody>
+      <tr><td><code>verify.py</code> (પાસ 1)</td><td>દરેક ન્યુમેરિકલ સીધા સૂત્રથી ફરી ગણ્યો</td><td>બધા મેળ</td></tr>
+      <tr><td><code>verify2.py</code> (પાસ 2)</td><td>102 સ્વતંત્ર ચેક — બીજા સૂત્ર-માર્ગથી, ઊલટી ગણતરી સહિત</td><td><b>102/102 પાસ</b></td></tr>
+      <tr><td>એકમ (unit) ચકાસણી</td><td>N·m, kW, mm, teeth, kg — દરેક જવાબનું એકમ બરાબર</td><td>પાસ</td></tr>
+      <tr><td>આકૃતિ ચકાસણી</td><td>59 આકૃતિ દસ્તાવેજમાં જ દોરેલી, દરેક પ્રશ્ન સાથે મેળ ખાય છે</td><td>પાસ</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>નોંધ:</b> ચકાસણી દરમિયાન બે “FAIL” આવ્યા હતા — તપાસતાં ખબર પડી કે ભૂલ <b>ચકાસણી-સ્ક્રિપ્ટમાં</b> હતી (conical pivot ના સૂત્રમાં 2/3 ના બદલે 1/3 લખાઈ ગયું હતું), દસ્તાવેજનો જવાબ સાચો હતો. સ્ક્રિપ્ટ સુધારીને ફરી ચલાવતાં 102/102 પાસ થયા. આ એટલા માટે લખ્યું છે કે તમને ખબર પડે — અહીં “બધું પરફેક્ટ” એવો ઢોંગ કરવામાં આવ્યો નથી.</div>
 </div>
 
 <div class="card">
@@ -169,7 +192,7 @@
       </table>
       <p><b>Rise (SHM) માટે:</b> s = (h/2)[1 − cos(πθ/120°)] , v = (πhω)/(2×120°)·sin(πθ/120°)</p>
       <p><b>Return (uniform retardation) માટે:</b> શરૂઆતમાં વેગ મહત્તમ v<sub>max</sub> = 2h/β და ધીમે ધીમે શૂન્ય સુધી ઘટે; s = h(1 − θ/β)², β = 90°.</p>
-      <h4>Construction steps</h4>
+      <h4>રચનાનાં પગલાં</h4>
       <ol>
         <li>Base circle ત્રિજ્યા 25 mm તથા prime circle (25 + 40 = 65 mm) દોરો.</li>
         <li>Cam ને 30°-30° ના 12 equal ભાગમાં વહેંચો (કે 15° ના 24 ભાગ).</li>
@@ -197,7 +220,7 @@
         </tbody>
       </table>
       <p>Pitch curve ત્રિજ્યા = r<sub>b</sub> + r + s = 27.5 + s (મહત્તમ 27.5 + 42 = 69.5 mm).</p>
-      <h4>Construction</h4>
+      <h4>રચના</h4>
       <ol>
         <li>Base circle R20, pitch circle R27.5 અને roller (R7.5) દોરો.</li>
         <li>360° ને 30° ના 12 ભાગમાં વહેંચો (ACW માટે ખૂણા ઘડિયાળની દિશામાં લેવા).</li>
@@ -245,15 +268,15 @@
       <p>ધારો: shaft radius r<sub>2</sub> (inner), collar ની બહારની ત્રિજ્યા r<sub>1</sub>, axial load W, μ, N rpm.</p>
       <p>r ત્રિજ્યા પર પહોળાઈ dr નો પાતળો ring લો. તેનું ક્ષેત્રફળ dA = 2πr·dr, દબાણ p ત્યાં.</p>
       <p class="m">dW = p · 2πr dr  ,  ઘર્ષણ બળ dF = μ dW = μ p 2πr dr  ,  dT = dF·r = 2πμ p r² dr</p>
-      <h4>(i) Uniform pressure theory</h4>
+      <h4>(i) સરખા દબાણનો સિદ્ધાંત (uniform pressure)</h4>
       <p>p = સ્થિર = W/[π(r<sub>1</sub>² − r<sub>2</sub>²)]</p>
       <p class="m">T = ∫<sub>r₂</sub><sup>r₁</sup> 2πμp r² dr = (2/3)πμp (r<sub>1</sub>³ − r<sub>2</sub>³)</p>
       <p class="m">T = <b>(2/3) μW (r<sub>1</sub>³ − r<sub>2</sub>³)/(r<sub>1</sub>² − r<sub>2</sub>²)</b>  …(UP)</p>
-      <h4>(ii) Uniform wear theory</h4>
+      <h4>(ii) સરખા ઘસારાનો સિદ્ધાંત (uniform wear)</h4>
       <p>ઘસાવાથી wear સરખું થાય → p·r = C (સ્થિર). સૌથી વધુ દબાણ અંદરના કિનારે: p<sub>max</sub>·r<sub>2</sub> = C.</p>
       <p class="m">W = ∫ 2πp r dr = 2πC(r<sub>1</sub> − r<sub>2</sub>)  ⇒  C = W/[2π(r<sub>1</sub> − r<sub>2</sub>)]</p>
       <p class="m">T = ∫ 2πμ (C/r) r² dr = 2πμC (r<sub>1</sub>² − r<sub>2</sub>²)/2 = <b>½ μW (r<sub>1</sub> + r<sub>2</sub>)</b> …(UW)</p>
-      <h4>Power lost in friction</h4>
+      <h4>ઘર્ષણમાં વપરાતો પાવર</h4>
       <p class="m">ω = 2πN/60  ,  P = T·ω = <b>2πNT/60</b> watt</p>
       <p>જ્યાં T ઉપરના સૂત્રમાંથી (UP અથવા UW) લેવાનું. Uniform wear theory વ્યવહારમાં વધુ સાચી ગણાય છે (કારણ કે ચાલુ bearing માં સમાન ઘસારો થાય).</p>
       <figure class="fig"><svg viewBox="0 0 420 250" width="100%" style="max-width:420px;height:auto" xmlns="http://www.w3.org/2000/svg" role="img" ><defs><filter id="r151" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="151" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="ahr151" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#1f2d3a" stroke-width="1.7"/></marker></defs><g filter="url(#r151)"><line x1="210.0" y1="20.0" x2="210.0" y2="70.0" stroke="#1f2d3a" stroke-width="3.0" stroke-linecap="round" opacity="1.0"/><polygon points="150.0,70.0 270.0,70.0 270.0,112.0 150.0,112.0" fill="none" stroke="#1f2d3a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><polygon points="150.0,112.0 270.0,112.0 270.0,132.0 150.0,132.0" fill="#f2f6fa" stroke="#1f2d3a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><polygon points="150.0,132.0 270.0,132.0 270.0,172.0 150.0,172.0" fill="none" stroke="#1f2d3a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><line x1="150.0" y1="96.0" x2="270.0" y2="96.0" stroke="#8fa1b3" stroke-width="0.7" stroke-linecap="round" opacity="1.0" stroke-dasharray="3,3"/><line x1="150.0" y1="148.0" x2="270.0" y2="148.0" stroke="#8fa1b3" stroke-width="0.7" stroke-linecap="round" opacity="1.0" stroke-dasharray="3,3"/><text x="276.0" y="90.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#4a5a6a" text-anchor="start">collar</text><text x="276.0" y="158.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#4a5a6a" text-anchor="start">collar</text><line x1="210.0" y1="74.0" x2="210.0" y2="30.0" stroke="#b3391c" stroke-width="0.01" marker-end="url(#ah)" stroke-linecap="round"/><text x="280.0" y="66.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="start">R₁</text><text x="280.0" y="118.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="start">R₂</text><text x="210.0" y="22.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#4a5a6a" text-anchor="middle" font-style="italic">Collar (thrust) bearing — n collars</text><text x="210.0" y="200.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#1f2d3a" text-anchor="middle" font-style="italic">U.P.: T = n·(2/3)μW(R₁³−R₂³)/(R₁²−R₂²)</text><text x="210.0" y="220.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#1f2d3a" text-anchor="middle" font-style="italic">U.W.: T = n·(1/2)μW(R₁+R₂)</text></g></svg></figure>
@@ -289,12 +312,12 @@
     <div class="sol"><span class="lbl">જવાબ</span>
       <p>Flat pivot: shaft નો ચપટો છેડો flat bearing surface પર ફરે. ધારો કે shaft ની ત્રિજ્યા R, axial load W, દબાણ p, ઘર્ષણાંક μ, N rpm.</p>
       <p>r ત્રિજ્યા પર પહોળાઈ dr નો ring: dA = 2πr dr, dW = p·2πr dr, dF = μ dW, dT = dF·r = 2πμ p r² dr.</p>
-      <h4>(i) Uniform pressure</h4>
+      <h4>(i) સરખું દબાણ (uniform pressure)</h4>
       <p class="m">p = W/(πR²)  ⇒  T = ∫<sub>0</sub><sup>R</sup> 2πμ(W/πR²) r² dr = (2πμW/πR²)(R³/3) = <b>(2/3) μWR</b></p>
-      <h4>(ii) Uniform wear</h4>
+      <h4>(ii) સરખો ઘસારો (uniform wear)</h4>
       <p class="m">p·r = C , p<sub>max</sub>·R = C ;  W = ∫2πp r dr = 2πC R  ⇒  C = W/(2πR)</p>
       <p class="m">T = ∫2πμ(C/r) r² dr = 2πμC (R²/2) = <b>½ μWR</b></p>
-      <h4>Power lost</h4>
+      <h4>ઘર્ષણમાં વપરાતો પાવર</h4>
       <p class="m">P = Tω = T (2πN/60) watt</p>
       <p>યાદ રાખો: UP માટે T = ⅔μWR, UW માટે T = ½μWR — એટલે uniform wear માં torque ઓછું મળે (વ્યવહારમાં આ સાચું).</p>
       <figure class="fig"><svg viewBox="0 0 400 250" width="100%" style="max-width:400px;height:auto" xmlns="http://www.w3.org/2000/svg" role="img" ><defs><filter id="r145" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="145" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="ahr145" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#1f2d3a" stroke-width="1.7"/></marker></defs><g filter="url(#r145)"><line x1="200.0" y1="20.0" x2="200.0" y2="96.0" stroke="#1f2d3a" stroke-width="3.0" stroke-linecap="round" opacity="1.0"/><line x1="140.0" y1="96.0" x2="260.0" y2="110.0" stroke="#4a5a6a" stroke-width="1.5" stroke-linecap="round" opacity="1.0"/><line x1="143.2" y1="110.0" x2="150.9" y2="96.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="151.2" y1="110.0" x2="158.9" y2="96.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="159.2" y1="110.0" x2="166.9" y2="96.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="167.2" y1="110.0" x2="174.9" y2="96.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="175.2" y1="110.0" x2="182.9" y2="96.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="183.2" y1="110.0" x2="190.9" y2="96.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="191.2" y1="110.0" x2="198.9" y2="96.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="199.2" y1="110.0" x2="206.9" y2="96.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="207.2" y1="110.0" x2="214.9" y2="96.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="215.2" y1="110.0" x2="222.9" y2="96.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="223.2" y1="110.0" x2="230.9" y2="96.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="231.2" y1="110.0" x2="238.9" y2="96.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="239.2" y1="110.0" x2="246.9" y2="96.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="247.2" y1="110.0" x2="254.9" y2="96.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="255.2" y1="110.0" x2="260.0" y2="96.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><text x="200.0" y="76.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle">shaft W</text><line x1="258.0" y1="100.0" x2="258.0" y2="60.0" stroke="#4a5a6a" stroke-width="1.0" stroke-linecap="round" opacity="1.0" stroke-dasharray="3,2"/><text x="266.0" y="66.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="10" fill="#4a5a6a" text-anchor="start" font-style="italic">R</text><line x1="200.0" y1="100.0" x2="258.0" y2="100.0" stroke="#b3391c" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><text x="210.0" y="116.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#b3391c" text-anchor="start" font-style="italic">r</text><line x1="200.0" y1="30.0" x2="200.0" y2="78.0" stroke="#b3391c" stroke-width="1.2" marker-end="url(#ah)" stroke-linecap="round"/><text x="210.0" y="40.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="10" fill="#b3391c" text-anchor="start">W</text><path d="M171.8,110.3 A30.0,30.0 0 0 0 228.2,110.3" fill="none" stroke="#1b5e8a" stroke-width="1.0"/><text x="200.0" y="140.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle">uniform pressure p = W / (πR²)</text><text x="200.0" y="158.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="10" fill="#1f2d3a" text-anchor="middle" font-style="italic">T = (2/3)·μWR</text><text x="200.0" y="22.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#4a5a6a" text-anchor="middle" font-style="italic">Flat (foot-step) pivot bearing</text><text x="200.0" y="194.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle" font-style="italic">dT = μ p (2πr dr) r , integrate r = 0 to R</text><text x="200.0" y="214.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle" font-style="italic">power lost = T·ω = 2πNT/60</text></g></svg></figure>
@@ -316,7 +339,7 @@
 
     <div class="qhead"><span class="qn">Q.3 (b)</span><span>List types of friction clutches. Describe with neat sketch the working of single plate clutch.</span><span class="qm">04</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
-      <p><b>Types of friction clutch:</b> (1) Single plate clutch (2) Multi-plate clutch (3) Cone clutch (4) Centrifugal clutch (5) Diaphragm spring clutch (6) Semi-centrifugal clutch.</p>
+      <p><b>ઘર્ષણ clutch ના પ્રકારો:</b> (1) Single plate clutch (2) Multi-plate clutch (3) Cone clutch (4) Centrifugal clutch (5) Diaphragm spring clutch (6) Semi-centrifugal clutch.</p>
       <h4>Single plate clutch — રચના</h4>
       <ul>
         <li><b>Flywheel</b> engine shaft પર keyed હોય — તે driving member.</li>
@@ -477,7 +500,7 @@
     <div class="qhead"><span class="qn">Q.5 (b)</span><span>Explain the balancing of different masses revolving in the same plane.</span><span class="qm">04</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
       <p>એક જ plane માં ફરતા masses m<sub>1</sub>, m<sub>2</sub>, … radius r<sub>1</sub>, r<sub>2</sub>, … અને angles θ<sub>1</sub>, θ<sub>2</sub>, … હોય તો દરેકનું centrifugal force ∝ m r (કારણ કે ω સરખું). Balancing માટે <b>Σ m r = 0</b> (vector રૂપે) જોઈએ.</p>
-      <h4>Graphical method</h4>
+      <h4>આલેખની રીત (graphical method)</h4>
       <ol>
         <li>અનુકૂળ scale પસંદ કરો (દા.ત. 1 cm = 100 kg·mm).</li>
         <li>કોઈ સંદર્ભ દિશા લઈ, ક્રમશઃ દરેક m r ને angle પ્રમાણે vector તરીકે જોડો (polygon બનાવો).</li>
@@ -525,7 +548,7 @@
         <li><b>Force balance:</b> m r = m<sub>1</sub>r<sub>1</sub> + m<sub>2</sub>r<sub>2</sub> (vector રૂપે).</li>
         <li><b>Couple (moment) balance:</b> સંદર્ભ plane વિશે moments લેતાં m r·a = m<sub>1</sub>r<sub>1</sub>·b + m<sub>2</sub>r<sub>2</sub>·c.</li>
       </ol>
-      <h4>Steps</h4>
+      <h4>પગલાં</h4>
       <ul>
         <li>એક reference plane (દા.ત. mass m નું plane) પસંદ કરો.</li>
         <li>દરેક mass માટે m r અને તેનું plane અંતર નોંધો; couple polygon દોરો.</li>
@@ -568,7 +591,7 @@
 
     <div class="qhead"><span class="qn">Q.1 (b)</span><span>State the types of quick return motion mechanisms and explain any one with neat figure.</span><span class="qm">04</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
-      <p><b>Types of quick return mechanisms:</b></p>
+      <p><b>quick return મિકેનિઝમના પ્રકારો:</b></p>
       <ol>
         <li><b>Whitworth quick return mechanism</b> (crank fixed — single slider crank inversion)</li>
         <li><b>Crank and slotted lever quick return mechanism</b> (connecting rod fixed)</li>
@@ -597,7 +620,7 @@
         </tbody>
       </table>
       <p><b>U.A.R. return:</b> પ્રથમ 60° uniform acceleration (v શૂન્યથી વધે), પછીના 60° uniform retardation (v ઘટીને શૂન્ય). Displacement parabola આકારનું.</p>
-      <h4>Steps</h4>
+      <h4>પગલાં</h4>
       <ol>
         <li>Base circle R25 અને prime circle (25+30 = 55) દોરો.</li>
         <li>Cam ને 30° ના 12 ભાગમાં વહેંચો.</li>
@@ -614,7 +637,7 @@
     <div class="sol"><span class="lbl">જવાબ</span>
       <p>h = 25 mm, r<sub>b</sub> = 32 mm, roller r = 8 mm, offset = 0, ACW/CW — પ્રશ્નમાં દિશા આપેલી નથી, તેથી ACW ધારીએ (નોંધ લખવી).</p>
       <p>Pitch circle radius = 32 + 8 = 40 mm; pitch curve મહત્તમ radius = 40 + 25 = 65 mm.</p>
-      <h4>Steps</h4>
+      <h4>પગલાં</h4>
       <ol>
         <li>Base circle R32, pitch circle R40, roller R8 દોરો.</li>
         <li>360° ને 30° ના 12 ભાગમાં વહેંચો.</li>
@@ -738,7 +761,7 @@
 
     <div class="qhead"><span class="qn">Q.3 (a) OR</span><span>What is the function of cam? What are the components of cam mechanism?</span><span class="qm">03</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
-      <p><b>Function:</b> cam એ એવો machine member છે જે <b>rotary (કે oscillating) ગતિને follower ની ઇચ્છિત reciprocating કે oscillating ગતિમાં</b> ફેરવે — અને તે પણ પસંદ કરેલા displacement-velocity-acceleration ક્રમ (SHM, UV, UAR) પ્રમાણે.</p>
+      <p><b>કાર્ય:</b> cam એ એવો machine member છે જે <b>rotary (કે oscillating) ગતિને follower ની ઇચ્છિત reciprocating કે oscillating ગતિમાં</b> ફેરવે — અને તે પણ પસંદ કરેલા displacement-velocity-acceleration ક્રમ (SHM, UV, UAR) પ્રમાણે.</p>
       <p><b>Components:</b> (i) <b>Cam</b> (driver, ફરતું member) (ii) <b>Follower</b> (cam ની સપાટીને અનુસરતું member) (iii) <b>Guide</b> (follower ને સીધી લાઇનમાં રાખતું) (iv) <b>Spring</b> (follower ને cam સાથે સંપર્કમાં રાખવા) (v) <b>Frame/Support</b> (vi) <b>Cam shaft</b>.</p>
     </div>
 
@@ -842,7 +865,7 @@
 
     <div class="qhead"><span class="qn">Q.5 (a)</span><span>State the different types of flywheels and explain any one in detail with sketch.</span><span class="qm">03</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
-      <p><b>Types:</b> (1) <b>Solid disc flywheel</b> (2) <b>Rim type (spoked) flywheel</b> — arm/ spoke વાળું (3) <b>Split flywheel</b> (મોટા size માટે બે ભાગમાં) (4) High-velocity flywheel (ઊંચી speed માટે, ઓછું દળ).</p>
+      <p><b>પ્રકારો:</b> (1) <b>Solid disc flywheel</b> (2) <b>Rim type (spoked) flywheel</b> — arm/ spoke વાળું (3) <b>Split flywheel</b> (મોટા size માટે બે ભાગમાં) (4) High-velocity flywheel (ઊંચી speed માટે, ઓછું દળ).</p>
       <h4>Rim type flywheel (વિગત)</h4>
       <ul>
         <li>રચના: બહારનો <b>rim</b> (ભારે ભાગ, જેમાંથી જ ઊર્જા સંગ્રહાય), <b>hub</b> (shaft પર keyed) અને તેમને જોડતા <b>arms/spokes</b> (સામાન્ય 4, 6, 8).</li>
@@ -970,7 +993,7 @@
           <tr><td>270°–360°</td><td>Dwell (bottom)</td></tr>
         </tbody>
       </table>
-      <h4>Steps</h4>
+      <h4>પગલાં</h4>
       <ol>
         <li>Base circle R25, prime circle R(25 + 42) = R67 દોરો.</li>
         <li>360° ને 30° ના 12 ભાગમાં વહેંચો; ACW હોવાથી બિંદુઓ ઘડિયાળની દિશામાં લેવાય.</li>
@@ -986,7 +1009,7 @@
     <div class="qhead"><span class="qn">Q.1 (c) OR</span><span>Knife-edge cam: lift 30 mm, SHM rise 60°, dwell 90°, 60° uniform velocity fall, dwell; 120 rpm, least radius 25 mm.</span><span class="qm">07</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
       <p>h = 30, r<sub>b</sub> = 25, N = 120 rpm (ω = 12.566 rad/s), dwell = 360 − (60 + 90 + 60) = 150°.</p>
-      <h4>Steps</h4>
+      <h4>પગલાં</h4>
       <ol>
         <li>Base circle R25 અને prime circle R55 દોરો.</li>
         <li>Cam 30° ના ભાગમાં વહેંચો.</li>
@@ -1007,14 +1030,14 @@
     <div class="qhead"><span class="qn">Q.2 (b)</span><span>With neat sketch explain relative velocity method to find velocity and acceleration of four bar chain mechanism.</span><span class="qm">04</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
       <p>Four bar chain O<sub>2</sub>ABO<sub>4</sub>: O<sub>2</sub>A = crank (ω<sub>2</sub> જાણીતું), AB = coupler, O<sub>4</sub>B = rocker, O<sub>2</sub>O<sub>4</sub> = fixed link.</p>
-      <h4>Velocity</h4>
+      <h4>વેગ (velocity)</h4>
       <ol>
         <li>v<sub>A</sub> = ω<sub>2</sub>·O<sub>2</sub>A, દિશા O<sub>2</sub>A ને લંબ. Velocity scale લઈને o થી oa = v<sub>A</sub> દોરો.</li>
         <li>v<sub>B</sub> = v<sub>A</sub> + v<sub>BA</sub> ; v<sub>BA</sub> ⊥ AB અને v<sub>B</sub> ⊥ O<sub>4</sub>B.</li>
         <li>a માંથી AB ને લંબ રેખા અને o માંથી O<sub>4</sub>B ને લંબ રેખા દોરો → છેદબિંદુ b.</li>
         <li>ob = v<sub>B</sub>, ab = v<sub>BA</sub>; ω<sub>3</sub> = v<sub>BA</sub>/AB, ω<sub>4</sub> = v<sub>B</sub>/O<sub>4</sub>B.</li>
       </ol>
-      <h4>Acceleration</h4>
+      <h4>પ્રવેગ (acceleration)</h4>
       <ol>
         <li>a<sub>A</sub> = ω<sub>2</sub>²·O<sub>2</sub>A (કેન્દ્ર તરફ) — o'a' દોરો.</li>
         <li>a<sub>B</sub> = a<sub>A</sub> + a<sup>r</sup><sub>BA</sub> + a<sup>t</sup><sub>BA</sub>, જ્યાં a<sup>r</sup><sub>BA</sub> = v<sub>BA</sub>²/AB (B થી A તરફ) અને a<sup>t</sup><sub>BA</sub> ⊥ AB (અજ્ઞાત magnitude).</li>
@@ -1094,11 +1117,11 @@
     <div class="sol"><span class="lbl">જવાબ</span>
       <p>r<sub>1</sub> = outer radius, r<sub>2</sub> = inner radius, W = axial load, μ, N rpm.</p>
       <p>પાતળો ring (r, dr): dA = 2πr dr, dW = p·2πr dr, dF = μ dW, dT = 2πμp r² dr.</p>
-      <h4>(i) Uniform pressure</h4>
+      <h4>(i) સરખું દબાણ (uniform pressure)</h4>
       <p class="m">p = W/[π(r<sub>1</sub>² − r<sub>2</sub>²)] ⇒ T = <b>(2/3)μW(r<sub>1</sub>³ − r<sub>2</sub>³)/(r<sub>1</sub>² − r<sub>2</sub>²)</b></p>
-      <h4>(ii) Uniform wear</h4>
+      <h4>(ii) સરખો ઘસારો (uniform wear)</h4>
       <p class="m">pr = C, C = W/[2π(r<sub>1</sub> − r<sub>2</sub>)] ⇒ T = <b>½μW(r<sub>1</sub> + r<sub>2</sub>)</b></p>
-      <h4>Power</h4>
+      <h4>પાવર</h4>
       <p class="m">P = Tω = 2πNT/60 watt ; n collars હોય તો T<sub>total</sub> = nT</p>
       <figure class="fig"><svg viewBox="0 0 420 250" width="100%" style="max-width:420px;height:auto" xmlns="http://www.w3.org/2000/svg" role="img" ><defs><filter id="r151" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="151" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="ahr151" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#1f2d3a" stroke-width="1.7"/></marker></defs><g filter="url(#r151)"><line x1="210.0" y1="20.0" x2="210.0" y2="70.0" stroke="#1f2d3a" stroke-width="3.0" stroke-linecap="round" opacity="1.0"/><polygon points="150.0,70.0 270.0,70.0 270.0,112.0 150.0,112.0" fill="none" stroke="#1f2d3a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><polygon points="150.0,112.0 270.0,112.0 270.0,132.0 150.0,132.0" fill="#f2f6fa" stroke="#1f2d3a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><polygon points="150.0,132.0 270.0,132.0 270.0,172.0 150.0,172.0" fill="none" stroke="#1f2d3a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><line x1="150.0" y1="96.0" x2="270.0" y2="96.0" stroke="#8fa1b3" stroke-width="0.7" stroke-linecap="round" opacity="1.0" stroke-dasharray="3,3"/><line x1="150.0" y1="148.0" x2="270.0" y2="148.0" stroke="#8fa1b3" stroke-width="0.7" stroke-linecap="round" opacity="1.0" stroke-dasharray="3,3"/><text x="276.0" y="90.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#4a5a6a" text-anchor="start">collar</text><text x="276.0" y="158.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#4a5a6a" text-anchor="start">collar</text><line x1="210.0" y1="74.0" x2="210.0" y2="30.0" stroke="#b3391c" stroke-width="0.01" marker-end="url(#ah)" stroke-linecap="round"/><text x="280.0" y="66.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="start">R₁</text><text x="280.0" y="118.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="start">R₂</text><text x="210.0" y="22.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#4a5a6a" text-anchor="middle" font-style="italic">Collar (thrust) bearing — n collars</text><text x="210.0" y="200.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#1f2d3a" text-anchor="middle" font-style="italic">U.P.: T = n·(2/3)μW(R₁³−R₂³)/(R₁²−R₂²)</text><text x="210.0" y="220.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#1f2d3a" text-anchor="middle" font-style="italic">U.W.: T = n·(1/2)μW(R₁+R₂)</text></g></svg></figure>
     </div>
@@ -1179,7 +1202,7 @@
 
     <div class="qhead"><span class="qn">Q.4 (a) OR</span><span>What are the different types of friction clutches? Draw neat sketch of cone clutch.</span><span class="qm">03</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
-      <p><b>Types:</b> single plate, multi-plate, cone clutch, centrifugal clutch, semi-centrifugal, diaphragm spring clutch.</p>
+      <p><b>પ્રકારો:</b> single plate, multi-plate, cone clutch, centrifugal clutch, semi-centrifugal, diaphragm spring clutch.</p>
       <figure class="fig"><svg viewBox="0 0 440 250" width="100%" style="max-width:440px;height:auto" xmlns="http://www.w3.org/2000/svg" role="img" ><defs><filter id="r160" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="160" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="ahr160" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#1f2d3a" stroke-width="1.7"/></marker></defs><g filter="url(#r160)"><line x1="30.0" y1="128.0" x2="410.0" y2="128.0" stroke="#1f2d3a" stroke-width="1.8" stroke-linecap="round" opacity="1.0"/><polygon points="120.0,60.0 150.0,60.0 196.0,84.0 196.0,172.0 150.0,196.0 120.0,196.0" fill="none" stroke="#1f2d3a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><polygon points="200.0,78.0 230.0,78.0 272.0,100.0 272.0,156.0 230.0,178.0 200.0,178.0" fill="#fdeee4" stroke="#1f2d3a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><text x="160.0" y="50.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#4a5a6a" text-anchor="middle">inner cone (driving)</text><text x="280.0" y="92.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#b3391c" text-anchor="start">outer cone</text><text x="280.0" y="106.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#b3391c" text-anchor="start">(driven)</text><line x1="196.0" y1="168.0" x2="244.0" y2="148.0" stroke="#b3391c" stroke-width="1.0" stroke-linecap="round" opacity="1.0"/><text x="206.0" y="186.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="10" fill="#b3391c" text-anchor="start">α</text><path d="M165.4,153.7 A40.0,40.0 0 0 0 182.3,165.6" fill="none" stroke="#b3391c" stroke-width="0.9"/><text x="220.0" y="22.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#4a5a6a" text-anchor="middle" font-style="italic">Cone clutch — friction surfaces are conical</text><text x="220.0" y="216.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#1f2d3a" text-anchor="middle" font-style="italic">T = μW·Rₘ / sinα  (α = semi-cone angle)</text><text x="220.0" y="236.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle" font-style="italic">more torque than a flat plate for the same axial force</text></g></svg></figure>
       <p class="kbd">Cone clutch: T = μW R<sub>m</sub>/sin α — સમાન axial force માટે flat plate કરતાં વધુ torque.</p>
     </div>
@@ -1278,7 +1301,7 @@
       <p>સંતુલિત કરવા માટે એ જ plane માં m<sub>b</sub> mass radius r<sub>b</sub> પર, m થી <b>180° વિરુદ્ધ દિશામાં</b> મૂકો.</p>
       <p class="m">સંતુલનની શરત: mω²r = m<sub>b</sub>ω²r<sub>b</sub>  ⇒  <b>m r = m<sub>b</sub> r<sub>b</sub></b></p>
       <p>એટલે કે દરેક mass નું <b>m·r (static moment)</b> સરખું અને દિશા વિરુદ્ધ.</p>
-      <h4>Steps</h4>
+      <h4>પગલાં</h4>
       <ol>
         <li>Unbalanced mass m અને radius r જાણો.</li>
         <li>Balancing mass નું radius r<sub>b</sub> પસંદ કરો (અનુકૂળ જગ્યાએ).</li>
@@ -1680,7 +1703,7 @@
     <div class="qhead"><span class="qn">Q.1 (c)</span><span>With neat sketch explain Klein's construction to find velocity of various links of slider crank chain.</span><span class="qm">07</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
       <p><b>Klein's construction</b> એ slider crank chain ના velocities શોધવાની શુદ્ધ ભૌમિતિક રીત છે (velocity diagram દોરવાની જરૂર નથી).</p>
-      <h4>Steps</h4>
+      <h4>પગલાં</h4>
       <ol>
         <li>Crank circle (O કેન્દ્ર, ત્રિજ્યા OA) દોરો; crank ની position OA, connecting rod AB અને slider B દર્શાવો.</li>
         <li>O માંથી OB ને લંબ રેખા દોરો — તે crank circle ને C બિંદુએ મળે (એટલે AC ⊥ OB).</li>
@@ -1698,7 +1721,7 @@
     <div class="qhead"><span class="qn">Q.1 (c) OR</span><span>With neat sketch explain four bar chain mechanism and its velocity diagram.</span><span class="qm">07</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
       <p>Four bar chain: 4 links — fixed link O<sub>2</sub>O<sub>4</sub>, crank O<sub>2</sub>A, coupler AB, rocker O<sub>4</sub>B. F = 3(4−1) − 2×4 = 1.</p>
-      <h4>Velocity diagram</h4>
+      <h4>વેગ આકૃતિ (velocity diagram)</h4>
       <ol>
         <li>v<sub>A</sub> = ω<sub>2</sub>·O<sub>2</sub>A (O<sub>2</sub>A ને લંબ) → o થી oa દોરો.</li>
         <li>v<sub>B</sub> = v<sub>A</sub> + v<sub>BA</sub>; v<sub>BA</sub> ⊥ AB અને v<sub>B</sub> ⊥ O<sub>4</sub>B.</li>
@@ -1712,7 +1735,7 @@
     <div class="qhead"><span class="qn">Q.2 (a)</span><span>Define cam and state the function of cam.</span><span class="qm">03</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
       <p><b>Cam:</b> એવો machine member જેની સપાટી (profile) એવી રીતે બનેલી હોય કે તે ફરતાં કે oscillate થતાં, સંપર્કમાં રહેલા follower ને ઇચ્છિત ગતિ (displacement–velocity–acceleration ક્રમ) આપે.</p>
-      <p><b>Function:</b> (i) rotary/oscillating ગતિને follower ની reciprocating કે oscillating ગતિમાં ફેરવવી, (ii) follower ની ગતિનો ચોક્કસ નિયમ (SHM, UV, UAR) લાગુ કરવો, (iii) યાંત્રિક રીતે સમય/ક્રમ નિયંત્રિત કરવો (valve timing, IC engine, automatic machines).</p>
+      <p><b>કાર્ય:</b> (i) rotary/oscillating ગતિને follower ની reciprocating કે oscillating ગતિમાં ફેરવવી, (ii) follower ની ગતિનો ચોક્કસ નિયમ (SHM, UV, UAR) લાગુ કરવો, (iii) યાંત્રિક રીતે સમય/ક્રમ નિયંત્રિત કરવો (valve timing, IC engine, automatic machines).</p>
     </div>
 
     <div class="qhead"><span class="qn">Q.2 (b)</span><span>Differentiate between brake and Dynamometer.</span><span class="qm">04</span></div>
@@ -1731,7 +1754,7 @@
     <div class="qhead"><span class="qn">Q.2 (c)</span><span>Flat face follower driven by disc cam: rise 30 mm in 120° (SHM), dwell 30°, return in 120°, dwell 90°. Min radius 25 mm, flat face dia 25 mm. Draw profile.</span><span class="qm">07</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
       <p>h = 30, r<sub>b</sub> = 25, flat face વ્યાસ 25 (face પહોળાઈ 25 — પૂરતી છે કારણ કે profile ની max width તેનાથી ઓછી છે).</p>
-      <h4>Steps (flat-faced follower માટે special)</h4>
+      <h4>પગલાં (flat-faced follower માટે ખાસ)</h4>
       <ol>
         <li>Base circle R25 દોરો; cam 30° ના ભાગમાં વહેંચો.</li>
         <li>Displacement diagram: 120° SHM rise, 30° dwell, 120° SHM fall, 90° dwell.</li>
@@ -1809,7 +1832,7 @@
     <div class="qhead"><span class="qn">Q.3 (a) OR</span><span>Define brake and list types of brake.</span><span class="qm">03</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
       <p><b>Brake:</b> એવું યંત્ર જે ગતિમાન member ની ઝડપ ઘટાડવા, રોકવા કે થંભાવી રાખવા વપરાય — ઘર્ષણ દ્વારા ગતિજ ઊર્જા ઉષ્મામાં ફેરવે.</p>
-      <p><b>Types:</b> (1) Block/ shoe brake (2) Band brake (3) Band and block brake (4) Internal expanding shoe brake (5) Disc brake (6) Cone brake (7) Differential band brake (8) Hydraulic/pneumatic brake (9) Eddy current (non-friction) brake.</p>
+      <p><b>પ્રકારો:</b> (1) Block/ shoe brake (2) Band brake (3) Band and block brake (4) Internal expanding shoe brake (5) Disc brake (6) Cone brake (7) Differential band brake (8) Hydraulic/pneumatic brake (9) Eddy current (non-friction) brake.</p>
     </div>
 
     <div class="qhead"><span class="qn">Q.3 (b) OR</span><span>State the types of thrust bearing and their applications.</span><span class="qm">04</span></div>
@@ -1972,7 +1995,7 @@
 
     <div class="qhead"><span class="qn">Q.5 (c) OR</span><span>List types of governor and explain working of Hartnell governor with neat sketch.</span><span class="qm">07</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
-      <p><b>Types:</b> (1) Watt (2) Porter (3) Proell (4) Hartnell (5) Wilson-Hartnell (6) Pickering. પ્રથમ ત્રણ gravity governor છે (dead weight), પછીના spring-controlled.</p>
+      <p><b>પ્રકારો:</b> (1) Watt (2) Porter (3) Proell (4) Hartnell (5) Wilson-Hartnell (6) Pickering. પ્રથમ ત્રણ gravity governor છે (dead weight), પછીના spring-controlled.</p>
       <h4>Hartnell governor</h4>
       <ul>
         <li>રચના: બે bell-crank levers frame પર pivot; એક છેડે balls, બીજા છેડે sleeve; sleeve પર helical spring નું બળ.</li>
@@ -2061,9 +2084,9 @@
     <div class="sol"><span class="lbl">જવાબ</span>
       <p><b>Uniform pressure:</b> નવી સપાટી માટે દબાણ સરખું (p = C<sub>1</sub>). <b>Uniform wear:</b> ઘસારો સરખો થાય એટલે p·r = C<sub>2</sub> — વ્યવહારમાં સાચું.</p>
       <p>Ring (r, dr): dT = μ p (2πr dr) r = 2πμp r² dr</p>
-      <h4>(i) Uniform pressure</h4>
+      <h4>(i) સરખું દબાણ (uniform pressure)</h4>
       <p class="m">p = W/[π(r<sub>1</sub>² − r<sub>2</sub>²)] ⇒ <b>T = (2/3)μW(r<sub>1</sub>³ − r<sub>2</sub>³)/(r<sub>1</sub>² − r<sub>2</sub>²)</b></p>
-      <h4>(ii) Uniform wear</h4>
+      <h4>(ii) સરખો ઘસારો (uniform wear)</h4>
       <p class="m">pr = C<sub>2</sub> = W/[2π(r<sub>1</sub> − r<sub>2</sub>)] ⇒ <b>T = ½μW(r<sub>1</sub> + r<sub>2</sub>)</b></p>
       <p class="m">Power: P = Tω = 2πNT/60 ; n collars ⇒ T<sub>total</sub> = nT</p>
       <figure class="fig"><svg viewBox="0 0 420 250" width="100%" style="max-width:420px;height:auto" xmlns="http://www.w3.org/2000/svg" role="img" ><defs><filter id="r151" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="151" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="ahr151" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#1f2d3a" stroke-width="1.7"/></marker></defs><g filter="url(#r151)"><line x1="210.0" y1="20.0" x2="210.0" y2="70.0" stroke="#1f2d3a" stroke-width="3.0" stroke-linecap="round" opacity="1.0"/><polygon points="150.0,70.0 270.0,70.0 270.0,112.0 150.0,112.0" fill="none" stroke="#1f2d3a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><polygon points="150.0,112.0 270.0,112.0 270.0,132.0 150.0,132.0" fill="#f2f6fa" stroke="#1f2d3a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><polygon points="150.0,132.0 270.0,132.0 270.0,172.0 150.0,172.0" fill="none" stroke="#1f2d3a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><line x1="150.0" y1="96.0" x2="270.0" y2="96.0" stroke="#8fa1b3" stroke-width="0.7" stroke-linecap="round" opacity="1.0" stroke-dasharray="3,3"/><line x1="150.0" y1="148.0" x2="270.0" y2="148.0" stroke="#8fa1b3" stroke-width="0.7" stroke-linecap="round" opacity="1.0" stroke-dasharray="3,3"/><text x="276.0" y="90.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#4a5a6a" text-anchor="start">collar</text><text x="276.0" y="158.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#4a5a6a" text-anchor="start">collar</text><line x1="210.0" y1="74.0" x2="210.0" y2="30.0" stroke="#b3391c" stroke-width="0.01" marker-end="url(#ah)" stroke-linecap="round"/><text x="280.0" y="66.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="start">R₁</text><text x="280.0" y="118.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="start">R₂</text><text x="210.0" y="22.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#4a5a6a" text-anchor="middle" font-style="italic">Collar (thrust) bearing — n collars</text><text x="210.0" y="200.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#1f2d3a" text-anchor="middle" font-style="italic">U.P.: T = n·(2/3)μW(R₁³−R₂³)/(R₁²−R₂²)</text><text x="210.0" y="220.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#1f2d3a" text-anchor="middle" font-style="italic">U.W.: T = n·(1/2)μW(R₁+R₂)</text></g></svg></figure>
@@ -2092,9 +2115,9 @@
       <p>Conical pivot: અર્ધ-શંકુ કોણ α, બહારની ત્રિજ્યા r<sub>1</sub>, અંદરની r<sub>2</sub>, load W, μ.</p>
       <p>શંકુ સપાટી પર પાતળી પટ્ટી (r, dr): સપાટી પરનું ક્ષેત્રફળ dA = 2πr·dr/sin α; normal reaction તથા ઘર્ષણ બળ થી</p>
       <p class="m">dT = μ·p·(2πr dr/sinα)·r</p>
-      <h4>(i) Uniform pressure</h4>
+      <h4>(i) સરખું દબાણ (uniform pressure)</h4>
       <p class="m">W = p·π(r<sub>1</sub>² − r<sub>2</sub>²) ; T = (2/3)μW(r<sub>1</sub>³ − r<sub>2</sub>³)/[(r<sub>1</sub>² − r<sub>2</sub>²)·sin α]</p>
-      <h4>(ii) Uniform wear</h4>
+      <h4>(ii) સરખો ઘસારો (uniform wear)</h4>
       <p class="m">p r = C ; W = 2πC(r<sub>1</sub> − r<sub>2</sub>)/sin α ; <b>T = ½μW(r<sub>1</sub> + r<sub>2</sub>)/sin α</b></p>
       <p>સપાટ (flat) pivot માટે sinα = 1 મૂકતાં જૂતાં સૂત્રો મળે. Power P = Tω.</p>
       <figure class="fig"><svg viewBox="0 0 400 260" width="100%" style="max-width:400px;height:auto" xmlns="http://www.w3.org/2000/svg" role="img" ><defs><filter id="r148" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="148" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="ahr148" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#1f2d3a" stroke-width="1.7"/></marker></defs><g filter="url(#r148)"><polyline points="200.0,30.0 200.0,150.0" fill="none" stroke="none" stroke-width="0.0" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><line x1="200.0" y1="24.0" x2="200.0" y2="78.0" stroke="#1f2d3a" stroke-width="3.0" stroke-linecap="round" opacity="1.0"/><polygon points="160.0,82.0 240.0,82.0 200.0,176.0" fill="none" stroke="#1f2d3a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><line x1="160.0" y1="82.0" x2="240.0" y2="92.0" stroke="#4a5a6a" stroke-width="1.5" stroke-linecap="round" opacity="1.0"/><line x1="163.2" y1="92.0" x2="168.7" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="171.2" y1="92.0" x2="176.7" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="179.2" y1="92.0" x2="184.7" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="187.2" y1="92.0" x2="192.7" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="195.2" y1="92.0" x2="200.7" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="203.2" y1="92.0" x2="208.7" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="211.2" y1="92.0" x2="216.7" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="219.2" y1="92.0" x2="224.7" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="227.2" y1="92.0" x2="232.7" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="235.2" y1="92.0" x2="240.0" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="200.0" y1="176.0" x2="200.0" y2="196.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0" stroke-dasharray="3,2"/><line x1="200.0" y1="150.0" x2="246.0" y2="150.0" stroke="#8fa1b3" stroke-width="0.8" stroke-linecap="round" opacity="1.0" stroke-dasharray="3,3"/><text x="232.0" y="144.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle" font-style="italic">R</text><text x="214.0" y="168.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="10" fill="#b3391c" text-anchor="start">α</text><path d="M217.0,146.6 A34.0,34.0 0 0 0 200.0,142.0" fill="none" stroke="#b3391c" stroke-width="0.9"/><line x1="200.0" y1="34.0" x2="200.0" y2="70.0" stroke="#b3391c" stroke-width="1.2" marker-end="url(#ah)" stroke-linecap="round"/><text x="210.0" y="46.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="10" fill="#b3391c" text-anchor="start">W</text><text x="200.0" y="20.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#4a5a6a" text-anchor="middle" font-style="italic">Conical pivot bearing</text><text x="200.0" y="220.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#1f2d3a" text-anchor="middle" font-style="italic">U.P. : T = (2/3)μWR / sinα     U.W. : T = (1/2)μWR / sinα</text><text x="200.0" y="240.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle" font-style="italic">2α = cone angle ;  R = shaft radius</text></g></svg></figure>
@@ -2116,7 +2139,7 @@
 
     <div class="qhead"><span class="qn">Q.3 (b)</span><span>Types of friction clutches? Describe working of cone clutch with neat sketch.</span><span class="qm">04</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
-      <p><b>Types:</b> single plate, multi-plate, cone, centrifugal, semi-centrifugal, diaphragm.</p>
+      <p><b>પ્રકારો:</b> single plate, multi-plate, cone, centrifugal, semi-centrifugal, diaphragm.</p>
       <p><b>Cone clutch:</b> inner cone (driving) અને outer cone (driven, lining સાથે) શંકુ સપાટી પર સંપર્ક કરે. Axial force W દબાવતાં ઘર્ષણથી torque transmit; W હટાવતાં છૂટું. સમાન W માટે flat plate કરતાં 1/sinα ગણું torque.</p>
       <p class="m">T = μW·R<sub>m</sub>/sin α</p>
       <figure class="fig"><svg viewBox="0 0 440 250" width="100%" style="max-width:440px;height:auto" xmlns="http://www.w3.org/2000/svg" role="img" ><defs><filter id="r160" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="160" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="ahr160" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#1f2d3a" stroke-width="1.7"/></marker></defs><g filter="url(#r160)"><line x1="30.0" y1="128.0" x2="410.0" y2="128.0" stroke="#1f2d3a" stroke-width="1.8" stroke-linecap="round" opacity="1.0"/><polygon points="120.0,60.0 150.0,60.0 196.0,84.0 196.0,172.0 150.0,196.0 120.0,196.0" fill="none" stroke="#1f2d3a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><polygon points="200.0,78.0 230.0,78.0 272.0,100.0 272.0,156.0 230.0,178.0 200.0,178.0" fill="#fdeee4" stroke="#1f2d3a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><text x="160.0" y="50.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#4a5a6a" text-anchor="middle">inner cone (driving)</text><text x="280.0" y="92.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#b3391c" text-anchor="start">outer cone</text><text x="280.0" y="106.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#b3391c" text-anchor="start">(driven)</text><line x1="196.0" y1="168.0" x2="244.0" y2="148.0" stroke="#b3391c" stroke-width="1.0" stroke-linecap="round" opacity="1.0"/><text x="206.0" y="186.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="10" fill="#b3391c" text-anchor="start">α</text><path d="M165.4,153.7 A40.0,40.0 0 0 0 182.3,165.6" fill="none" stroke="#b3391c" stroke-width="0.9"/><text x="220.0" y="22.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#4a5a6a" text-anchor="middle" font-style="italic">Cone clutch — friction surfaces are conical</text><text x="220.0" y="216.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#1f2d3a" text-anchor="middle" font-style="italic">T = μW·Rₘ / sinα  (α = semi-cone angle)</text><text x="220.0" y="236.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle" font-style="italic">more torque than a flat plate for the same axial force</text></g></svg></figure>
@@ -2174,7 +2197,7 @@
 
     <div class="qhead"><span class="qn">Q.4 (a)</span><span>Describe function of simple Watt governor. What are the limitations?</span><span class="qm">03</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
-      <p><b>Function:</b> spindle સાથે links વડે જોડેલા બે balls centrifugal force થી બહાર જાય અને sleeve ઉપર-નીચે ખસે; આ ગતિથી throttle valve નિયંત્રિત કરીને engine ની speed લગભગ સ્થિર રાખવી.</p>
+      <p><b>કાર્ય:</b> spindle સાથે links વડે જોડેલા બે balls centrifugal force થી બહાર જાય અને sleeve ઉપર-નીચે ખસે; આ ગતિથી throttle valve નિયંત્રિત કરીને engine ની speed લગભગ સ્થિર રાખવી.</p>
       <p class="m">h = g/ω² = 895/N² (m માં)</p>
       <p><b>મર્યાદાઓ:</b> (i) sensitiveness ઓછી — speed બદલાવા પર sleeve ઓછું ખસે (ii) નીચી speedે કામ કરતું નથી — h ઘણું મોટું થઈ જાય (iii) ફક્ત gravity પર આધારિત, spring નથી (iv) sleeve lift નાનું (v) ઊંચી speed માટે યોગ્ય નહીં — ત્યાં spring-controlled governor વપરાય.</p>
       <figure class="fig"><svg viewBox="0 0 400 290" width="100%" style="max-width:400px;height:auto" xmlns="http://www.w3.org/2000/svg" role="img" ><defs><filter id="r187" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="187" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="ahr187" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#1f2d3a" stroke-width="1.7"/></marker></defs><g filter="url(#r187)"><line x1="200.0" y1="30.0" x2="200.0" y2="250.0" stroke="#1f2d3a" stroke-width="2.0" stroke-linecap="round" opacity="1.0"/><circle cx="200.0" cy="46.0" r="3.4" fill="#ffffff" stroke="#1f2d3a" stroke-width="1.2" opacity="1.0"/><circle cx="200.0" cy="46.0" r="1.4" fill="#1f2d3a" stroke="#1f2d3a" stroke-width="0.9" opacity="1.0"/><line x1="200.0" y1="46.0" x2="138.1" y2="134.5" stroke="#1f2d3a" stroke-width="2.0" stroke-linecap="round" opacity="1.0"/><line x1="138.1" y1="134.5" x2="197.0" y2="196.0" stroke="#4a5a6a" stroke-width="1.8" stroke-linecap="round" opacity="1.0"/><circle cx="138.1" cy="134.5" r="21.0" fill="#eef3f8" stroke="#1f2d3a" stroke-width="1.8" opacity="1.0"/><text x="108.1" y="138.5" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#4a5a6a" text-anchor="middle">ball</text><line x1="138.1" y1="134.5" x2="200.0" y2="134.5" stroke="#8fa1b3" stroke-width="0.7" stroke-linecap="round" opacity="1.0" stroke-dasharray="3,3"/><text x="169.0" y="129.5" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle" font-style="italic">r</text><line x1="200.0" y1="46.0" x2="261.9" y2="134.5" stroke="#1f2d3a" stroke-width="2.0" stroke-linecap="round" opacity="1.0"/><line x1="261.9" y1="134.5" x2="203.0" y2="196.0" stroke="#4a5a6a" stroke-width="1.8" stroke-linecap="round" opacity="1.0"/><circle cx="261.9" cy="134.5" r="21.0" fill="#eef3f8" stroke="#1f2d3a" stroke-width="1.8" opacity="1.0"/><text x="291.9" y="138.5" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#4a5a6a" text-anchor="middle">ball</text><line x1="261.9" y1="134.5" x2="200.0" y2="134.5" stroke="#8fa1b3" stroke-width="0.7" stroke-linecap="round" opacity="1.0" stroke-dasharray="3,3"/><text x="231.0" y="129.5" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle" font-style="italic">r</text><polygon points="185.0,196.0 215.0,196.0 215.0,220.0 185.0,220.0" fill="#eef3f8" stroke="#1f2d3a" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><text x="222.0" y="216.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#4a5a6a" text-anchor="start">sleeve</text><line x1="200.0" y1="46.0" x2="200.0" y2="134.5" stroke="#8fa1b3" stroke-width="0.8" stroke-linecap="round" opacity="1.0" stroke-dasharray="3,3"/><text x="206.0" y="102.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="10" fill="#b3391c" text-anchor="start" font-style="italic">h</text><text x="200.0" y="20.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#4a5a6a" text-anchor="middle" font-style="italic">Watt governor</text><text x="200.0" y="268.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#1f2d3a" text-anchor="middle" font-style="italic">h = g/ω² = 895/N²  (m, N in rpm)</text><text x="200.0" y="286.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle" font-style="italic">simple, low sensitiveness : suitable for low speeds</text></g></svg></figure>
@@ -2349,7 +2372,7 @@
 
     <div class="qhead"><span class="qn">Q.2 (a)</span><span>List types of followers and explain any one.</span><span class="qm">03</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
-      <p><b>Types:</b> (i) knife-edge (ii) roller (iii) flat-faced/mushroom (iv) spherical-faced; ગતિ પ્રમાણે reciprocating / oscillating; સ્થિતિ પ્રમાણે radial / offset; સંપર્ક પ્રમાણે gravity / spring-loaded.</p>
+      <p><b>પ્રકારો:</b> (i) knife-edge (ii) roller (iii) flat-faced/mushroom (iv) spherical-faced; ગતિ પ્રમાણે reciprocating / oscillating; સ્થિતિ પ્રમાણે radial / offset; સંપર્ક પ્રમાણે gravity / spring-loaded.</p>
       <p><b>Roller follower (વિગત):</b> follower ના છેડે roller લાગેલો હોય; cam સાથે roller નો rolling સંપર્ક થાય ⇒ ઘસારો ઓછો, ઘર્ષણ ઓછું, ઊંચી speed માટે યોગ્ય. Cam profile pitch curve ની અંદરની envelope થી મળે (profile = pitch curve − roller radius).</p>
     </div>
 
@@ -2441,7 +2464,7 @@
     <div class="qhead"><span class="qn">Q.3 (a) OR</span><span>Define brake and list the types of brakes.</span><span class="qm">03</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
       <p><b>Brake:</b> ગતિમાન member ની ઝડપ ઘટાડવા/રોકવા માટેનું યંત્ર (ઘર્ષણથી ઊર્જા ઉષ્મામાં).</p>
-      <p><b>Types:</b> block/shoe, band, band and block, internal expanding, disc, cone, differential band, hydraulic/pneumatic, eddy current (non-friction).</p>
+      <p><b>પ્રકારો:</b> block/shoe, band, band and block, internal expanding, disc, cone, differential band, hydraulic/pneumatic, eddy current (non-friction).</p>
     </div>
 
     <div class="qhead"><span class="qn">Q.3 (b) OR</span><span>State the types of thrust bearing and their applications.</span><span class="qm">04</span></div>
@@ -2536,7 +2559,7 @@
 
     <div class="qhead"><span class="qn">Q.5 (c) OR</span><span>List types of governor and explain working of Hartnell governor with neat sketch.</span><span class="qm">07</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
-      <p><b>Types:</b> Watt, Porter, Proell (gravity), Hartnell, Wilson-Hartnell, Pickering (spring loaded).</p>
+      <p><b>પ્રકારો:</b> Watt, Porter, Proell (gravity), Hartnell, Wilson-Hartnell, Pickering (spring loaded).</p>
       <p><b>Hartnell:</b> બે bell-crank levers (એક છેડે ball, બીજા છેડે sleeve), sleeve પર helical spring. Speed વધે → balls બહાર → sleeve નીચે → spring compress → સંતુલન; speed ઘટે → spring sleeve ઉપર ધકેલે. Sleeve throttle સાથે જોડાયેલી → speed સ્થિર. સંતુલન: 2(mω²r − W) = S(x/y).</p>
       <figure class="fig"><svg viewBox="0 0 420 290" width="100%" style="max-width:420px;height:auto" xmlns="http://www.w3.org/2000/svg" role="img" ><defs><filter id="r196" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="196" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="ahr196" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#1f2d3a" stroke-width="1.7"/></marker></defs><g filter="url(#r196)"><line x1="210.0" y1="30.0" x2="210.0" y2="250.0" stroke="#1f2d3a" stroke-width="2.2" stroke-linecap="round" opacity="1.0"/><circle cx="210.0" cy="52.0" r="3.4" fill="#ffffff" stroke="#1f2d3a" stroke-width="1.2" opacity="1.0"/><circle cx="210.0" cy="52.0" r="1.4" fill="#1f2d3a" stroke="#1f2d3a" stroke-width="0.9" opacity="1.0"/><line x1="210.0" y1="52.0" x2="156.0" y2="116.3" stroke="#1f2d3a" stroke-width="1.8" stroke-linecap="round" opacity="1.0"/><line x1="156.0" y1="116.3" x2="210.0" y2="162.3" stroke="#1f2d3a" stroke-width="1.8" stroke-linecap="round" opacity="1.0"/><circle cx="156.0" cy="116.3" r="18.0" fill="#eef3f8" stroke="#1f2d3a" stroke-width="1.8" opacity="1.0"/><polyline points="156.0,116.3 152.0,120.2 160.0,124.0 152.0,127.8 160.0,131.7 152.0,135.5 160.0,139.3 152.0,143.2 160.0,147.0 152.0,150.8 160.0,154.7 152.0,158.5 156.0,162.3" fill="none" stroke="#1f2d3a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><line x1="156.0" y1="162.3" x2="210.0" y2="162.3" stroke="none" stroke-width="0.0" stroke-linecap="round" opacity="1.0"/><line x1="210.0" y1="52.0" x2="264.0" y2="116.3" stroke="#1f2d3a" stroke-width="1.8" stroke-linecap="round" opacity="1.0"/><line x1="264.0" y1="116.3" x2="210.0" y2="162.3" stroke="#1f2d3a" stroke-width="1.8" stroke-linecap="round" opacity="1.0"/><circle cx="264.0" cy="116.3" r="18.0" fill="#eef3f8" stroke="#1f2d3a" stroke-width="1.8" opacity="1.0"/><polyline points="264.0,116.3 260.0,120.2 268.0,124.0 260.0,127.8 268.0,131.7 260.0,135.5 268.0,139.3 260.0,143.2 268.0,147.0 260.0,150.8 268.0,154.7 260.0,158.5 264.0,162.3" fill="none" stroke="#1f2d3a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><line x1="264.0" y1="162.3" x2="210.0" y2="162.3" stroke="none" stroke-width="0.0" stroke-linecap="round" opacity="1.0"/><polygon points="190.0,162.3 230.0,162.3 230.0,184.3 190.0,184.3" fill="#eef3f8" stroke="#1f2d3a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><line x1="210.0" y1="184.3" x2="280.0" y2="184.3" stroke="#1f2d3a" stroke-width="2.0" stroke-linecap="round" opacity="1.0"/><circle cx="280.0" cy="184.3" r="3.0" fill="#ffffff" stroke="#1f2d3a" stroke-width="1.2" opacity="1.0"/><circle cx="280.0" cy="184.3" r="1.3" fill="#1f2d3a" stroke="#1f2d3a" stroke-width="0.9" opacity="1.0"/><line x1="280.0" y1="222.3" x2="280.0" y2="192.3" stroke="#b3391c" stroke-width="1.2" marker-end="url(#ah)" stroke-linecap="round"/><text x="288.0" y="212.3" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#b3391c" text-anchor="start">throttle</text><text x="114.0" y="120.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#4a5a6a" text-anchor="end">spring</text><text x="210.0" y="20.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#4a5a6a" text-anchor="middle" font-style="italic">Hartnell (spring-loaded) governor</text><text x="210.0" y="272.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle" font-style="italic">spring force balances centrifugal force → sleeve position</text><text x="210.0" y="288.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle" font-style="italic">S = 2 (mω²r − W) x / y  (equilibrium)</text></g></svg></figure>
     </div>
@@ -2704,7 +2727,7 @@
 
     <div class="qhead"><span class="qn">Q.4 (a) OR</span><span>Define brake and list the types of brakes.</span><span class="qm">03</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
-      <p><b>Brake:</b> ગતિમાન member ની ઝડપ ઘટાડવા/રોકવા માટેનું યંત્ર. <b>Types:</b> block/shoe, band, band &amp; block, internal expanding, disc, cone, differential band, hydraulic/pneumatic, eddy current.</p>
+      <p><b>Brake:</b> ગતિમાન member ની ઝડપ ઘટાડવા/રોકવા માટેનું યંત્ર. <b>પ્રકારો:</b> block/shoe, band, band &amp; block, internal expanding, disc, cone, differential band, hydraulic/pneumatic, eddy current.</p>
     </div>
 
     <div class="qhead"><span class="qn">Q.4 (b) OR</span><span>Draw and explain Simple Watt governor.</span><span class="qm">04</span></div>
@@ -2766,10 +2789,10 @@
 
     <div class="qhead"><span class="qn">Q.5 (c) OR</span><span>Explain analytical and graphical method of balancing several masses rotating in the same plane.</span><span class="qm">07</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
-      <h4>Analytical</h4>
+      <h4>ગણિતની રીત (analytical method)</h4>
       <p class="m">Σ m r cosθ = 0 , Σ m r sinθ = 0</p>
       <p>R = √(ΣX² + ΣY²), દિશા θ<sub>R</sub> = tan⁻¹(ΣY/ΣX), m<sub>b</sub> = R/r<sub>b</sub>, દિશા θ<sub>R</sub> + 180°.</p>
-      <h4>Graphical</h4>
+      <h4>આલેખની રીત (graphical method)</h4>
       <p>Scale લઈને m<sub>1</sub>r<sub>1</sub>, m<sub>2</sub>r<sub>2</sub>… ને ક્રમશઃ જોડો; closing side = R; m<sub>b</sub> = R/r<sub>b</sub> અને 180° વિરુદ્ધ દિશા.</p>
       <figure class="fig"><svg viewBox="0 0 470 300" width="100%" style="max-width:470px;height:auto" xmlns="http://www.w3.org/2000/svg" role="img" ><defs><filter id="r133" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="133" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="ahr133" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#1f2d3a" stroke-width="1.7"/></marker></defs><g filter="url(#r133)"><line x1="80.0" y1="190.0" x2="250.0" y2="190.0" stroke="#8fa1b3" stroke-width="0.8" stroke-linecap="round" opacity="1.0" stroke-dasharray="4,3"/><line x1="120.0" y1="60.0" x2="120.0" y2="230.0" stroke="#8fa1b3" stroke-width="0.8" stroke-linecap="round" opacity="1.0" stroke-dasharray="4,3"/><line x1="120.0" y1="190.0" x2="168.0" y2="190.0" stroke="#1f2d3a" stroke-width="1.7" marker-end="url(#ah)" stroke-linecap="round"/><text x="173.0" y="188.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#1f2d3a" text-anchor="start">a</text><line x1="168.0" y1="190.0" x2="193.0" y2="146.7" stroke="#1f2d3a" stroke-width="1.7" marker-end="url(#ah)" stroke-linecap="round"/><text x="198.0" y="144.7" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#1f2d3a" text-anchor="start">b</text><line x1="193.0" y1="146.7" x2="116.6" y2="70.3" stroke="#1f2d3a" stroke-width="1.7" marker-end="url(#ah)" stroke-linecap="round"/><text x="121.6" y="68.3" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#1f2d3a" text-anchor="start">c</text><line x1="116.6" y1="70.3" x2="116.6" y2="115.3" stroke="#1f2d3a" stroke-width="1.7" marker-end="url(#ah)" stroke-linecap="round"/><text x="121.6" y="113.3" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#1f2d3a" text-anchor="start">d</text><line x1="116.6" y1="115.3" x2="120.0" y2="190.0" stroke="#b3391c" stroke-width="1.8" marker-end="url(#ah)" stroke-linecap="round"/><text x="112.3" y="152.7" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#b3391c" text-anchor="end">closing side R</text><text x="112.0" y="202.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#1f2d3a" text-anchor="end">o</text><text x="300.0" y="70.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="start">R = closing side =</text><text x="300.0" y="86.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="start">unbalanced m r</text><text x="300.0" y="112.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="start">m_b = R / r_b</text><text x="300.0" y="128.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="start">placed at angle of R</text><text x="300.0" y="144.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="start">+ 180 deg</text><text x="235.0" y="22.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#4a5a6a" text-anchor="middle" font-style="italic">Balancing of several masses in one plane - vector polygon of m r</text><text x="235.0" y="288.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle" font-style="italic">the polygon closes when the balancing mass is correct (sum m r = 0)</text></g></svg></figure>
     </div>
@@ -2801,7 +2824,7 @@
     <div class="sol"><span class="lbl">જવાબ</span>
       <p><b>રચના:</b> 4 links — frame (fixed), crank OA = r, connecting rod AB = l, slider B. F = 3(4−1) − 2(4) = 1.</p>
       <p>Slider નું displacement: x = r(1 − cosθ) + l(1 − √(1 − (r/l)² sin²θ))</p>
-      <h4>Velocity diagram</h4>
+      <h4>વેગ આકૃતિ (velocity diagram)</h4>
       <ol>
         <li>v<sub>A</sub> = ω·r, OA ને લંબ → o થી oa દોરો.</li>
         <li>v<sub>B</sub> ની દિશા line of stroke ની સમાંતર; o માંથી તે રેખા દોરો.</li>
@@ -2831,7 +2854,7 @@
 
     <div class="qhead"><span class="qn">Q.2 (a)</span><span>State types of thrust bearing and explain any one with figure.</span><span class="qm">03</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
-      <p><b>Types:</b> foot step, collar (single/multi), flat pivot, conical pivot, Michell tilting pad, ball/roller thrust bearing.</p>
+      <p><b>પ્રકારો:</b> foot step, collar (single/multi), flat pivot, conical pivot, Michell tilting pad, ball/roller thrust bearing.</p>
       <p><b>Conical pivot (વિગત):</b> shaft નો છેડો શંકુ આકારનો; bearing માં શંકુ જેવી સીટ. દબાણ વધુ સમાન રહે અને shaft સ્વયં કેન્દ્રિત થાય. Torque: UP → T = (2/3)μW r/sinα ; UW → T = ½μW r/sinα.</p>
       <figure class="fig"><svg viewBox="0 0 400 260" width="100%" style="max-width:400px;height:auto" xmlns="http://www.w3.org/2000/svg" role="img" ><defs><filter id="r148" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="148" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="ahr148" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#1f2d3a" stroke-width="1.7"/></marker></defs><g filter="url(#r148)"><polyline points="200.0,30.0 200.0,150.0" fill="none" stroke="none" stroke-width="0.0" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><line x1="200.0" y1="24.0" x2="200.0" y2="78.0" stroke="#1f2d3a" stroke-width="3.0" stroke-linecap="round" opacity="1.0"/><polygon points="160.0,82.0 240.0,82.0 200.0,176.0" fill="none" stroke="#1f2d3a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><line x1="160.0" y1="82.0" x2="240.0" y2="92.0" stroke="#4a5a6a" stroke-width="1.5" stroke-linecap="round" opacity="1.0"/><line x1="163.2" y1="92.0" x2="168.7" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="171.2" y1="92.0" x2="176.7" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="179.2" y1="92.0" x2="184.7" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="187.2" y1="92.0" x2="192.7" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="195.2" y1="92.0" x2="200.7" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="203.2" y1="92.0" x2="208.7" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="211.2" y1="92.0" x2="216.7" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="219.2" y1="92.0" x2="224.7" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="227.2" y1="92.0" x2="232.7" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="235.2" y1="92.0" x2="240.0" y2="82.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0"/><line x1="200.0" y1="176.0" x2="200.0" y2="196.0" stroke="#4a5a6a" stroke-width="0.8" stroke-linecap="round" opacity="1.0" stroke-dasharray="3,2"/><line x1="200.0" y1="150.0" x2="246.0" y2="150.0" stroke="#8fa1b3" stroke-width="0.8" stroke-linecap="round" opacity="1.0" stroke-dasharray="3,3"/><text x="232.0" y="144.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle" font-style="italic">R</text><text x="214.0" y="168.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="10" fill="#b3391c" text-anchor="start">α</text><path d="M217.0,146.6 A34.0,34.0 0 0 0 200.0,142.0" fill="none" stroke="#b3391c" stroke-width="0.9"/><line x1="200.0" y1="34.0" x2="200.0" y2="70.0" stroke="#b3391c" stroke-width="1.2" marker-end="url(#ah)" stroke-linecap="round"/><text x="210.0" y="46.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="10" fill="#b3391c" text-anchor="start">W</text><text x="200.0" y="20.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#4a5a6a" text-anchor="middle" font-style="italic">Conical pivot bearing</text><text x="200.0" y="220.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#1f2d3a" text-anchor="middle" font-style="italic">U.P. : T = (2/3)μWR / sinα     U.W. : T = (1/2)μWR / sinα</text><text x="200.0" y="240.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle" font-style="italic">2α = cone angle ;  R = shaft radius</text></g></svg></figure>
     </div>
@@ -2953,8 +2976,8 @@
 
     <div class="qhead"><span class="qn">Q.4 (a)</span><span>State types of flywheel and functions of flywheel.</span><span class="qm">03</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
-      <p><b>Types:</b> solid disc flywheel, rim (spoked) flywheel, split flywheel, high-velocity flywheel.</p>
-      <p><b>Functions:</b> speed fluctuation ઘટાડવી, વધારાની ઊર્જા સંગ્રહવી/પૂરી પાડવી, શોક/આંચકા શોષવા, engine ને સ્મૂથ ચલાવવું (I = ΔE/(ω²C<sub>s</sub>)).</p>
+      <p><b>પ્રકારો:</b> solid disc flywheel, rim (spoked) flywheel, split flywheel, high-velocity flywheel.</p>
+      <p><b>કાર્યો:</b> speed fluctuation ઘટાડવી, વધારાની ઊર્જા સંગ્રહવી/પૂરી પાડવી, શોક/આંચકા શોષવા, engine ને સ્મૂથ ચલાવવું (I = ΔE/(ω²C<sub>s</sub>)).</p>
     </div>
 
     <div class="qhead"><span class="qn">Q.4 (b)</span><span>Explain simple Watt governor with figure.</span><span class="qm">04</span></div>
@@ -3113,7 +3136,7 @@
     <div class="qhead"><span class="qn">Q.2 (a)</span><span>Define cam and list different types of cams.</span><span class="qm">03</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
       <p><b>Cam:</b> ફરતો કે oscillating member જેની profile follower ને ઇચ્છિત ગતિ આપે.</p>
-      <p><b>Types:</b> (1) disc/plate cam (2) cylindrical cam (3) wedge cam (4) spherical cam (5) globoidal cam. ઉપયોગ પ્રમાણે radial કે offset.</p>
+      <p><b>પ્રકારો:</b> (1) disc/plate cam (2) cylindrical cam (3) wedge cam (4) spherical cam (5) globoidal cam. ઉપયોગ પ્રમાણે radial કે offset.</p>
     </div>
 
     <div class="qhead"><span class="qn">Q.2 (b)</span><span>Explain the differences between single plate clutch and multi plate clutch.</span><span class="qm">04</span></div>
@@ -3283,8 +3306,8 @@
 
     <div class="qhead"><span class="qn">Q.5 (b)</span><span>List types of flywheel and state functions of it.</span><span class="qm">04</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
-      <p><b>Types:</b> solid disc/plate flywheel, rim (spoked) flywheel, split flywheel (મોટા size માટે), high-velocity flywheel (ઊંચી speed, નાનું દળ).</p>
-      <p><b>Functions:</b> cyclic speed fluctuation ઘટાડવી; energy store/release કરવી; શોક શોષવા; peak torque ઘટાડવો; engine ને સ્મૂથ ચલાવવું (I = ΔE/(ω²C<sub>s</sub>), σ = ρv²).</p>
+      <p><b>પ્રકારો:</b> solid disc/plate flywheel, rim (spoked) flywheel, split flywheel (મોટા size માટે), high-velocity flywheel (ઊંચી speed, નાનું દળ).</p>
+      <p><b>કાર્યો:</b> cyclic speed fluctuation ઘટાડવી; energy store/release કરવી; શોક શોષવા; peak torque ઘટાડવો; engine ને સ્મૂથ ચલાવવું (I = ΔE/(ω²C<sub>s</sub>), σ = ρv²).</p>
     </div>
 
     <div class="qhead"><span class="qn">Q.5 (c)</span><span>Explain the analytical method of balancing different masses revolving in the same plane.</span><span class="qm">07</span></div>
@@ -3309,8 +3332,8 @@
 
     <div class="qhead"><span class="qn">Q.5 (b) OR</span><span>List types of governors and state function of it.</span><span class="qm">04</span></div>
     <div class="sol"><span class="lbl">જવાબ</span>
-      <p><b>Types:</b> Watt, Porter, Proell (gravity controlled); Hartnell, Wilson-Hartnell, Pickering (spring controlled).</p>
-      <p><b>Function:</b> engine ની speed ને લગભગ સ્થિર રાખવી — load બદલાતાં sleeve ની ગતિ દ્વારા throttle valve નિયંત્રિત કરવી. સંતુલન: mω²r = W tanα (Watt); h = 895/N².</p>
+      <p><b>પ્રકારો:</b> Watt, Porter, Proell (gravity controlled); Hartnell, Wilson-Hartnell, Pickering (spring controlled).</p>
+      <p><b>કાર્ય:</b> engine ની speed ને લગભગ સ્થિર રાખવી — load બદલાતાં sleeve ની ગતિ દ્વારા throttle valve નિયંત્રિત કરવી. સંતુલન: mω²r = W tanα (Watt); h = 895/N².</p>
       <figure class="fig"><svg viewBox="0 0 400 290" width="100%" style="max-width:400px;height:auto" xmlns="http://www.w3.org/2000/svg" role="img" ><defs><filter id="r187" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="187" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter><marker id="ahr187" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#1f2d3a" stroke-width="1.7"/></marker></defs><g filter="url(#r187)"><line x1="200.0" y1="30.0" x2="200.0" y2="250.0" stroke="#1f2d3a" stroke-width="2.0" stroke-linecap="round" opacity="1.0"/><circle cx="200.0" cy="46.0" r="3.4" fill="#ffffff" stroke="#1f2d3a" stroke-width="1.2" opacity="1.0"/><circle cx="200.0" cy="46.0" r="1.4" fill="#1f2d3a" stroke="#1f2d3a" stroke-width="0.9" opacity="1.0"/><line x1="200.0" y1="46.0" x2="138.1" y2="134.5" stroke="#1f2d3a" stroke-width="2.0" stroke-linecap="round" opacity="1.0"/><line x1="138.1" y1="134.5" x2="197.0" y2="196.0" stroke="#4a5a6a" stroke-width="1.8" stroke-linecap="round" opacity="1.0"/><circle cx="138.1" cy="134.5" r="21.0" fill="#eef3f8" stroke="#1f2d3a" stroke-width="1.8" opacity="1.0"/><text x="108.1" y="138.5" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#4a5a6a" text-anchor="middle">ball</text><line x1="138.1" y1="134.5" x2="200.0" y2="134.5" stroke="#8fa1b3" stroke-width="0.7" stroke-linecap="round" opacity="1.0" stroke-dasharray="3,3"/><text x="169.0" y="129.5" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle" font-style="italic">r</text><line x1="200.0" y1="46.0" x2="261.9" y2="134.5" stroke="#1f2d3a" stroke-width="2.0" stroke-linecap="round" opacity="1.0"/><line x1="261.9" y1="134.5" x2="203.0" y2="196.0" stroke="#4a5a6a" stroke-width="1.8" stroke-linecap="round" opacity="1.0"/><circle cx="261.9" cy="134.5" r="21.0" fill="#eef3f8" stroke="#1f2d3a" stroke-width="1.8" opacity="1.0"/><text x="291.9" y="138.5" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#4a5a6a" text-anchor="middle">ball</text><line x1="261.9" y1="134.5" x2="200.0" y2="134.5" stroke="#8fa1b3" stroke-width="0.7" stroke-linecap="round" opacity="1.0" stroke-dasharray="3,3"/><text x="231.0" y="129.5" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle" font-style="italic">r</text><polygon points="185.0,196.0 215.0,196.0 215.0,220.0 185.0,220.0" fill="#eef3f8" stroke="#1f2d3a" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><text x="222.0" y="216.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="8.5" fill="#4a5a6a" text-anchor="start">sleeve</text><line x1="200.0" y1="46.0" x2="200.0" y2="134.5" stroke="#8fa1b3" stroke-width="0.8" stroke-linecap="round" opacity="1.0" stroke-dasharray="3,3"/><text x="206.0" y="102.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="10" fill="#b3391c" text-anchor="start" font-style="italic">h</text><text x="200.0" y="20.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#4a5a6a" text-anchor="middle" font-style="italic">Watt governor</text><text x="200.0" y="268.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9.5" fill="#1f2d3a" text-anchor="middle" font-style="italic">h = g/ω² = 895/N²  (m, N in rpm)</text><text x="200.0" y="286.0" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Patrick Hand',cursive" font-size="9" fill="#4a5a6a" text-anchor="middle" font-style="italic">simple, low sensitiveness : suitable for low speeds</text></g></svg></figure>
     </div>
 
