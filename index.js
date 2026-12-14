@@ -1,14 +1,13 @@
-let express = require('express');
-let app = express();
-let ejs = require('ejs');
-const haikus = require('./haikus.json');
-const port = process.env.PORT || 3000;
+import { createApp } from './src/app.js';
 
-app.use(express.static('public'))
-app.set('view engine', 'ejs');
+const port = process.env.PORT !== undefined && process.env.PORT !== '' ? Number(process.env.PORT) : 3000;
+const host = process.env.HOST || '0.0.0.0';
+const app = createApp();
 
-app.get('/', (req, res) => {
-  res.render('index', {haikus: haikus});
+const server = app.listen(port, host, () => {
+  const actual = server.address();
+  const shown = actual && typeof actual === 'object' ? actual.port : port;
+  console.log(`DevClients AI running at http://localhost:${shown}`);
 });
 
-app.listen(port);
+export default app;

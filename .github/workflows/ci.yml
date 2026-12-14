@@ -1,0 +1,62 @@
+name: CI
+
+on:
+  push:
+    branches: [main, "arena/**", "dev/**"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build static site
+        run: npm run build
+
+      - name: Unit tests
+        run: node --test test/unit/*.test.mjs
+
+      - name: Integration tests
+        run: node --test test/integration/*.test.mjs
+
+      # Runner images ship a recent Chrome. Fall back to installing a known-good
+      # stable Chrome build if the pre-installed one is missing or fails to boot.
+      - name: E2E tests (headless Chrome)
+        id: e2e
+        run: |
+          set -o pipefail
+          node --test test/e2e/*.test.mjs 2>&1 | tee "$RUNNER_TEMP/e2e.log"
+        env:
+          CHROMIUM_PATH: /usr/bin/google-chrome
+
+      - name: E2E tests — fallback browser install
+        if: steps.e2e.outcome == 'failure'
+        run: |
+          set -o pipefail
+          npx --yes @puppeteer/browsers install chrome@stable --path "$RUNNER_TEMP/chrome"
+          CHROME=$(find "$RUNNER_TEMP/chrome" -type f -name chrome -perm -u+x | head -n 1)
+          echo "Using Chrome at $CHROME"
+          CHROMIUM_PATH="$CHROME" node --test test/e2e/*.test.mjs 2>&1 | tee -a "$RUNNER_TEMP/e2e.log"
+
+      # Failure logs are surfaced in the job summary because raw job logs are not
+      # always reachable from automation.
+      - name: Publish e2e failure log
+        if: failure()
+        run: |
+          {
+            echo '### E2E failure output'
+            echo '```'
+            tail -c 12000 "$RUNNER_TEMP/e2e.log" 2>/dev/null || echo 'no log captured'
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
