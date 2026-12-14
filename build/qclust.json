@@ -1,0 +1,2242 @@
+[
+ {
+  "paper": 1,
+  "label": "Q.1 (a)",
+  "marks": 3,
+  "text": "Define: (1) Solid link (2) Kinematics (3) Dynamics.",
+  "or": false,
+  "topic": "def_terms"
+ },
+ {
+  "paper": 1,
+  "label": "Q.1 (b)",
+  "marks": 4,
+  "text": "Define kinematic chain and check it with mathematical formula applied to rectangle and triangle — is it a kinematic chain?",
+  "or": false,
+  "topic": "kinematic_chain_check"
+ },
+ {
+  "paper": 1,
+  "label": "Q.1 (c)",
+  "marks": 7,
+  "text": "Draw cam profile: knife-edge follower, lift 40 mm, SHM for 120° rise, dwell 30°, return 90° with uniform retardation, then dwell. Cam 150 rpm CW, minimum radius 25 mm.",
+  "or": false,
+  "topic": "cam_profile"
+ },
+ {
+  "paper": 1,
+  "label": "Q.1 (c) OR",
+  "marks": 7,
+  "text": "Roller follower cam: minimum radius 20 mm, lift 42 mm, roller dia 15 mm, rise 150° UV, dwell 60°, fall 120° UV, dwell; cam ACW, axes intersecting.",
+  "or": true,
+  "topic": "cam_profile"
+ },
+ {
+  "paper": 1,
+  "label": "Q.2 (a)",
+  "marks": 3,
+  "text": "List inversions of single slider crank mechanism. Explain any one with neat sketch.",
+  "or": false,
+  "topic": "inv_sscm"
+ },
+ {
+  "paper": 1,
+  "label": "Q.2 (b)",
+  "marks": 4,
+  "text": "Describe the procedure to draw velocity diagram of single slider crank mechanism (relative velocity method).",
+  "or": false,
+  "topic": "vel_diagram_sscm"
+ },
+ {
+  "paper": 1,
+  "label": "Q.2 (c)",
+  "marks": 7,
+  "text": "Derive expression for friction torque and power for single flat collar bearing — uniform pressure and uniform wear.",
+  "or": false,
+  "topic": "bearing_num"
+ },
+ {
+  "paper": 1,
+  "label": "Q.2 (a) OR",
+  "marks": 3,
+  "text": "Explain with neat sketch Beam engine.",
+  "or": true,
+  "topic": "beam_engine"
+ },
+ {
+  "paper": 1,
+  "label": "Q.2 (b) OR",
+  "marks": 4,
+  "text": "Explain with neat sketch a crank and slotted lever type quick return mechanism.",
+  "or": true,
+  "topic": "quick_return"
+ },
+ {
+  "paper": 1,
+  "label": "Q.2 (c) OR",
+  "marks": 7,
+  "text": "Derive friction torque and power of flat pivot bearing — (i) uniform pressure (ii) uniform wear.",
+  "or": true,
+  "topic": "bearing_derive"
+ },
+ {
+  "paper": 1,
+  "label": "Q.3 (a)",
+  "marks": 3,
+  "text": "Difference between a reverted gear train and a compound gear train? Explain with sketches.",
+  "or": false,
+  "topic": "gear_train_cmp"
+ },
+ {
+  "paper": 1,
+  "label": "Q.3 (b)",
+  "marks": 4,
+  "text": "List types of friction clutches. Describe with neat sketch the working of single plate clutch.",
+  "or": false,
+  "topic": "clutch_single"
+ },
+ {
+  "paper": 1,
+  "label": "Q.3 (c)",
+  "marks": 7,
+  "text": "A multiplate clutch transfers 100 kW at 3000 rpm, μ = 0.18, max axial pressure 300 kN/m², inner radius 75 mm = 0.5 × outer radius. Find the number of plates (uniform wear).",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 1,
+  "label": "Q.3 (a) OR",
+  "marks": 3,
+  "text": "State effects of slip on velocity ratio in belt drive.",
+  "or": true,
+  "topic": "slip"
+ },
+ {
+  "paper": 1,
+  "label": "Q.3 (b) OR",
+  "marks": 4,
+  "text": "Classify brakes.",
+  "or": true,
+  "topic": "brake_class"
+ },
+ {
+  "paper": 1,
+  "label": "Q.3 (c) OR",
+  "marks": 7,
+  "text": "Ship thrust shaft: 5 flat collars, OD 400 mm, ID 200 mm, total thrust 75 kN, μ = 0.1, N = 150 rpm. Find power lost — (i) uniform pressure (ii) uniform wear.",
+  "or": true,
+  "topic": "bearing_num"
+ },
+ {
+  "paper": 1,
+  "label": "Q.4 (a)",
+  "marks": 3,
+  "text": "Describe function of flywheel.",
+  "or": false,
+  "topic": "flywheel"
+ },
+ {
+  "paper": 1,
+  "label": "Q.4 (b)",
+  "marks": 4,
+  "text": "Cast iron flywheel: 120 kW at 240 rpm, max speed fluctuation 2% of full speed, work done during power stroke = 1.25 × average work per cycle, ρ = 7800 kg/m³, rim width = 2 × thickness, hoop stress 4 N/mm². Find mean diameter and rim cross-section.",
+  "or": false,
+  "topic": "flywheel_num"
+ },
+ {
+  "paper": 1,
+  "label": "Q.4 (c)",
+  "marks": 7,
+  "text": "Derive the relation T1/T2 = eμθ for a flat belt drive with usual notation.",
+  "or": false,
+  "topic": "belt_num"
+ },
+ {
+  "paper": 1,
+  "label": "Q.4 (a) OR",
+  "marks": 3,
+  "text": "Describe the function of a Hartnell governor with the help of neat sketch.",
+  "or": true,
+  "topic": "governor"
+ },
+ {
+  "paper": 1,
+  "label": "Q.4 (b) OR",
+  "marks": 4,
+  "text": "Draw and explain the turning moment diagram for a four stroke I.C. engine.",
+  "or": true,
+  "topic": "tmd_4s"
+ },
+ {
+  "paper": 1,
+  "label": "Q.4 (c) OR",
+  "marks": 7,
+  "text": "Derive the relation for maximum power transmission by belt drive considering the effect of initial tension.",
+  "or": true,
+  "topic": "belt_num"
+ },
+ {
+  "paper": 1,
+  "label": "Q.5 (a)",
+  "marks": 3,
+  "text": "Define terms related to vibration: (i) Frequency (ii) Degree of freedom (iii) Resonance.",
+  "or": false,
+  "topic": "vib_def"
+ },
+ {
+  "paper": 1,
+  "label": "Q.5 (b)",
+  "marks": 4,
+  "text": "Explain the balancing of different masses revolving in the same plane.",
+  "or": false,
+  "topic": "bal_same_plane"
+ },
+ {
+  "paper": 1,
+  "label": "Q.5 (c)",
+  "marks": 7,
+  "text": "3 kW is transmitted through an open belt, v = 3 m/s, lap angle 160°, μ = 0.2. Find the increase in power if initial tension is increased by 10%.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 1,
+  "label": "Q.5 (a) OR",
+  "marks": 3,
+  "text": "List causes of vibration.",
+  "or": true,
+  "topic": "vib_cause"
+ },
+ {
+  "paper": 1,
+  "label": "Q.5 (b) OR",
+  "marks": 4,
+  "text": "Explain the balancing of single rotating mass by two masses rotating in different planes.",
+  "or": true,
+  "topic": "bal_two_plane"
+ },
+ {
+  "paper": 1,
+  "label": "Q.5 (c) OR",
+  "marks": 7,
+  "text": "Open belt: 15 kW, motor 500 rpm, pulley 250 mm, C = 5 m, driven 250 rpm, ρ = 1100 kg/m³, σ = 3 N/mm², μ = 0.2, thickness 10 mm. Find width of belt.",
+  "or": true,
+  "topic": "belt_num"
+ },
+ {
+  "paper": 2,
+  "label": "Q.1 (a)",
+  "marks": 3,
+  "text": "Define: 1) Sliding pair 2) Higher pair 3) Mechanism.",
+  "or": false,
+  "topic": "def_terms"
+ },
+ {
+  "paper": 2,
+  "label": "Q.1 (b)",
+  "marks": 4,
+  "text": "State the types of quick return motion mechanisms and explain any one with neat figure.",
+  "or": false,
+  "topic": "quick_return"
+ },
+ {
+  "paper": 2,
+  "label": "Q.1 (c)",
+  "marks": 7,
+  "text": "Cam profile: knife-edge follower, lift 30 mm, SHM 120° rise, dwell 30°, return with uniform acceleration &amp; retardation 120°, dwell. Min diameter 50 mm, follower axis through cam axis, CCW.",
+  "or": false,
+  "topic": "cam_profile"
+ },
+ {
+  "paper": 2,
+  "label": "Q.1 (c) OR",
+  "marks": 7,
+  "text": "Roller follower (16 mm dia) cam: lift 25 mm, least radius 32 mm, axis through cam centre; SHM 120° rise, dwell 30°, 120° fall, dwell 90°.",
+  "or": true,
+  "topic": "cam_profile"
+ },
+ {
+  "paper": 2,
+  "label": "Q.2 (a)",
+  "marks": 3,
+  "text": "Draw neat diagram of elliptical trammel.",
+  "or": false,
+  "topic": "trammel"
+ },
+ {
+  "paper": 2,
+  "label": "Q.2 (b)",
+  "marks": 4,
+  "text": "Differentiate between Mechanism and Inversion.",
+  "or": false,
+  "topic": "mech_inv"
+ },
+ {
+  "paper": 2,
+  "label": "Q.2 (c)",
+  "marks": 7,
+  "text": "Vertical shaft on flat foot step bearing: d = 90 mm, 600 rpm, axial load 10 kN, μ = 0.05 (uniform pressure). Find power lost in friction.",
+  "or": false,
+  "topic": "bearing_num"
+ },
+ {
+  "paper": 2,
+  "label": "Q.2 (a) OR",
+  "marks": 3,
+  "text": "Draw neat diagram of Scotch yoke mechanism.",
+  "or": true,
+  "topic": "scotch"
+ },
+ {
+  "paper": 2,
+  "label": "Q.2 (b) OR",
+  "marks": 4,
+  "text": "Differentiate between completely constrained motion and successfully constrained motion.",
+  "or": true,
+  "topic": "constrained"
+ },
+ {
+  "paper": 2,
+  "label": "Q.2 (c) OR",
+  "marks": 7,
+  "text": "Multi-collar bearing: 6 collars, inner radius 80 mm, outer radius 100 mm, μ = 0.06, axial load 20 kN, 600 rpm, uniform wear. Find power lost.",
+  "or": true,
+  "topic": "bearing_num"
+ },
+ {
+  "paper": 2,
+  "label": "Q.3 (a)",
+  "marks": 3,
+  "text": "Explain various types of cams and followers with neat sketches.",
+  "or": false,
+  "topic": "cam_types_followers"
+ },
+ {
+  "paper": 2,
+  "label": "Q.3 (b)",
+  "marks": 4,
+  "text": "State the various types of thrust bearing and their applications.",
+  "or": false,
+  "topic": "thrust"
+ },
+ {
+  "paper": 2,
+  "label": "Q.3 (c)",
+  "marks": 7,
+  "text": "Derive the expression for friction torque for a collar thrust bearing assuming uniform pressure.",
+  "or": false,
+  "topic": "bearing_num"
+ },
+ {
+  "paper": 2,
+  "label": "Q.3 (a) OR",
+  "marks": 3,
+  "text": "What is the function of cam? What are the components of cam mechanism?",
+  "or": true,
+  "topic": "cam_function"
+ },
+ {
+  "paper": 2,
+  "label": "Q.3 (b) OR",
+  "marks": 4,
+  "text": "Explain the principle of working of hydrodynamic lubrication.",
+  "or": true,
+  "topic": "hydro"
+ },
+ {
+  "paper": 2,
+  "label": "Q.3 (c) OR",
+  "marks": 7,
+  "text": "Derive the expression for friction torque for a flat pivot bearing assuming uniform wear.",
+  "or": true,
+  "topic": "bearing_derive"
+ },
+ {
+  "paper": 2,
+  "label": "Q.4 (a)",
+  "marks": 3,
+  "text": "Give the classification of mechanical power transmission and state the advantages of belt drive.",
+  "or": false,
+  "topic": "pt_class"
+ },
+ {
+  "paper": 2,
+  "label": "Q.4 (b)",
+  "marks": 4,
+  "text": "Discuss the advantages of gear drive.",
+  "or": false,
+  "topic": "gear_adv"
+ },
+ {
+  "paper": 2,
+  "label": "Q.4 (c)",
+  "marks": 7,
+  "text": "Prove that 2.3 log (T1/T2) = μθ for a flat belt drive.",
+  "or": false,
+  "topic": "belt_derive"
+ },
+ {
+  "paper": 2,
+  "label": "Q.4 (a) OR",
+  "marks": 3,
+  "text": "Define slip in belt drive and explain the effects of slip.",
+  "or": true,
+  "topic": "slip"
+ },
+ {
+  "paper": 2,
+  "label": "Q.4 (b) OR",
+  "marks": 4,
+  "text": "Explain the construction and working of epicyclic gear train with neat figure.",
+  "or": true,
+  "topic": "epicyclic"
+ },
+ {
+  "paper": 2,
+  "label": "Q.4 (c) OR",
+  "marks": 7,
+  "text": "Pulley 1.5 m dia at 300 rpm transmits 35 kW; arc of contact = 11/24 of circumference, μ = 0.3. Find tensions.",
+  "or": true,
+  "topic": "belt_num"
+ },
+ {
+  "paper": 2,
+  "label": "Q.5 (a)",
+  "marks": 3,
+  "text": "State the different types of flywheels and explain any one in detail with sketch.",
+  "or": false,
+  "topic": "flywheel"
+ },
+ {
+  "paper": 2,
+  "label": "Q.5 (b)",
+  "marks": 4,
+  "text": "Explain the principle and working of centrifugal governor.",
+  "or": false,
+  "topic": "governor_cf"
+ },
+ {
+  "paper": 2,
+  "label": "Q.5 (c)",
+  "marks": 7,
+  "text": "Engine 90 rpm produces 295 kW; coefficient of fluctuation of energy 0.1 and speed within ±5% of mean. Find mass of flywheel, radius of gyration 2 m.",
+  "or": false,
+  "topic": "flywheel_num"
+ },
+ {
+  "paper": 2,
+  "label": "Q.5 (a) OR",
+  "marks": 3,
+  "text": "Explain static balancing and dynamic balancing.",
+  "or": true,
+  "topic": "balancing_need"
+ },
+ {
+  "paper": 2,
+  "label": "Q.5 (b) OR",
+  "marks": 4,
+  "text": "Define vibration and state the different types of vibrating systems.",
+  "or": true,
+  "topic": "vib_types"
+ },
+ {
+  "paper": 2,
+  "label": "Q.5 (c) OR",
+  "marks": 7,
+  "text": "Explain the graphical method of balancing several masses revolving in the same plane.",
+  "or": true,
+  "topic": "balancing"
+ },
+ {
+  "paper": 3,
+  "label": "Q.1 (a)",
+  "marks": 3,
+  "text": "Define: (1) Link (2) Lower pair (3) Higher pair.",
+  "or": false,
+  "topic": "def_terms"
+ },
+ {
+  "paper": 3,
+  "label": "Q.1 (b)",
+  "marks": 4,
+  "text": "List the inversions of four bar chain mechanism and explain anyone with neat sketch.",
+  "or": false,
+  "topic": "inv_fourbar"
+ },
+ {
+  "paper": 3,
+  "label": "Q.1 (c)",
+  "marks": 7,
+  "text": "Disc cam, knife-edge follower: 120° SHM rise 42 mm, dwell 60°, 90° SHM fall, dwell; base circle dia 50 mm, axis through cam centre, ACW.",
+  "or": false,
+  "topic": "cam_sketch"
+ },
+ {
+  "paper": 3,
+  "label": "Q.1 (c) OR",
+  "marks": 7,
+  "text": "Knife-edge cam: lift 30 mm, SHM rise 60°, dwell 90°, 60° uniform velocity fall, dwell; 120 rpm, least radius 25 mm.",
+  "or": true,
+  "topic": "cam_profile"
+ },
+ {
+  "paper": 3,
+  "label": "Q.2 (a)",
+  "marks": 3,
+  "text": "Draw sketch of Elliptical Trammel.",
+  "or": false,
+  "topic": "trammel"
+ },
+ {
+  "paper": 3,
+  "label": "Q.2 (b)",
+  "marks": 4,
+  "text": "With neat sketch explain relative velocity method to find velocity and acceleration of four bar chain mechanism.",
+  "or": false,
+  "topic": "vel_fourbar"
+ },
+ {
+  "paper": 3,
+  "label": "Q.2 (c)",
+  "marks": 7,
+  "text": "Flat belt 80 mm wide × 4 mm thick, angle of contact 120°, μ = 0.3, ρ = 1 g/cm³, allowable stress 1.4 N/mm². Find belt speed for maximum power.",
+  "or": false,
+  "topic": "belt_num"
+ },
+ {
+  "paper": 3,
+  "label": "Q.2 (a) OR",
+  "marks": 3,
+  "text": "Draw sketch of Oldham Coupling.",
+  "or": true,
+  "topic": "oldham"
+ },
+ {
+  "paper": 3,
+  "label": "Q.2 (b) OR",
+  "marks": 4,
+  "text": "Explain with neat sketch a quick return mechanism using four bar chain.",
+  "or": true,
+  "topic": "quick_return"
+ },
+ {
+  "paper": 3,
+  "label": "Q.2 (c) OR",
+  "marks": 7,
+  "text": "Belt drive: T1 = 2500 N, T1/T2 = 2.78, v = 720 m/min. Find power transmitted.",
+  "or": true,
+  "topic": "belt_num"
+ },
+ {
+  "paper": 3,
+  "label": "Q.3 (a)",
+  "marks": 3,
+  "text": "Classify mechanical power transmission.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 3,
+  "label": "Q.3 (b)",
+  "marks": 4,
+  "text": "State advantages and disadvantages of gear drive.",
+  "or": false,
+  "topic": "gear_adv"
+ },
+ {
+  "paper": 3,
+  "label": "Q.3 (c)",
+  "marks": 7,
+  "text": "Derive formula for torque and power lost in friction for flat collar bearing.",
+  "or": false,
+  "topic": "bearing_num"
+ },
+ {
+  "paper": 3,
+  "label": "Q.3 (a) OR",
+  "marks": 3,
+  "text": "List types of gear train and draw neat sketch of any one.",
+  "or": true,
+  "topic": "gear_train_cmp"
+ },
+ {
+  "paper": 3,
+  "label": "Q.3 (b) OR",
+  "marks": 4,
+  "text": "Explain construction and working of Cone Clutch with neat sketch.",
+  "or": true,
+  "topic": "cone_clutch"
+ },
+ {
+  "paper": 3,
+  "label": "Q.3 (c) OR",
+  "marks": 7,
+  "text": "Derive expression for friction torque in foot step bearing (uniform pressure).",
+  "or": true,
+  "topic": "bearing_num"
+ },
+ {
+  "paper": 3,
+  "label": "Q.4 (a)",
+  "marks": 3,
+  "text": "Differentiate between Brake and Dynamometer.",
+  "or": false,
+  "topic": "brake_vs_dyn"
+ },
+ {
+  "paper": 3,
+  "label": "Q.4 (b)",
+  "marks": 4,
+  "text": "Explain construction and working of Rope Brake Dynamometer with neat sketch.",
+  "or": false,
+  "topic": "rope_brake"
+ },
+ {
+  "paper": 3,
+  "label": "Q.4 (c)",
+  "marks": 7,
+  "text": "Compound gear train of gears A,B,C,D,E,F with 80,40,50,25,50 teeth. NA = 40 rpm, NF = 400 rpm. Find TF and draw sketch.",
+  "or": false,
+  "topic": "gear_num"
+ },
+ {
+  "paper": 3,
+  "label": "Q.4 (a) OR",
+  "marks": 3,
+  "text": "What are the different types of friction clutches? Draw neat sketch of cone clutch.",
+  "or": true,
+  "topic": "clutch_types"
+ },
+ {
+  "paper": 3,
+  "label": "Q.4 (b) OR",
+  "marks": 4,
+  "text": "Explain with neat sketch the construction and working of Differential Band Brake.",
+  "or": true,
+  "topic": "diff_band"
+ },
+ {
+  "paper": 3,
+  "label": "Q.4 (c) OR",
+  "marks": 7,
+  "text": "Two parallel shafts A &amp; B: NA = 120 rpm, NB = 480 rpm, C ≈ 500 mm, module 8 mm. Find teeth on each gear and exact centre distance.",
+  "or": true,
+  "topic": "gear_num"
+ },
+ {
+  "paper": 3,
+  "label": "Q.5 (a)",
+  "marks": 3,
+  "text": "State use of turning moment diagram.",
+  "or": false,
+  "topic": "tmd"
+ },
+ {
+  "paper": 3,
+  "label": "Q.5 (b)",
+  "marks": 4,
+  "text": "Explain Turning Moment Diagram for a single cylinder double acting steam engine with neat sketch.",
+  "or": false,
+  "topic": "tmd_steam"
+ },
+ {
+  "paper": 3,
+  "label": "Q.5 (c)",
+  "marks": 7,
+  "text": "Explain the construction and working of Hartnell Governor with neat sketch.",
+  "or": false,
+  "topic": "governor"
+ },
+ {
+  "paper": 3,
+  "label": "Q.5 (a) OR",
+  "marks": 3,
+  "text": "Define: (1) Frequency (2) Resonance (3) Free vibrations.",
+  "or": true,
+  "topic": "vib_def"
+ },
+ {
+  "paper": 3,
+  "label": "Q.5 (b) OR",
+  "marks": 4,
+  "text": "Compare Flywheel and Governor.",
+  "or": true,
+  "topic": "fly_vs_gov"
+ },
+ {
+  "paper": 3,
+  "label": "Q.5 (c) OR",
+  "marks": 7,
+  "text": "Describe balancing of single rotating mass by a single mass rotating in the same plane with formula.",
+  "or": true,
+  "topic": "balancing"
+ },
+ {
+  "paper": 4,
+  "label": "Q.1 (a)",
+  "marks": 3,
+  "text": "Give difference between Machine &amp; Structure.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 4,
+  "label": "Q.1 (b)",
+  "marks": 4,
+  "text": "Describe Lower pair &amp; Higher pair with suitable example.",
+  "or": false,
+  "topic": "lower_higher"
+ },
+ {
+  "paper": 4,
+  "label": "Q.1 (c)",
+  "marks": 7,
+  "text": "Explain Beam engine &amp; Oldham's coupling with neat sketch.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 4,
+  "label": "Q.1 (c) OR",
+  "marks": 7,
+  "text": "Explain types of Constrained Motion with neat sketch.",
+  "or": true,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 4,
+  "label": "Q.2 (a)",
+  "marks": 3,
+  "text": "Give the detail classification of Follower.",
+  "or": false,
+  "topic": "cam_types_followers"
+ },
+ {
+  "paper": 4,
+  "label": "Q.2 (b)",
+  "marks": 4,
+  "text": "Explain Longitudinal Vibration &amp; Transverse Vibration with neat sketch.",
+  "or": false,
+  "topic": "vib_types"
+ },
+ {
+  "paper": 4,
+  "label": "Q.2 (c)",
+  "marks": 7,
+  "text": "Cam: knife-edge follower, lift 40 mm in 90° SHM, dwell 30°, return in 60° with uniform velocity, dwell 180°, base circle radius 40 mm, axis through cam axis.",
+  "or": false,
+  "topic": "cam_profile"
+ },
+ {
+  "paper": 4,
+  "label": "Q.2 (a) OR",
+  "marks": 3,
+  "text": "Explain Radial Cam with neat sketch.",
+  "or": true,
+  "topic": "radial_cam"
+ },
+ {
+  "paper": 4,
+  "label": "Q.2 (b) OR",
+  "marks": 4,
+  "text": "Explain Free Vibration &amp; Forced Vibration.",
+  "or": true,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 4,
+  "label": "Q.2 (c) OR",
+  "marks": 7,
+  "text": "Cam: roller follower (dia 20 mm), lift 50 mm in 120° UV, dwell 30°, return in 90° UV, dwell 120°, base circle radius 25 mm, axis through cam axis.",
+  "or": true,
+  "topic": "cam_profile"
+ },
+ {
+  "paper": 4,
+  "label": "Q.3 (a)",
+  "marks": 3,
+  "text": "Give difference between Brake &amp; Dynamometer.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 4,
+  "label": "Q.3 (b)",
+  "marks": 4,
+  "text": "Explain working principle of Single plate clutch with neat sketch.",
+  "or": false,
+  "topic": "clutch_single"
+ },
+ {
+  "paper": 4,
+  "label": "Q.3 (c)",
+  "marks": 7,
+  "text": "Derive frictional torque &amp; power lost in friction for Flat Pivot Bearing — uniform pressure theory.",
+  "or": false,
+  "topic": "bearing_derive"
+ },
+ {
+  "paper": 4,
+  "label": "Q.3 (a) OR",
+  "marks": 3,
+  "text": "Describe Uniform Pressure &amp; Uniform Wear theories.",
+  "or": true,
+  "topic": "up_uw"
+ },
+ {
+  "paper": 4,
+  "label": "Q.3 (b) OR",
+  "marks": 4,
+  "text": "Explain working principle of Centrifugal clutch with neat sketch.",
+  "or": true,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 4,
+  "label": "Q.3 (c) OR",
+  "marks": 7,
+  "text": "Explain working principle of Rope Brake Dynamometer with neat sketch.",
+  "or": true,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 4,
+  "label": "Q.4 (a)",
+  "marks": 3,
+  "text": "Write down advantages of Chain drive.",
+  "or": false,
+  "topic": "chain_adv"
+ },
+ {
+  "paper": 4,
+  "label": "Q.4 (b)",
+  "marks": 4,
+  "text": "Compound gear train A,B,C,D,E,F with 20, 50, 25, 75, 26, 65 teeth. NA = 975 rpm. Find NF &amp; speed ratio.",
+  "or": false,
+  "topic": "gear_num"
+ },
+ {
+  "paper": 4,
+  "label": "Q.4 (c)",
+  "marks": 7,
+  "text": "Define Slip &amp; Creep. Explain Stepped pulley drive and Fast &amp; Loose pulley drive with sketch.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 4,
+  "label": "Q.4 (a) OR",
+  "marks": 3,
+  "text": "Write down types of rope with its application.",
+  "or": true,
+  "topic": "rope"
+ },
+ {
+  "paper": 4,
+  "label": "Q.4 (b) OR",
+  "marks": 4,
+  "text": "Belt over 600 mm pulley at 200 rpm, μ = 0.25, lap 160°, Tmax = 2500 N. Find power transmitted.",
+  "or": true,
+  "topic": "belt_num"
+ },
+ {
+  "paper": 4,
+  "label": "Q.4 (c) OR",
+  "marks": 7,
+  "text": "Describe Epicyclic Gear Train &amp; Reverted Gear Train with neat sketch.",
+  "or": true,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 4,
+  "label": "Q.5 (a)",
+  "marks": 3,
+  "text": "Give comparison between Flywheel &amp; Governor.",
+  "or": false,
+  "topic": "flywheel"
+ },
+ {
+  "paper": 4,
+  "label": "Q.5 (b)",
+  "marks": 4,
+  "text": "Four masses A(200 kg, 0.2 m), B(300 kg, 0.15 m), C(240 kg, 0.25 m), D(260 kg, 0.3 m) in same plane; B, C, D at 45°, 120°, 255° from A. Find balancing mass analytically (rb = 0.2 m).",
+  "or": false,
+  "topic": "bal_same_plane"
+ },
+ {
+  "paper": 4,
+  "label": "Q.5 (c)",
+  "marks": 7,
+  "text": "Explain working principle of Watt Governor with neat sketch.",
+  "or": false,
+  "topic": "governor"
+ },
+ {
+  "paper": 4,
+  "label": "Q.5 (a) OR",
+  "marks": 3,
+  "text": "Draw turning moment diagram for four stroke cycle I.C. engine.",
+  "or": true,
+  "topic": "tmd"
+ },
+ {
+  "paper": 4,
+  "label": "Q.5 (b) OR",
+  "marks": 4,
+  "text": "Same four masses — find balancing mass by graphical method (rb = 0.2 m).",
+  "or": true,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 4,
+  "label": "Q.5 (c) OR",
+  "marks": 7,
+  "text": "Explain working principle of Hartnell Governor with neat sketch.",
+  "or": true,
+  "topic": "governor"
+ },
+ {
+  "paper": 5,
+  "label": "Q.1 (a)",
+  "marks": 3,
+  "text": "Define kinematic link and kinematic chain.",
+  "or": false,
+  "topic": "def_terms"
+ },
+ {
+  "paper": 5,
+  "label": "Q.1 (b)",
+  "marks": 4,
+  "text": "Differentiate structure and machine with suitable example.",
+  "or": false,
+  "topic": "strut_machine"
+ },
+ {
+  "paper": 5,
+  "label": "Q.1 (c)",
+  "marks": 7,
+  "text": "With neat sketch explain Klein's construction to find velocity of various links of slider crank chain.",
+  "or": false,
+  "topic": "klein"
+ },
+ {
+  "paper": 5,
+  "label": "Q.1 (c) OR",
+  "marks": 7,
+  "text": "With neat sketch explain four bar chain mechanism and its velocity diagram.",
+  "or": true,
+  "topic": "fourbar_vel"
+ },
+ {
+  "paper": 5,
+  "label": "Q.2 (a)",
+  "marks": 3,
+  "text": "Define cam and state the function of cam.",
+  "or": false,
+  "topic": "cam_function"
+ },
+ {
+  "paper": 5,
+  "label": "Q.2 (b)",
+  "marks": 4,
+  "text": "Differentiate between brake and Dynamometer.",
+  "or": false,
+  "topic": "brake_vs_dyn"
+ },
+ {
+  "paper": 5,
+  "label": "Q.2 (c)",
+  "marks": 7,
+  "text": "Flat face follower driven by disc cam: rise 30 mm in 120° (SHM), dwell 30°, return in 120°, dwell 90°. Min radius 25 mm, flat face dia 25 mm. Draw profile.",
+  "or": false,
+  "topic": "cam_sketch"
+ },
+ {
+  "paper": 5,
+  "label": "Q.2 (a) OR",
+  "marks": 3,
+  "text": "Define terms related to cam: (i) base circle (ii) pitch point (iii) pressure angle.",
+  "or": true,
+  "topic": "cam_terms"
+ },
+ {
+  "paper": 5,
+  "label": "Q.2 (b) OR",
+  "marks": 4,
+  "text": "Classification of Dynamometer.",
+  "or": true,
+  "topic": "dyn_class"
+ },
+ {
+  "paper": 5,
+  "label": "Q.2 (c) OR",
+  "marks": 7,
+  "text": "Roller follower rises 25 mm in 90° with UAR, dwell 30°, return 120° (same UAR), dwell 120°. Roller dia 30 mm, min radius 25 mm. Draw profile.",
+  "or": true,
+  "topic": "cam_sketch"
+ },
+ {
+  "paper": 5,
+  "label": "Q.3 (a)",
+  "marks": 3,
+  "text": "Define Friction and list advantages &amp; disadvantages of friction.",
+  "or": false,
+  "topic": "friction"
+ },
+ {
+  "paper": 5,
+  "label": "Q.3 (b)",
+  "marks": 4,
+  "text": "Draw only neat sketch of single plate clutch with notation.",
+  "or": false,
+  "topic": "clutch_single"
+ },
+ {
+  "paper": 5,
+  "label": "Q.3 (c)",
+  "marks": 7,
+  "text": "Multi-plate clutch: total 5 plates, p = 0.127 N/mm², r1 = 125 mm, r2 = 75 mm, μ = 0.35, N = 600 rpm, uniform wear. Find power transmitted.",
+  "or": false,
+  "topic": "clutch_num"
+ },
+ {
+  "paper": 5,
+  "label": "Q.3 (a) OR",
+  "marks": 3,
+  "text": "Define brake and list types of brake.",
+  "or": true,
+  "topic": "brake_types"
+ },
+ {
+  "paper": 5,
+  "label": "Q.3 (b) OR",
+  "marks": 4,
+  "text": "State the types of thrust bearing and their applications.",
+  "or": true,
+  "topic": "thrust"
+ },
+ {
+  "paper": 5,
+  "label": "Q.3 (c) OR",
+  "marks": 7,
+  "text": "6 collars, r1 = 100 mm, r2 = 80 mm, W = 20 kN, μ = 0.06, 600 rpm, uniform wear. Find power lost.",
+  "or": true,
+  "topic": "bearing_num"
+ },
+ {
+  "paper": 5,
+  "label": "Q.4 (a)",
+  "marks": 3,
+  "text": "Define terms used in gear: (i) pitch circle (ii) pitch circle diameter (iii) module.",
+  "or": false,
+  "topic": "gear_terms"
+ },
+ {
+  "paper": 5,
+  "label": "Q.4 (b)",
+  "marks": 4,
+  "text": "State advantages and disadvantages of chain drive.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 5,
+  "label": "Q.4 (c)",
+  "marks": 7,
+  "text": "Belt: Tmax = 1 kN, arc of contact 170°, μ = 0.25, pulley dia 450 mm at 200 rpm. Find power transmitted.",
+  "or": false,
+  "topic": "belt_num"
+ },
+ {
+  "paper": 5,
+  "label": "Q.4 (a) OR",
+  "marks": 3,
+  "text": "Classification of gear.",
+  "or": true,
+  "topic": "gear_class"
+ },
+ {
+  "paper": 5,
+  "label": "Q.4 (b) OR",
+  "marks": 4,
+  "text": "Explain Epicyclic gear train.",
+  "or": true,
+  "topic": "epicyclic"
+ },
+ {
+  "paper": 5,
+  "label": "Q.4 (c) OR",
+  "marks": 7,
+  "text": "Two parallel shafts A (150 rpm) and B (450 rpm), C ≈ 600 mm, module 8 mm. Find exact centre distance and train value (speed reduction unit).",
+  "or": true,
+  "topic": "gear_num"
+ },
+ {
+  "paper": 5,
+  "label": "Q.5 (a)",
+  "marks": 3,
+  "text": "State use of turning moment diagram.",
+  "or": false,
+  "topic": "tmd"
+ },
+ {
+  "paper": 5,
+  "label": "Q.5 (b)",
+  "marks": 4,
+  "text": "Explain static balancing and dynamic balancing.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 5,
+  "label": "Q.5 (c)",
+  "marks": 7,
+  "text": "Explain the function of flywheel. State the difference between flywheel and governor.",
+  "or": false,
+  "topic": "governor"
+ },
+ {
+  "paper": 5,
+  "label": "Q.5 (a) OR",
+  "marks": 3,
+  "text": "Define (i) frequency (ii) resonance (iii) free vibration.",
+  "or": true,
+  "topic": "vib_def"
+ },
+ {
+  "paper": 5,
+  "label": "Q.5 (b) OR",
+  "marks": 4,
+  "text": "Explain different types of vibration with neat sketch.",
+  "or": true,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 5,
+  "label": "Q.5 (c) OR",
+  "marks": 7,
+  "text": "List types of governor and explain working of Hartnell governor with neat sketch.",
+  "or": true,
+  "topic": "governor"
+ },
+ {
+  "paper": 6,
+  "label": "Q.1 (a)",
+  "marks": 3,
+  "text": "Define: 1) kinematic link 2) kinematic pair 3) kinematic chain.",
+  "or": false,
+  "topic": "def_terms"
+ },
+ {
+  "paper": 6,
+  "label": "Q.1 (b)",
+  "marks": 4,
+  "text": "How are the kinematic pairs classified? Explain with example.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 6,
+  "label": "Q.1 (c)",
+  "marks": 7,
+  "text": "Knife-edge cam: lift 30 mm in 150° SHM, dwell 60°, descend 100° uniform velocity, dwell; 120 rpm, least radius 20 mm.",
+  "or": false,
+  "topic": "cam_profile"
+ },
+ {
+  "paper": 6,
+  "label": "Q.1 (c) OR",
+  "marks": 7,
+  "text": "Roller follower cam: min radius 25 mm, lift 30 mm, roller dia 15 mm; 120° SHM rise, dwell 30°, 150° UAR fall, dwell.",
+  "or": true,
+  "topic": "cam_profile"
+ },
+ {
+  "paper": 6,
+  "label": "Q.2 (a)",
+  "marks": 3,
+  "text": "Explain in detail double slider crank mechanism. Name all its inversions.",
+  "or": false,
+  "topic": "dscm"
+ },
+ {
+  "paper": 6,
+  "label": "Q.2 (b)",
+  "marks": 4,
+  "text": "Describe the procedure to draw velocity diagram of four link mechanism.",
+  "or": false,
+  "topic": "vel_diagram_sscm"
+ },
+ {
+  "paper": 6,
+  "label": "Q.2 (c)",
+  "marks": 7,
+  "text": "What are uniform pressure and uniform wear theories? Deduce expressions of friction torque for a flat collar — both theories.",
+  "or": false,
+  "topic": "bearing_num"
+ },
+ {
+  "paper": 6,
+  "label": "Q.2 (a) OR",
+  "marks": 3,
+  "text": "Describe briefly the function of elliptical trammel.",
+  "or": true,
+  "topic": "trammel"
+ },
+ {
+  "paper": 6,
+  "label": "Q.2 (b) OR",
+  "marks": 4,
+  "text": "Explain with neat sketch a quick return mechanism using four bar chain.",
+  "or": true,
+  "topic": "quick_return"
+ },
+ {
+  "paper": 6,
+  "label": "Q.2 (c) OR",
+  "marks": 7,
+  "text": "Derive friction torque of a conical pivot — (i) uniform pressure (ii) uniform wear.",
+  "or": true,
+  "topic": "bearing_num"
+ },
+ {
+  "paper": 6,
+  "label": "Q.3 (a)",
+  "marks": 3,
+  "text": "Difference between simple gear train and compound gear train with sketches.",
+  "or": false,
+  "topic": "gear_train_cmp"
+ },
+ {
+  "paper": 6,
+  "label": "Q.3 (b)",
+  "marks": 4,
+  "text": "Types of friction clutches? Describe working of cone clutch with neat sketch.",
+  "or": false,
+  "topic": "cone_clutch"
+ },
+ {
+  "paper": 6,
+  "label": "Q.3 (c)",
+  "marks": 7,
+  "text": "Conical pivot, cone angle 120°, shaft dia 300 mm, load 20 kN, μ = 0.05, 210 rpm. Find power lost — (i) UP (ii) UW.",
+  "or": false,
+  "topic": "bearing_num"
+ },
+ {
+  "paper": 6,
+  "label": "Q.3 (a) OR",
+  "marks": 3,
+  "text": "Define: pitch diameter, circular pitch and module.",
+  "or": true,
+  "topic": "gear_terms"
+ },
+ {
+  "paper": 6,
+  "label": "Q.3 (b) OR",
+  "marks": 4,
+  "text": "Prove Tn/T0 = [(1 + μ tanθ)/(1 − μ tanθ)]n for a band and block brake.",
+  "or": true,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 6,
+  "label": "Q.3 (c) OR",
+  "marks": 7,
+  "text": "Multi-plate clutch: 55 kW at 1800 rpm, μ = 0.1, p ≤ 160 kN/m², ri = 80 mm = 0.7 ro. Find number of plates (uniform pressure).",
+  "or": true,
+  "topic": "clutch_num"
+ },
+ {
+  "paper": 6,
+  "label": "Q.4 (a)",
+  "marks": 3,
+  "text": "Describe function of simple Watt governor. What are the limitations?",
+  "or": false,
+  "topic": "governor"
+ },
+ {
+  "paper": 6,
+  "label": "Q.4 (b)",
+  "marks": 4,
+  "text": "Flywheel mass 3 kN, radius of gyration 1.6 m. Find energy stored when speed rises 315 → 340 rpm.",
+  "or": false,
+  "topic": "flywheel_num"
+ },
+ {
+  "paper": 6,
+  "label": "Q.4 (c)",
+  "marks": 7,
+  "text": "Derive T1/T2 = eμθ for a flat belt drive.",
+  "or": false,
+  "topic": "belt_derive"
+ },
+ {
+  "paper": 6,
+  "label": "Q.4 (a) OR",
+  "marks": 3,
+  "text": "Describe the function of a Proell governor with neat sketch.",
+  "or": true,
+  "topic": "governor"
+ },
+ {
+  "paper": 6,
+  "label": "Q.4 (b) OR",
+  "marks": 4,
+  "text": "Flywheel 6.5 tonne, k = 1.8 m, ΔE = 56 kN·m, mean speed 120 rpm. Find max &amp; min speeds.",
+  "or": true,
+  "topic": "flywheel_num"
+ },
+ {
+  "paper": 6,
+  "label": "Q.4 (c) OR",
+  "marks": 7,
+  "text": "Derive the condition for maximum power transmission by belt drive considering centrifugal tension.",
+  "or": true,
+  "topic": "belt_derive"
+ },
+ {
+  "paper": 6,
+  "label": "Q.5 (a)",
+  "marks": 3,
+  "text": "What is meant by vibration? How are they caused?",
+  "or": false,
+  "topic": "vib_cause"
+ },
+ {
+  "paper": 6,
+  "label": "Q.5 (b)",
+  "marks": 4,
+  "text": "Explain the graphical method of balancing of different masses revolving in the same plane.",
+  "or": false,
+  "topic": "bal_same_plane"
+ },
+ {
+  "paper": 6,
+  "label": "Q.5 (c)",
+  "marks": 7,
+  "text": "Belt drive 8 kW, 240 rpm → 160 rpm, t = 8 mm, smaller pulley 600 mm, C = 5 m, μ = 0.25, σ = 3 N/mm². Find width (open belt).",
+  "or": false,
+  "topic": "belt_num"
+ },
+ {
+  "paper": 6,
+  "label": "Q.5 (a) OR",
+  "marks": 3,
+  "text": "Define: (i) period (ii) cycle (iii) frequency.",
+  "or": true,
+  "topic": "vib_def"
+ },
+ {
+  "paper": 6,
+  "label": "Q.5 (b) OR",
+  "marks": 4,
+  "text": "Explain the analytical method of balancing of different masses revolving in the same plane.",
+  "or": true,
+  "topic": "bal_same_plane"
+ },
+ {
+  "paper": 6,
+  "label": "Q.5 (c) OR",
+  "marks": 7,
+  "text": "Open belt: 10 kW, 600 rpm, driver 250 mm, driven 220 rpm, t = 12 mm, density 0.001 g/mm³, σ ≤ 2.5 N/mm², C = 1.25 m, μ = 0.25. Find width.",
+  "or": true,
+  "topic": "belt_num"
+ },
+ {
+  "paper": 7,
+  "label": "Q.1 (a)",
+  "marks": 3,
+  "text": "Define higher pair and lower pair with example.",
+  "or": false,
+  "topic": "def_terms"
+ },
+ {
+  "paper": 7,
+  "label": "Q.1 (b)",
+  "marks": 4,
+  "text": "Differentiate structure and machine with suitable example.",
+  "or": false,
+  "topic": "strut_machine"
+ },
+ {
+  "paper": 7,
+  "label": "Q.1 (c)",
+  "marks": 7,
+  "text": "With neat sketch explain Klein's construction to find velocity of various links of slider crank chain.",
+  "or": false,
+  "topic": "klein"
+ },
+ {
+  "paper": 7,
+  "label": "Q.1 (c) OR",
+  "marks": 7,
+  "text": "With neat sketch explain four bar chain mechanism and its velocity diagram.",
+  "or": true,
+  "topic": "fourbar_vel"
+ },
+ {
+  "paper": 7,
+  "label": "Q.2 (a)",
+  "marks": 3,
+  "text": "List types of followers and explain any one.",
+  "or": false,
+  "topic": "cam_types_followers"
+ },
+ {
+  "paper": 7,
+  "label": "Q.2 (b)",
+  "marks": 4,
+  "text": "Differentiate between brake and dynamometer.",
+  "or": false,
+  "topic": "brake_vs_dyn"
+ },
+ {
+  "paper": 7,
+  "label": "Q.2 (c)",
+  "marks": 7,
+  "text": "Flat face follower by disc cam: rise 30 mm in 120° (SHM), dwell 30°, return 120°, dwell 90°; min radius 25 mm, face dia 25 mm. Draw profile.",
+  "or": false,
+  "topic": "cam_sketch"
+ },
+ {
+  "paper": 7,
+  "label": "Q.2 (a) OR",
+  "marks": 3,
+  "text": "Define: (i) base circle (ii) pitch point (iii) pressure angle.",
+  "or": true,
+  "topic": "cam_terms"
+ },
+ {
+  "paper": 7,
+  "label": "Q.2 (b) OR",
+  "marks": 4,
+  "text": "Classification of Dynamometer.",
+  "or": true,
+  "topic": "dyn_class"
+ },
+ {
+  "paper": 7,
+  "label": "Q.2 (c) OR",
+  "marks": 7,
+  "text": "Knife-edge follower radial cam: outward 90° SHM, dwell 90° (top), return 90° SHM, dwell 90° (bottom); stroke 50 mm, base circle radius 40 mm, CW.",
+  "or": true,
+  "topic": "cam_sketch"
+ },
+ {
+  "paper": 7,
+  "label": "Q.3 (a)",
+  "marks": 3,
+  "text": "Define friction and list advantages &amp; disadvantages of friction.",
+  "or": false,
+  "topic": "friction"
+ },
+ {
+  "paper": 7,
+  "label": "Q.3 (b)",
+  "marks": 4,
+  "text": "Draw neat sketch of single plate clutch with notation.",
+  "or": false,
+  "topic": "clutch_single"
+ },
+ {
+  "paper": 7,
+  "label": "Q.3 (c)",
+  "marks": 7,
+  "text": "Multi-plate clutch: 5 plates total, p = 0.127 N/mm², r1 = 125 mm, r2 = 75 mm, μ = 0.35, 600 rpm, uniform wear → power.",
+  "or": false,
+  "topic": "clutch_num"
+ },
+ {
+  "paper": 7,
+  "label": "Q.3 (a) OR",
+  "marks": 3,
+  "text": "Define brake and list the types of brakes.",
+  "or": true,
+  "topic": "brake_types"
+ },
+ {
+  "paper": 7,
+  "label": "Q.3 (b) OR",
+  "marks": 4,
+  "text": "State the types of thrust bearing and their applications.",
+  "or": true,
+  "topic": "thrust"
+ },
+ {
+  "paper": 7,
+  "label": "Q.3 (c) OR",
+  "marks": 7,
+  "text": "5 collars, r1 = 40 mm, r2 = 30 mm, W = 10 kN, μ = 0.05, 600 rpm, uniform wear → power lost.",
+  "or": true,
+  "topic": "bearing_num"
+ },
+ {
+  "paper": 7,
+  "label": "Q.4 (a)",
+  "marks": 3,
+  "text": "Define: pitch circle, pitch circle diameter, module.",
+  "or": false,
+  "topic": "gear_terms"
+ },
+ {
+  "paper": 7,
+  "label": "Q.4 (b)",
+  "marks": 4,
+  "text": "State advantages and disadvantages of chain drive.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 7,
+  "label": "Q.4 (c)",
+  "marks": 7,
+  "text": "Belt: Tmax = 1 kN, lap 170°, μ = 0.25, pulley 450 mm at 200 rpm → power.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 7,
+  "label": "Q.4 (a) OR",
+  "marks": 3,
+  "text": "Classification of gear.",
+  "or": true,
+  "topic": "gear_class"
+ },
+ {
+  "paper": 7,
+  "label": "Q.4 (b) OR",
+  "marks": 4,
+  "text": "Explain Epicyclic gear train.",
+  "or": true,
+  "topic": "epicyclic"
+ },
+ {
+  "paper": 7,
+  "label": "Q.4 (c) OR",
+  "marks": 7,
+  "text": "Two parallel shafts 150 rpm &amp; 450 rpm, C ≈ 600 mm, module 8 mm → exact C and train value (reduction unit).",
+  "or": true,
+  "topic": "gear_num"
+ },
+ {
+  "paper": 7,
+  "label": "Q.5 (a)",
+  "marks": 3,
+  "text": "State use of turning moment diagram.",
+  "or": false,
+  "topic": "tmd"
+ },
+ {
+  "paper": 7,
+  "label": "Q.5 (b)",
+  "marks": 4,
+  "text": "Explain static balancing and dynamic balancing.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 7,
+  "label": "Q.5 (c)",
+  "marks": 7,
+  "text": "Explain function of flywheel and difference between flywheel and governor.",
+  "or": false,
+  "topic": "governor"
+ },
+ {
+  "paper": 7,
+  "label": "Q.5 (a) OR",
+  "marks": 3,
+  "text": "Define: (i) frequency (ii) resonance (iii) free vibration.",
+  "or": true,
+  "topic": "vib_def"
+ },
+ {
+  "paper": 7,
+  "label": "Q.5 (b) OR",
+  "marks": 4,
+  "text": "Explain different types of vibration with neat sketch.",
+  "or": true,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 7,
+  "label": "Q.5 (c) OR",
+  "marks": 7,
+  "text": "List types of governor and explain working of Hartnell governor with neat sketch.",
+  "or": true,
+  "topic": "governor"
+ },
+ {
+  "paper": 8,
+  "label": "Q.1 (a)",
+  "marks": 3,
+  "text": "Define: (1) Link (2) Kinematic pair (3) Machine.",
+  "or": false,
+  "topic": "def_terms"
+ },
+ {
+  "paper": 8,
+  "label": "Q.1 (b)",
+  "marks": 4,
+  "text": "List the inversions of four bar chain mechanism and explain any one.",
+  "or": false,
+  "topic": "inv_fourbar"
+ },
+ {
+  "paper": 8,
+  "label": "Q.1 (c)",
+  "marks": 7,
+  "text": "Cam: knife-edge follower, SHM through 50 mm in 1/3 revolution, dwell 1/12 revolution, return in 1/6 revolution with SHM, rest; 100 rpm CW, base circle dia 50 mm.",
+  "or": false,
+  "topic": "cam_sketch"
+ },
+ {
+  "paper": 8,
+  "label": "Q.1 (c) OR",
+  "marks": 7,
+  "text": "Knife-edge cam: lift 30 mm, SHM rise 60°, dwell 90°, 60° uniform velocity fall, dwell; 120 rpm, least radius 25 mm.",
+  "or": true,
+  "topic": "cam_profile"
+ },
+ {
+  "paper": 8,
+  "label": "Q.2 (a)",
+  "marks": 3,
+  "text": "Draw sketch of Oldham Coupling.",
+  "or": false,
+  "topic": "oldham"
+ },
+ {
+  "paper": 8,
+  "label": "Q.2 (b)",
+  "marks": 4,
+  "text": "Differentiate between Structure and Mechanism.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 8,
+  "label": "Q.2 (c)",
+  "marks": 7,
+  "text": "Belt 100 mm × 6 mm, arc of contact 120°, μ = 0.3, ρ = 1 g/cm³, σ = 1.4 N/mm² → speed for maximum power.",
+  "or": false,
+  "topic": "belt_num"
+ },
+ {
+  "paper": 8,
+  "label": "Q.2 (a) OR",
+  "marks": 3,
+  "text": "Classify kinematic pair and explain any one with neat sketch.",
+  "or": true,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 8,
+  "label": "Q.2 (b) OR",
+  "marks": 4,
+  "text": "Explain with neat sketch a quick return mechanism using four bar chain.",
+  "or": true,
+  "topic": "quick_return"
+ },
+ {
+  "paper": 8,
+  "label": "Q.2 (c) OR",
+  "marks": 7,
+  "text": "Derive T1/T2 = eμθ for a flat belt drive.",
+  "or": true,
+  "topic": "belt_derive"
+ },
+ {
+  "paper": 8,
+  "label": "Q.3 (a)",
+  "marks": 3,
+  "text": "Classify the followers operated by cams.",
+  "or": false,
+  "topic": "cam_types_followers"
+ },
+ {
+  "paper": 8,
+  "label": "Q.3 (b)",
+  "marks": 4,
+  "text": "State advantages and disadvantages of gear drive.",
+  "or": false,
+  "topic": "gear_adv"
+ },
+ {
+  "paper": 8,
+  "label": "Q.3 (c)",
+  "marks": 7,
+  "text": "Derive formula for torque and power lost in friction for flat collar bearing.",
+  "or": false,
+  "topic": "bearing_num"
+ },
+ {
+  "paper": 8,
+  "label": "Q.3 (a) OR",
+  "marks": 3,
+  "text": "Define: (1) Pitch circle (2) Pitch circle diameter (3) Module.",
+  "or": true,
+  "topic": "gear_terms"
+ },
+ {
+  "paper": 8,
+  "label": "Q.3 (b) OR",
+  "marks": 4,
+  "text": "Explain with sketch construction and working of rope brake dynamometer.",
+  "or": true,
+  "topic": "rope_brake"
+ },
+ {
+  "paper": 8,
+  "label": "Q.3 (c) OR",
+  "marks": 7,
+  "text": "Multi-plate clutch: 5 plates, p = 0.127 N/mm², 75/125 mm, μ = 0.35, 600 rpm, UW → power.",
+  "or": true,
+  "topic": "clutch_num"
+ },
+ {
+  "paper": 8,
+  "label": "Q.4 (a)",
+  "marks": 3,
+  "text": "Define slip in belt drive and explain the effect of slip.",
+  "or": false,
+  "topic": "slip"
+ },
+ {
+  "paper": 8,
+  "label": "Q.4 (b)",
+  "marks": 4,
+  "text": "Explain construction and working of cone clutch with neat sketch.",
+  "or": false,
+  "topic": "cone_clutch"
+ },
+ {
+  "paper": 8,
+  "label": "Q.4 (c)",
+  "marks": 7,
+  "text": "Compound gear train A…F with 80, 40, 50, 25, 50 teeth; NA = 30 rpm, NF = 300 rpm → TF + sketch.",
+  "or": false,
+  "topic": "gear_num"
+ },
+ {
+  "paper": 8,
+  "label": "Q.4 (a) OR",
+  "marks": 3,
+  "text": "Define brake and list the types of brakes.",
+  "or": true,
+  "topic": "brake_types"
+ },
+ {
+  "paper": 8,
+  "label": "Q.4 (b) OR",
+  "marks": 4,
+  "text": "Draw and explain Simple Watt governor.",
+  "or": true,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 8,
+  "label": "Q.4 (c) OR",
+  "marks": 7,
+  "text": "Prove Tn/T0 = [(1 + μtanθ)/(1 − μtanθ)]n for band and block brake.",
+  "or": true,
+  "topic": "belt_derive"
+ },
+ {
+  "paper": 8,
+  "label": "Q.5 (a)",
+  "marks": 3,
+  "text": "Explain Turning Moment Diagram for four-stroke cycle I.C. engine with neat sketch.",
+  "or": false,
+  "topic": "tmd"
+ },
+ {
+  "paper": 8,
+  "label": "Q.5 (b)",
+  "marks": 4,
+  "text": "What is vibration? State causes of vibration and measures to reduce vibrations.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 8,
+  "label": "Q.5 (c)",
+  "marks": 7,
+  "text": "Engine 90 rpm, 295 kW, Ce = 0.1, speed ±5% of mean, k = 2 m → mass of flywheel.",
+  "or": false,
+  "topic": "flywheel_num"
+ },
+ {
+  "paper": 8,
+  "label": "Q.5 (a) OR",
+  "marks": 3,
+  "text": "Differentiate between flywheel and governor.",
+  "or": true,
+  "topic": "flywheel"
+ },
+ {
+  "paper": 8,
+  "label": "Q.5 (b) OR",
+  "marks": 4,
+  "text": "Define terms used for centrifugal governor: (1) Height of governor (2) Equilibrium speed (3) Mean equilibrium speed (4) Sleeve lift.",
+  "or": true,
+  "topic": "governor_cf"
+ },
+ {
+  "paper": 8,
+  "label": "Q.5 (c) OR",
+  "marks": 7,
+  "text": "Explain analytical and graphical method of balancing several masses rotating in the same plane.",
+  "or": true,
+  "topic": "balancing"
+ },
+ {
+  "paper": 9,
+  "label": "Q.1 (a)",
+  "marks": 3,
+  "text": "Define: 1) Element 2) Structure 3) Machine.",
+  "or": false,
+  "topic": "def_terms"
+ },
+ {
+  "paper": 9,
+  "label": "Q.1 (b)",
+  "marks": 4,
+  "text": "Explain any one inversion of four bar chain mechanism with figure.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 9,
+  "label": "Q.1 (c)",
+  "marks": 7,
+  "text": "Explain single slider crank mechanism and its velocity diagram with neat sketch.",
+  "or": false,
+  "topic": "sscm_vel"
+ },
+ {
+  "paper": 9,
+  "label": "Q.1 (c) OR",
+  "marks": 7,
+  "text": "Classify Kinematic Pair and explain any one from each classification.",
+  "or": true,
+  "topic": "kin_pair_class"
+ },
+ {
+  "paper": 9,
+  "label": "Q.2 (a)",
+  "marks": 3,
+  "text": "State types of thrust bearing and explain any one with figure.",
+  "or": false,
+  "topic": "thrust"
+ },
+ {
+  "paper": 9,
+  "label": "Q.2 (b)",
+  "marks": 4,
+  "text": "Enlist types of CAM and Follower and explain any one CAM &amp; Follower.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 9,
+  "label": "Q.2 (c)",
+  "marks": 7,
+  "text": "Cam: knife-edge, lift 50 mm, SHM 120° rise, dwell 30°, return 120° UAR, dwell 90°; min dia 50 mm, axis through cam axis, CCW.",
+  "or": false,
+  "topic": "cam_profile"
+ },
+ {
+  "paper": 9,
+  "label": "Q.2 (a) OR",
+  "marks": 3,
+  "text": "Explain Selection Criteria for Drive Selection in Power Transmission.",
+  "or": true,
+  "topic": "drive_sel"
+ },
+ {
+  "paper": 9,
+  "label": "Q.2 (b) OR",
+  "marks": 4,
+  "text": "Define: 1) Base circle 2) Cam profile 3) Lift 4) Dwell.",
+  "or": true,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 9,
+  "label": "Q.2 (c) OR",
+  "marks": 7,
+  "text": "Roller follower cam: lift 25 mm, roller dia 16 mm, least radius 32 mm, SHM 120° rise, dwell 30°, 90° UV fall, dwell 120°.",
+  "or": true,
+  "topic": "cam_profile"
+ },
+ {
+  "paper": 9,
+  "label": "Q.3 (a)",
+  "marks": 3,
+  "text": "Explain velocity ratio of simple belt drive with figure.",
+  "or": false,
+  "topic": "belt_vr"
+ },
+ {
+  "paper": 9,
+  "label": "Q.3 (b)",
+  "marks": 4,
+  "text": "Explain single plate clutch with figure.",
+  "or": false,
+  "topic": "clutch_single"
+ },
+ {
+  "paper": 9,
+  "label": "Q.3 (c)",
+  "marks": 7,
+  "text": "Conical bearing: axial load 15 kN, outer radius = 3 × inner, cone angle 120°, μ = 0.05, 120 rpm, p = 0.35 MN/m². Find radii and power lost (uniform pressure).",
+  "or": false,
+  "topic": "bearing_num"
+ },
+ {
+  "paper": 9,
+  "label": "Q.3 (a) OR",
+  "marks": 3,
+  "text": "Differentiate between brake and Dynamometer.",
+  "or": true,
+  "topic": "brake_vs_dyn"
+ },
+ {
+  "paper": 9,
+  "label": "Q.3 (b) OR",
+  "marks": 4,
+  "text": "Explain equation of force for differential band brake with figure.",
+  "or": true,
+  "topic": "diff_band"
+ },
+ {
+  "paper": 9,
+  "label": "Q.3 (c) OR",
+  "marks": 7,
+  "text": "Multi-plate clutch: 55 kW at 1800 rpm, p ≤ 160 kN/m², external dia 130 mm, internal dia = 0.7 × external, μ = 0.1, uniform pressure → plates.",
+  "or": true,
+  "topic": "clutch_num"
+ },
+ {
+  "paper": 9,
+  "label": "Q.4 (a)",
+  "marks": 3,
+  "text": "State types of flywheel and functions of flywheel.",
+  "or": false,
+  "topic": "flywheel"
+ },
+ {
+  "paper": 9,
+  "label": "Q.4 (b)",
+  "marks": 4,
+  "text": "Explain simple Watt governor with figure.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 9,
+  "label": "Q.4 (c)",
+  "marks": 7,
+  "text": "Pulley 2.0 m dia at 250 rpm transmits 40 kW; arc of contact = 11/24 of circumference, μ = 0.3 → tensions.",
+  "or": false,
+  "topic": "belt_num"
+ },
+ {
+  "paper": 9,
+  "label": "Q.4 (a) OR",
+  "marks": 3,
+  "text": "Define: 1) Module 2) Pitch 3) Circular pitch.",
+  "or": true,
+  "topic": "gear_terms"
+ },
+ {
+  "paper": 9,
+  "label": "Q.4 (b) OR",
+  "marks": 4,
+  "text": "Draw turning moment diagram of four stroke cycle engine. Also state use of TMD.",
+  "or": true,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 9,
+  "label": "Q.4 (c) OR",
+  "marks": 7,
+  "text": "Engine 120 rpm, 300 kW, Ce = 0.1, speed ±5%, k = 2 m → mass of flywheel.",
+  "or": true,
+  "topic": "flywheel_num"
+ },
+ {
+  "paper": 9,
+  "label": "Q.5 (a)",
+  "marks": 3,
+  "text": "Explain need of balancing. Describe the effect of unbalance.",
+  "or": false,
+  "topic": "balancing_need"
+ },
+ {
+  "paper": 9,
+  "label": "Q.5 (b)",
+  "marks": 4,
+  "text": "Explain the balancing of single rotating mass by two masses rotating in different planes.",
+  "or": false,
+  "topic": "bal_two_plane"
+ },
+ {
+  "paper": 9,
+  "label": "Q.5 (c)",
+  "marks": 7,
+  "text": "Analyze the steps for analytical method for balancing several masses in one plane.",
+  "or": false,
+  "topic": "balancing"
+ },
+ {
+  "paper": 9,
+  "label": "Q.5 (a) OR",
+  "marks": 3,
+  "text": "Give Classification of Vibration.",
+  "or": true,
+  "topic": "vib_class"
+ },
+ {
+  "paper": 9,
+  "label": "Q.5 (b) OR",
+  "marks": 4,
+  "text": "Describe: 1) Degree of freedom 2) Cycle 3) Amplitude 4) Resonance.",
+  "or": true,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 9,
+  "label": "Q.5 (c) OR",
+  "marks": 7,
+  "text": "Describe graphical method for balancing several masses in one plane.",
+  "or": true,
+  "topic": "balancing"
+ },
+ {
+  "paper": 10,
+  "label": "Q.1 (a)",
+  "marks": 3,
+  "text": "Define lower pair and higher pair.",
+  "or": false,
+  "topic": "def_terms"
+ },
+ {
+  "paper": 10,
+  "label": "Q.1 (b)",
+  "marks": 4,
+  "text": "Explain the working of Scotch yoke mechanism with neat sketch.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 10,
+  "label": "Q.1 (c)",
+  "marks": 7,
+  "text": "Explain relative velocity method for four bar chain mechanism to find velocity of different links.",
+  "or": false,
+  "topic": "fourbar_vel"
+ },
+ {
+  "paper": 10,
+  "label": "Q.1 (c) OR",
+  "marks": 7,
+  "text": "Explain Klein's construction to find velocities of different links of slider-crank chain with neat diagram.",
+  "or": true,
+  "topic": "klein"
+ },
+ {
+  "paper": 10,
+  "label": "Q.2 (a)",
+  "marks": 3,
+  "text": "Define cam and list different types of cams.",
+  "or": false,
+  "topic": "cam_types_followers"
+ },
+ {
+  "paper": 10,
+  "label": "Q.2 (b)",
+  "marks": 4,
+  "text": "Explain the differences between single plate clutch and multi plate clutch.",
+  "or": false,
+  "topic": "clutch_single"
+ },
+ {
+  "paper": 10,
+  "label": "Q.2 (c)",
+  "marks": 7,
+  "text": "Cam: knife-edge, lift 40 mm in 90° SHM, dwell 30°, return in 60° SHM, dwell 180°, line of stroke offset 20 mm from cam axis, base radius 40 mm.",
+  "or": false,
+  "topic": "cam_profile"
+ },
+ {
+  "paper": 10,
+  "label": "Q.2 (a) OR",
+  "marks": 3,
+  "text": "Define: 1) Prime circle 2) Lift 3) Dwell.",
+  "or": true,
+  "topic": "cam_dwell"
+ },
+ {
+  "paper": 10,
+  "label": "Q.2 (b) OR",
+  "marks": 4,
+  "text": "Draw a neat sketch of a single-plate clutch with notation.",
+  "or": true,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 10,
+  "label": "Q.2 (c) OR",
+  "marks": 7,
+  "text": "Roller follower: lift 40 mm in 120° SHM, dwell 60°, fall 120° uniform velocity, dwell; min cam radius 25 mm, roller dia 20 mm, CCW.",
+  "or": true,
+  "topic": "cam_sketch"
+ },
+ {
+  "paper": 10,
+  "label": "Q.3 (a)",
+  "marks": 3,
+  "text": "Explain the working principle of hydrodynamic bearing.",
+  "or": false,
+  "topic": "hydro"
+ },
+ {
+  "paper": 10,
+  "label": "Q.3 (b)",
+  "marks": 4,
+  "text": "Write short note on the rope brake dynamometer with neat figure.",
+  "or": false,
+  "topic": "rope_brake"
+ },
+ {
+  "paper": 10,
+  "label": "Q.3 (c)",
+  "marks": 7,
+  "text": "Multi-plate clutch: 5 plates, p = 0.35 N/mm², ri = 50 mm, ro = 80 mm, 400 rpm, μ = 0.06, uniform wear → power.",
+  "or": false,
+  "topic": "clutch_num"
+ },
+ {
+  "paper": 10,
+  "label": "Q.3 (a) OR",
+  "marks": 3,
+  "text": "Explain with the help of neat sketch the construction and working of differential band brake.",
+  "or": true,
+  "topic": "diff_band"
+ },
+ {
+  "paper": 10,
+  "label": "Q.3 (b) OR",
+  "marks": 4,
+  "text": "Write short note on Prony brake dynamometer with neat figure.",
+  "or": true,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 10,
+  "label": "Q.3 (c) OR",
+  "marks": 7,
+  "text": "Multi-collar bearing: 5 collars, ri = 100 mm, ro = 160 mm, 80 kN axial load, μ = 0.06, 400 rpm, uniform wear → power lost.",
+  "or": true,
+  "topic": "bearing_num"
+ },
+ {
+  "paper": 10,
+  "label": "Q.4 (a)",
+  "marks": 3,
+  "text": "Describe any one type of follower motion with a figure.",
+  "or": false,
+  "topic": "follower_motion"
+ },
+ {
+  "paper": 10,
+  "label": "Q.4 (b)",
+  "marks": 4,
+  "text": "State advantages and disadvantages of chain drive.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 10,
+  "label": "Q.4 (c)",
+  "marks": 7,
+  "text": "Belt drive: T1 = 2780 N, T1/T2 = 2.78, v = 100 m/min → power transmitted.",
+  "or": false,
+  "topic": "belt_num"
+ },
+ {
+  "paper": 10,
+  "label": "Q.4 (a) OR",
+  "marks": 3,
+  "text": "List the types of followers with a neat sketch of each.",
+  "or": true,
+  "topic": "cam_types_followers"
+ },
+ {
+  "paper": 10,
+  "label": "Q.4 (b) OR",
+  "marks": 4,
+  "text": "State advantages and disadvantages of rope drive.",
+  "or": true,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 10,
+  "label": "Q.4 (c) OR",
+  "marks": 7,
+  "text": "Gear train of a machine tool (figure): motor shaft gear A at 800 rpm; B, C, D, E on parallel shafts. Find speed of F, train value and velocity ratio.",
+  "or": true,
+  "topic": "gear_num"
+ },
+ {
+  "paper": 10,
+  "label": "Q.5 (a)",
+  "marks": 3,
+  "text": "Define: 1) Amplitude 2) Resonance 3) Frequency.",
+  "or": false,
+  "topic": "vib_def"
+ },
+ {
+  "paper": 10,
+  "label": "Q.5 (b)",
+  "marks": 4,
+  "text": "List types of flywheel and state functions of it.",
+  "or": false,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 10,
+  "label": "Q.5 (c)",
+  "marks": 7,
+  "text": "Explain the analytical method of balancing different masses revolving in the same plane.",
+  "or": false,
+  "topic": "balancing"
+ },
+ {
+  "paper": 10,
+  "label": "Q.5 (a) OR",
+  "marks": 3,
+  "text": "State the causes of vibrations and remedies to reduce it.",
+  "or": true,
+  "topic": "vib_cause"
+ },
+ {
+  "paper": 10,
+  "label": "Q.5 (b) OR",
+  "marks": 4,
+  "text": "List types of governors and state function of it.",
+  "or": true,
+  "topic": "UNMATCHED"
+ },
+ {
+  "paper": 10,
+  "label": "Q.5 (c) OR",
+  "marks": 7,
+  "text": "Four masses A(12 kg, 40 mm), B(10 kg, 50 mm), C(18 kg, 60 mm), D(15 kg, 30 mm) in one plane at 60°, 135°, 270° from A. Find balancing mass at 100 mm (any method).",
+  "or": true,
+  "topic": "balancing"
+ }
+]
