@@ -1,0 +1,17 @@
+{
+  "name": "DevClients AI",
+  "short_name": "DevClients",
+  "description": "Liquid-glass, bring-your-own-key AI & super-coding workspace.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070a17",
+  "theme_color": "#0b1020",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
