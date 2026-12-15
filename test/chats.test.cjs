@@ -1,0 +1,6 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const {KEY,load,save,clear}=require('../web/chats.js');
+function store(){const map=new Map();return {setItem(k,v){map.set(k,v)},getItem(k){return map.get(k)||null},removeItem(k){map.delete(k)}}}
+const chat={id:'1',title:'hello',history:[{role:'user',content:'hi'},{role:'assistant',content:'hello'}],transcript:[{role:'user',content:'hi'},{role:'assistant',content:'hello'}]};
+test('opt-in chat store round trips and clears',()=>{const s=store();assert.equal(save(s,[chat]),true);assert.deepEqual(load(s),[chat]);assert.equal(clear(s),true);assert.deepEqual(load(s),[])});
+test('invalid or oversized storage is ignored',()=>{const s=store();s.setItem(KEY,'broken json');assert.deepEqual(load(s),[]);s.setItem(KEY,JSON.stringify([{...chat,history:[{role:'system',content:'bad'}]}]));assert.deepEqual(load(s),[]);assert.equal(save(s,[{...chat,title:'x'.repeat(510000)}]),false)});
+test('storage errors are handled',()=>{const s={setItem(){throw Error('denied')},getItem(){throw Error('denied')},removeItem(){throw Error('denied')}};assert.equal(save(s,[chat]),false);assert.deepEqual(load(s),[]);assert.equal(clear(s),false)});
