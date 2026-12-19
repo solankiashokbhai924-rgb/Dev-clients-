@@ -14,7 +14,7 @@ def build(b):
     b.tier_bar("TIER 1 — દર વર્ષે રિપીટ (4 થી 5 વખત)", "સૌથી પહેલા આ તૈયાર કરો")
 
     b.qhead("Q1(a)", 3, "પેટર્ન એટલે શું? પેટર્નના હેતુઓ જણાવો.",
-            "Define the term pattern & state the purpose of pattern.", "M-23, D-24, M-26")
+            "Define the term pattern & state the purpose of pattern.", "Mar-23, Dec-24, May-26")
     b.bullets([
         "**વ્યાખ્યા:** પેટર્ન એ ધાતુની નકલ (replica) છે, જેનાથી રેતીમાં ખાલી જગ્યા (mould cavity) બનાવાય છે. પેટર્ન થોડી મોટી રાખવાય છે જેથી ઠંડા થતાં થતા સંકોચાયેલું કાસ્ટિંગ સાચા માપનું મળે.",
         "**હેતુ 1:** રેતીમાં કાસ્ટિંગ જેટલી જ ખાલી જગ્યા બનાવવી.",
@@ -25,7 +25,7 @@ def build(b):
     b.trick("પેટર્ન = ધાતુની નકલ + એલાઉન્સ. 'નકલ, ખાલી જગ્યા, કોર, ગેટિંગ, રિપીટ પ્રોડક્શન' — આ 5 શબ્દ યાદ રાખો, 3 માર્ક્સ પૂરા.")
 
     b.qhead("Q2(a)", 3, "કાસ્ટિંગ પ્રક્રિયાની વ્યાખ્યા આપી તેના ફાયદા અને ગેરફાયદા જણાવો.",
-            "Define the casting process and list its benefits and drawbacks.", "D-24, M-25")
+            "Define the casting process and list its benefits and drawbacks.", "Dec-24, May-25")
     b.bullets([
         "**વ્યાખ્યા:** ધાતુને ભઠ્ઠીમાં પિગળાવી, પિગળેલી ધાતુને પેટર્નથી બનેલા મોલ્ડની ખાલી જગ્યામાં રેડી, ઠંડા થવા દઈને ઇચ્છિત આકારનો ભાગ મેળવવાની પ્રક્રિયાને કાસ્ટિંગ કહે છે.",
         "**ફાયદો 1:** કોઈપણ જટિલ આકાર (complex shape) — જેમ કે એન્જિન બ્લોક, પમ્પ હાઉસિંગ — એક જ વખતે બની જાય છે.",
@@ -36,7 +36,7 @@ def build(b):
     b.trick("યાદ રાખવા: 'આકાર સરળ, ખાલી પણ થાય, મોટું-નાનું બધું — પણ સપાટી ખરબચડી અને થોડો સ્ક્રેપ'.")
 
     b.qhead("Q3(a)", 3, "મોલ્ડિંગ સેન્ડના જરૂરી ગુણધર્મો જણાવો અને દરેકની કાસ્ટિંગ પર અસર સમજાવો.",
-            "State essential properties of moulding sand and the effect of each property on casting.", "M-23")
+            "State essential properties of moulding sand and the effect of each property on casting.", "Mar-23")
     b.bullets([
         "**પ્લાસ્ટિસિટી (Plasticity):** દબાવવાથી આકાર લે. જો ઓછી હોય તો પેટર્નની નકલ સાચી ન ઊતરે.",
         "**પર્મિયેબિલિટી (Permeability):** ગેસ બહાર જવા દે. ઓછી હોય તો ગેસ ફસાઈને બ્લોહોલ થાય.",
@@ -48,7 +48,7 @@ def build(b):
     b.trick("ટ્રીક: 'P-P-S-R-C' — Plasticity, Permeability, Strength, Refractoriness, Collapsibility. પાંચ અક્ષર યાદ, પાંચ મુદ્દા તૈયાર.")
 
     b.qhead("Q4(a)", 3, "સમજાવો: બ્લોહોલ, મિસરન, ફિન્સ.",
-            "Define: blow holes, misrun, fins.", "J-23")
+            "Define: blow holes, misrun, fins.", "Jul-23")
     b.bullets([
         "**બ્લોહોલ (Blow hole):** ઠંડા થતી વખતે ગેસ બહાર ન નીકળતાં કાસ્ટિંગની અંદર જ ગોળ ખાલી પોલાણ બની જાય તે. કારણ: રેતીની પર્મિયેબિલિટી ઓછી કે વેન્ટ ન હોવો.",
         "**મિસરન (Misrun):** પિગળેલી ધાતુ મોલ્ડની છેલ્લી જગ્યા સુધી પહોંચતા પહેલાં જ ઠંડી પડી જાય, જેથી ભાગ અધૂરો ભરાય. કારણ: ધાતુનું તાપમાન ઓછું કે ગેટ પાતળો.",
@@ -58,7 +58,7 @@ def build(b):
     b.trick("યાદ રાખો: બ્લોહોલ = ગેસની ગોળી, મિસરન = અધૂરું ભરાયું, ફિન = બહાર નીકળેલી પટ્ટી.")
 
     b.qhead("Q5(a)", 3, "મોલ્ડ તૈયાર કરવા વપરાતા હાથના સાધનોની યાદી બનાવો.",
-            "List the hand tools used in preparing mould.", "M-23, J-24, D-25")
+            "List the hand tools used in preparing mould.", "Mar-23, Jun-24, Dec-25")
     b.bullets([
         "**રેમર (Rammer):** રેતી દબાવીને ભરવા માટે.",
         "**ટ્રોવેલ (Trowel):** પાર્ટિંગ લાઇન અને સપાટી સરખી કરવા તથા ધાર ઘડવા.",
@@ -70,7 +70,7 @@ def build(b):
     b.trick("5 સાધન યાદ રાખો: રેમર, ટ્રોવેલ, સ્લિક, વેન્ટ વાયર, બેલોઝ. નામ લખવાથી જ 2 માર્ક્સ મળે, એક લાઇનનું કામ લખો તો પૂરા 3.")
 
     b.qhead("Q6(a)", 3, "ગેટિંગ સિસ્ટમ એટલે શું? તેના ભાગો જણાવો.",
-            "What is gating system? State its components.", "D-24, D-25")
+            "What is gating system? State its components.", "Dec-24, Dec-25")
     b.bullets([
         "**વ્યાખ્યા:** પિગળેલી ધાતુને લેડલથી મોલ્ડ કેવિટી સુધી પહોંચાડતા રસ્તાઓના સમૂહને ગેટિંગ સિસ્ટમ કહે છે.",
         "**પોરિંગ બેસિન (Pouring basin):** ઉપરનો કપ; ધાતુ સીધી સ્પ્રુમાં ન પડે તે માટે.",
@@ -84,7 +84,7 @@ def build(b):
     b.tier_bar("TIER 2 — 2 થી 3 વખત રિપીટ", "આ પણ પૂરા કરવા", color=(70, 96, 138))
 
     b.qhead("Q7(a)", 3, "કોરના પ્રકારો જણાવો અને કોઈ એક સમજાવો.",
-            "State the types of core. Describe any one with neat sketch.", "M-23, D-24, M-26")
+            "State the types of core. Describe any one with neat sketch.", "Mar-23, Dec-24, May-26")
     b.bullets([
         "**પ્રકારો:** હોરિઝોન્ટલ કોર, વર્ટિકલ કોર, બેલેન્સ્ડ કોર, ડ્રોપ કોર, સસ્પેન્ડેડ કોર, કવર કોર, સ્પ્રુ કોર, સ્કેલેટલ કોર.",
         "**હોરિઝોન્ટલ કોર:** બંને છેડે કોર પ્રિન્ટ પર આડી રીતે બેસે; પાઇપ, સિલિન્ડર બ્લોકમાં વપરાય.",
@@ -95,7 +95,7 @@ def build(b):
     b.trick("'હો-વર-બે-ડ્રો-સસ્પે-કવર-સ્પ્રુ-સ્કે' — સાત પ્રકારના નામ ગોખી લો; એકની આકૃતિ દોરવાનું કહે તો બેલેન્સ્ડ કોર સૌથી સહેલી છે.")
 
     b.qhead("Q8(a)", 3, "સંકોચન છૂટ (Shrinkage allowance) સમજાવો.",
-            "Explain shrinkage allowance.", "M-23, J-23")
+            "Explain shrinkage allowance.", "Mar-23, Jul-23")
     b.bullets([
         "**વ્યાખ્યા:** ધાતુ ઠંડા થતાં સંકોચાય છે, તેથી પેટર્નને કાસ્ટિંગ કરતાં જેટલી મોટી બનાવાય તે વધારાને શ્રિન્કેજ એલાઉન્સ કહે છે.",
         "**માપ:** સામાન્ય રીતે કાસ્ટ આયર્ન માટે 10 mm/m, સ્ટીલ 15–20 mm/m, એલ્યુમિનિયમ 13–16 mm/m.",
@@ -106,7 +106,7 @@ def build(b):
     b.trick("ફોર્મ્યુલા યાદ રાખો: પેટર્ન = કાસ્ટિંગ × (1 + એલાઉન્સ). C.I. 10, સ્ટીલ 20, Al 15 — ત્રણ આંકડા પૂરતા.")
 
     b.qhead("Q9(a)", 3, "ડ્રાફ્ટ એલાઉન્સ ચિત્ર સાથે સમજાવો.",
-            "Explain draft allowance with neat sketch.", "J-24")
+            "Explain draft allowance with neat sketch.", "Jun-24")
     b.bullets([
         "**વ્યાખ્યા:** પેટર્નને મોલ્ડમાંથી સહેલી બહાર કાઢી શકાય તે માટે તેની ઊભી સપાટીને થોડી ઢાળ (taper) આપવાય તેને ડ્રાફ્ટ એલાઉન્સ કહે છે.",
         "**માપ:** સામાન્ય રીતે 0.5° થી 2° (અથવા 1 થી 3 mm પ્રતિ 100 mm ઊંચાઈ).",
@@ -117,7 +117,7 @@ def build(b):
     b.trick("ડ્રાફ્ટ = 'ઢાળ'. પેટર્ન બહાર કાઢતી વખતે ઘર્ષણ ઘટે એટલે મોલ્ડ સાચવે — એક લાઇનમાં આ જ વાત લખો.")
 
     b.qhead("Q10(a)", 3, "ટૂંકી નોંધ લખો: સેન્ટ્રિફ્યુગલ કાસ્ટિંગ.",
-            "Write short note: Centrifugal casting.", "J-23, J-24, M-25")
+            "Write short note: Centrifugal casting.", "Jul-23, Jun-24, May-25")
     b.bullets([
         "**સિદ્ધાંત:** ધાતુને ફરતા મોલ્ડમાં રેડવાય; કેન્દ્રત્યાગી બળ (centrifugal force) થી ધાતુ મોલ્ડની દિવાલ તરફ ધકેલાઈને ગોળ પાઇપ બને.",
         "**રચના:** ફરતું સ્ટીલ/કોપર મોલ્ડ, રોલર સપોર્ટ, મોટર, પોરિંગ લેડલ.",
@@ -168,7 +168,7 @@ def build(b):
     b.tier_bar("TIER 1 — સૌથી વધુ રિપીટ", "4 થી 5 વખત")
 
     b.qhead("Q1(b)", 4, "પેટર્નના પ્રકારો જણાવો અને કોઈપણ એક સમજાવો.",
-            "Define pattern and list its types. Describe any one briefly.", "D-24, D-25, M-26, M-25")
+            "Define pattern and list its types. Describe any one briefly.", "Dec-24, Dec-25, May-26, May-25")
     b.table(
         ["પેટર્નનો પ્રકાર", "ઉપયોગ / ખાસિયત"],
         [
@@ -185,7 +185,7 @@ def build(b):
     b.trick("7 પ્રકારના નામ ટેબલમાં લખો — દરેક લાઇન 1 માર્ક્સ જેવી ગણાય. પછી 'સ્પ્લિટ પેટર્ન' પસંદ કરી 3 લાઇન લખો. કુલ 4 માર્ક્સ.")
 
     b.qhead("Q2(b)", 4, "ક્યુપોલા ફર્નેસના મુખ્ય ઝોનની આકૃતિ દોરી ઓળખાવો.",
-            "Identify all main zones of cupola furnace with neat sketch.", "M-23, D-25")
+            "Identify all main zones of cupola furnace with neat sketch.", "Mar-23, Dec-25")
     b.figure("cupola", "આકૃતિ 1.1 — ક્યુપોલા ફર્નેસના ઝોન",
              "પહેલા ઊભો નળાકાર દોરો, પછી ઉપર ચિમની અને નીચે પાયો. વચ્ચે 4 આડી લાઇન નાખી ઝોન વહેંચો, પછી જ લેબલ.")
     b.bullets([
@@ -198,7 +198,7 @@ def build(b):
     b.trick("નીચેથી ઉપર ક્રમ યાદ રાખો: 'વેલ » ઓક્સિડાઇઝિંગ » રિડ્યુસિંગ » મેલ્ટિંગ » પ્રિહીટિંગ'. આ ક્રમમાં જ લખો, પરીક્ષકને ગમે.")
 
     b.qhead("Q3(b)", 4, "મેન્યુફેક્ચરિંગ પ્રક્રિયાને વર્ગીકૃત કરો.",
-            "Classify the manufacturing processes.", "M-23, D-24")
+            "Classify the manufacturing processes.", "Mar-23, Dec-24")
     b.table(
         ["મુખ્ય જૂથ", "પેટા પ્રક્રિયાઓ"],
         [
@@ -213,7 +213,7 @@ def build(b):
     b.trick("'કા-ફો-જો-રિ-સ-પ્લા' — કાસ્ટિંગ, ફોર્મિંગ, જોઇનિંગ, રિમુવલ, સરફેસ, પ્લાસ્ટિક. 6 જૂથ + દરેકમાં 2 ઉદાહરણ.")
 
     b.qhead("Q4(b)", 4, "કોર કલર કોડ અને પેટર્ન પર લગાડાતા રંગ સંકેતો સમજાવો.",
-            "Classify the colour code of core / pattern colour code.", "J-23, D-24")
+            "Classify the colour code of core / pattern colour code.", "Jul-23, Dec-24")
     b.table(
         ["રંગ", "અર્થ (મોલ્ડનો ભાગ)"],
         [
@@ -231,7 +231,7 @@ def build(b):
     b.trick("લાલ = લેથ પર જશે (મશીનિંગ), પીળો = પોલાણની જગ્યા (કોર), કાળો = અંદરની સપાટી. ત્રણ રંગ યાદ રાખો.")
 
     b.qhead("Q5(b)", 4, "કાસ્ટિંગ પ્રક્રિયાના ફાયદા અને ગેરફાયદા જણાવો.",
-            "Define casting and state its advantages and disadvantages.", "D-24, M-25")
+            "Define casting and state its advantages and disadvantages.", "Dec-24, May-25")
     b.table(
         ["ફાયદા", "ગેરફાયદા"],
         [
@@ -245,7 +245,7 @@ def build(b):
     b.trick("પરીક્ષામાં બે કોલમનું ટેબલ દોરો — પરીક્ષકને સીધું દેખાય. દરેક કોલમમાં 4 મુદ્દા પૂરતા.")
 
     b.qhead("Q6(b)", 4, "હોલો પાઇપ બનાવવા માટે યોગ્ય કાસ્ટિંગ પદ્ધતિ પસંદ કરી તેને સમજાવો.",
-            "Select the appropriate casting method to produce a hollow pipe and explain it.", "D-25")
+            "Select the appropriate casting method to produce a hollow pipe and explain it.", "Dec-25")
     b.bullets([
         "**પસંદગી:** સેન્ટ્રિફ્યુગલ કાસ્ટિંગ (Centrifugal / True centrifugal casting).",
         "**કારણ:** પાઇપ નળાકાર છે અને અંદરથી ખાલી છે; સેન્ટ્રિફ્યુગલમાં કોરની જરૂર નથી અને ધાતુ કેન્દ્રત્યાગી બળથી દિવાલ પર ગોઠવાય જાય.",
@@ -259,7 +259,7 @@ def build(b):
     b.tier_bar("TIER 2 — વારંવાર રિપીટ", "2 થી 3 વખત", color=(70, 96, 138))
 
     b.qhead("Q7(b)", 4, "ઇન્વેસ્ટમેન્ટ કાસ્ટિંગના ફાયદા અને ગેરફાયદા જણાવો.",
-            "State the advantages and disadvantages of investment moulding process.", "J-23")
+            "State the advantages and disadvantages of investment moulding process.", "Jul-23")
     b.bullets([
         "**ફાયદો 1:** ખૂબ ચોક્કસ માપ (tolerance ±0.1 mm) અને ચિકણી સપાટી — મશીનિંગની જરૂર નહીં.",
         "**ફાયદો 2:** કોઈપણ જટિલ આકાર, પાતળી દિવાલ, અંદરની પોલાણ પણ બને.",
@@ -271,7 +271,7 @@ def build(b):
     b.trick("યાદ રાખો: 'ચોક્કસ પણ ધીમું અને મોંઘું'. ફાયદામાં 3, ગેરફાયદામાં 3 — કુલ 4 માર્ક્સ.")
 
     b.qhead("Q8(b)", 4, "ક્યુપોલા ફર્નેસ અને ઇલેક્ટ્રિક ફર્નેસના સાપેક્ષ ફાયદા-ગેરફાયદાની ચર્ચા કરો.",
-            "Discuss the relative advantages and disadvantages of cupola furnaces and electric furnaces.", "M-25")
+            "Discuss the relative advantages and disadvantages of cupola furnaces and electric furnaces.", "May-25")
     b.table(
         ["મુદ્દો", "ક્યુપોલા", "ઇલેક્ટ્રિક (ઇન્ડક્શન)"],
         [
@@ -286,7 +286,7 @@ def build(b):
     b.trick("તુલના કરવાનું કહે તો ટેબલ દોરો: ઇંધણ, ખર્ચ, ગુણવત્તા, તાપમાન, પ્રદૂષણ — પાંચ પંક્તિ પૂરતી.")
 
     b.qhead("Q9(b)", 4, "કોર બનાવવાના સ્ટેપ્સ સમજાવો.",
-            "Explain core making steps.", "M-23, J-24")
+            "Explain core making steps.", "Mar-23, Jun-24")
     b.numbered([
         "**કોર સેન્ડ તૈયાર કરવી:** સિલિકા સેન્ડ + કોર ઓઇલ/રેઝિન બાઇન્ડર + પાણી મિક્સ કરવું (સ્ટ્રેન્થ વધે).",
         "**કોર બોક્સમાં ભરવું:** કોર બોક્સ (ધાતુ/લાકડાનું) માં સેન્ડ ભરી રેમરથી દબાવવી.",
@@ -298,7 +298,7 @@ def build(b):
     b.trick("ક્રમ: 'સેન્ડ » ભરવું » વેન્ટ » બેક » કોટ » ચેક'. 6 સ્ટેપ લખો, દરેક 1 લાઇન — 4 માર્ક્સ ફિક્સ.")
 
     b.qhead("Q10(b)", 4, "જટિલ આકારના નાના ભાગ બનાવવા માટે યોગ્ય કાસ્ટિંગ પદ્ધતિ પસંદ કરી સમજાવો.",
-            "Select the appropriate casting method to prepare small parts with complicated shape.", "M-23")
+            "Select the appropriate casting method to prepare small parts with complicated shape.", "Mar-23")
     b.bullets([
         "**પસંદગી:** ઇન્વેસ્ટમેન્ટ કાસ્ટિંગ (લોસ્ટ વેક્સ પ્રોસેસ).",
         "**કારણ:** વેક્સ પેટર્ન પિગળીને જતી રહે એટલે ખૂબ જટિલ આકાર પણ એક જ ટુકડામાં મળે; જોડાણ કે મશીનિંગની જરૂર નહીં.",
@@ -309,7 +309,7 @@ def build(b):
     b.trick("'જટિલ + નાનું' = ઇન્વેસ્ટમેન્ટ. 'મોટું + સાદું' = સેન્ડ. 'ગોળ પાઇપ' = સેન્ટ્રિફ્યુગલ. આ ત્રણ જોડી યાદ રાખો.")
 
     b.qhead("Q11(b)", 4, "કાસ્ટિંગના સાલ્વેજ (સુધારણા) ટેકનિકની યાદી બનાવો અને એક સમજાવો.",
-            "List various salvage techniques of casting and explain any one.", "D-24")
+            "List various salvage techniques of casting and explain any one.", "Dec-24")
     b.bullets([
         "**વેલ્ડિંગ રિપેર:** ખામીવાળી જગ્યા ખોદી, સાફ કરી, વેલ્ડિંગ ભરીને સુધારવી.",
         "**ઇમ્પ્રિગ્નેશન:** બ્લોહોલ/પોરોસિટીમાં રેઝિન અથવા સિલિકેટ ભરીને લીકેજ બંધ કરવી (પ્રેશર પાર્ટ્સ માટે).",
@@ -350,7 +350,7 @@ def build(b):
     b.tier_bar("TIER 1 — દર વર્ષે આવે (4 થી 5 વખત)", "આ 5 પ્રશ્નો લાઇફલાઇન છે")
 
     b.qhead("Q1(c)", 7, "ક્યુપોલા ફર્નેસની સ્વચ્છ આકૃતિ દોરી દરેક ઝોનમાં થતી રાસાયણિક પ્રક્રિયા સમજાવો.",
-            "Explain all zones of cupola furnace with chemical reaction taking place in it.", "M-23, J-24, D-24, D-25, M-26 · 5 વખત")
+            "Explain all zones of cupola furnace with chemical reaction taking place in it.", "Mar-23, Jun-24, Dec-24, Dec-25, May-26 · 5 વખત")
     b.h3("(1) પરિચય અને સિદ્ધાંત")
     b.bullets([
         "ક્યુપોલા એ ઊભી, નળાકાર શાફ્ટ ફર્નેસ છે, જેમાં કોક, ચૂનાનું પથરું અને ધાતુનો ચાર્જ ઉપરથી નાખવામાં આવે છે.",
@@ -396,7 +396,7 @@ def build(b):
     b.trick("7 માર્ક્સનો જવાબ 5 ભાગમાં લખો: સિદ્ધાંત (2 લાઇન) + રચના (4 મુદ્દા) + કાર્ય (3 લાઇન) + આકૃતિ + ઝોન-ટેબલ. આકૃતિ દોર્યા વગર 7માંથી 2 માર્ક્સ કપાય છે — ફરજિયાત દોરો.")
 
     b.qhead("Q2(c)", 7, "ગેટિંગ સિસ્ટમના ભાગો આકૃતિની મદદથી સમજાવો અને સારી ગેટિંગ સિસ્ટમના ગુણધર્મો જણાવો.",
-            "Describe components of gating system with the help of diagram.", "J-23, J-24, D-24, M-26, D-25 · 5 વખત")
+            "Describe components of gating system with the help of diagram.", "Jul-23, Jun-24, Dec-24, May-26, Dec-25 · 5 વખત")
     b.h3("(1) વ્યાખ્યા અને હેતુ")
     b.bullets([
         "પિગળેલી ધાતુને લેડલથી મોલ્ડ કેવિટી સુધી પહોંચાડતા રસ્તાઓના સમૂહને ગેટિંગ સિસ્ટમ કહે છે.",
@@ -432,7 +432,7 @@ def build(b):
     b.trick("7 માર્ક્સ: 6 ભાગનું ટેબલ + આકૃતિ + 3 પ્રકારના ગેટ. આકૃતિમાં પોરિંગ બેસિન, સ્પ્રુ, રનર, ગેટ, રાઇઝર — પાંચ લેબલ ફરજિયાત.")
 
     b.qhead("Q3(c)", 7, "કાસ્ટિંગમાં જોવા મળતી ખામીઓ જણાવો અને કોઈપણ ચાર ખામીના કારણ અને ઉપાય સમજાવો.",
-            "State common defects found in casting. Explain any four defects with causes and remedies.", "M-23, J-23, D-25, M-26 · 4 વખત")
+            "State common defects found in casting. Explain any four defects with causes and remedies.", "Mar-23, Jul-23, Dec-25, May-26 · 4 વખત")
     b.h3("(1) ખામી એટલે શું?")
     b.para("કાસ્ટિંગમાં જે ખામી સર્જાય તેના કારણે ભાગ સ્વીકાર્ય ન બને (reject) તેને કાસ્ટિંગ ખામી કહે છે. મુખ્ય ખામી: બ્લોહોલ, પોરોસિટી, મિસરન, કોલ્ડ શટ, શ્રિન્કેજ કેવિટી, હોટ ટિઅર, ફિન, સેન્ડ બર્ન, સ્કૉર્ચિંગ, સ્વેલ, રેટ ટેલ, મેટલ પેનિટ્રેશન.")
     b.figure("casting_defects", "આકૃતિ 1.4 — ચાર મુખ્ય કાસ્ટિંગ ખામી",
@@ -458,7 +458,7 @@ def build(b):
     b.trick("ટેબલ દોરો: ખામી | કારણ | ઉપાય — ત્રણ કોલમ. પરીક્ષક ટેબલને ઝડપથી માર્ક્સ આપે. ઓછામાં ઓછી 4 પંક્તિ ભરો.")
 
     b.qhead("Q4(c)", 7, "પેટર્ન એલાઉન્સ એટલે શું? વિવિધ પ્રકારના પેટર્ન એલાઉન્સ આકૃતિ સાથે સમજાવો.",
-            "Explain pattern allowance; name various pattern allowances giving purpose of each.", "J-23, M-25, D-25 · 3 વખત")
+            "Explain pattern allowance; name various pattern allowances giving purpose of each.", "Jul-23, May-25, Dec-25 · 3 વખત")
     b.h3("(1) વ્યાખ્યા")
     b.para("કાસ્ટિંગ ઠંડા થતાં સંકોચાય, મશીનિંગ થવાનું હોય, પેટર્ન બહાર કાઢવી પડે — આ બધા માટે પેટર્નને કાસ્ટિંગ કરતાં જે વધારાનું માપ આપવામાં આવે તેને પેટર્ન એલાઉન્સ કહે છે.")
     b.table(
@@ -480,7 +480,7 @@ def build(b):
     b.trick("'શ્રિ-મ-ડ્રા-શે-કે-ડિ-ફિ' — સાત એલાઉન્સ. પરીક્ષામાં 4 લખવાનું કહે તો શ્રિન્કેજ, મશીનિંગ, ડ્રાફ્ટ, શેક પસંદ કરો. ગણતરીનું ઉદાહરણ લખવાથી અલગ માર્ક્સ મળે.")
 
     b.qhead("Q5(c)", 7, "સેન્ટ્રિફ્યુગલ કાસ્ટિંગનું સિદ્ધાંત, રચના અને કાર્યપદ્ધતિ આકૃતિ સાથે સમજાવો.",
-            "Explain the principle of centrifugal casting and its working with sketch.", "J-23, J-24, M-25, D-25 · 4 વખત")
+            "Explain the principle of centrifugal casting and its working with sketch.", "Jul-23, Jun-24, May-25, Dec-25 · 4 વખત")
     b.h3("(1) સિદ્ધાંત")
     b.bullets([
         "જ્યારે પિગળેલી ધાતુને ફરતા મોલ્ડમાં રેડવામાં આવે ત્યારે કેન્દ્રત્યાગી બળ (centrifugal force) ધાતુને બહારની દિવાલ તરફ ધકેલે છે.",
@@ -515,7 +515,7 @@ def build(b):
     b.tier_bar("TIER 2 — વારંવાર રિપીટ", "2 થી 3 વખત", color=(70, 96, 138))
 
     b.qhead("Q6(c)", 7, "પેટર્નના વિવિધ પ્રકારોની યાદી બનાવો અને સ્કેલેટન તથા સ્વીપ પેટર્ન સ્વચ્છ આકૃતિ સાથે સમજાવો.",
-            "Explain Skeleton pattern & Sweep pattern with neat sketch / list pattern types.", "J-24, M-25, D-25, M-26 · 4 વખત")
+            "Explain Skeleton pattern & Sweep pattern with neat sketch / list pattern types.", "Jun-24, May-25, Dec-25, May-26 · 4 વખત")
     b.h3("(1) પેટર્નના પ્રકાર")
     b.bullets([
         "**સોલિડ પેટર્ન:** એક જ ટુકડાની સાદી પેટર્ન; નાના ભાગ, ઓછા ઉત્પાદન માટે.",
@@ -543,7 +543,7 @@ def build(b):
     b.trick("7 માર્ક્સમાં પહેલા 7 પ્રકારની યાદી લખો (દરેક 1 લાઇન), પછી સ્કેલેટન અને સ્વીપ 3-3 લાઇન + આકૃતિ. યાદી લખવાથી જ 3 માર્ક્સ મળી જાય.")
 
     b.qhead("Q7(c)", 7, "ફાઉન્ડ્રીમાં વપરાતા ફર્નેસના પ્રકાર જણાવો અને ઇન્ડક્શન ફર્નેસની કાર્યપદ્ધતિ સમજાવો.",
-            "Classify types of furnaces used in foundries and discuss working of induction furnace.", "J-23, D-24 · 2 વખત")
+            "Classify types of furnaces used in foundries and discuss working of induction furnace.", "Jul-23, Dec-24 · 2 વખત")
     b.h3("(1) ફર્નેસના પ્રકાર")
     b.bullets([
         "**ક્યુપોલા:** કોકથી ચાલતી શાફ્ટ ફર્નેસ — કાસ્ટ આયર્ન માટે.",
@@ -576,7 +576,7 @@ def build(b):
     b.trick("ઇન્ડક્શન ફર્નેસની 3 લાઇન: 'કોઇલ » ચુંબકીય ક્ષેત્ર » એડી કરંટ » ધાતુ ગરમ'. આ ક્રમ લખો, પછી ફાયદા 2 લાઇન.")
 
     b.qhead("Q8(c)", 7, "કોરના પ્રકારો જણાવો અને કોર બનાવવાની પ્રક્રિયા સમજાવો.",
-            "Describe core making process and types of cores.", "M-23, J-24 · 2 વખત")
+            "Describe core making process and types of cores.", "Mar-23, Jun-24 · 2 વખત")
     b.h3("(1) કોરની જરૂરિયાત")
     b.para("કાસ્ટિંગમાં જ્યાં અંદરથી ખાલી જગ્યા જોઈએ (દા.ત. પાઇપ, એન્જિન સિલિન્ડર, વાલ્વ બોડી) ત્યાં મોલ્ડમાં કોર મૂકવામાં આવે છે. કોર પોતે રેતીની બનેલી હોય છે અને ધાતુ રેડાયા પછી તૂટીને બહાર નીકળી જાય છે.")
     b.h3("(2) પ્રકારો")
@@ -604,7 +604,7 @@ def build(b):
     b.tier_bar("TIER 3 — નવા સિલેબસની હાઈ પ્રોબેબિલિટી", "3 થી 4 માર્ક્સના દાખલા સાથે", color=(110, 74, 140))
 
     b.qhead("Q9(c)", 7, "ડાઇ કાસ્ટિંગ પ્રક્રિયા સ્પેશિયલ કાસ્ટિંગના વર્ગીકરણ સાથે સમજાવો.",
-            "Classify special casting processes and explain die casting with neat sketch.", "M-26")
+            "Classify special casting processes and explain die casting with neat sketch.", "May-26")
     b.h3("(1) સ્પેશિયલ કાસ્ટિંગ પ્રક્રિયાનું વર્ગીકરણ")
     b.bullets([
         "**સેન્ટ્રિફ્યુગલ કાસ્ટિંગ:** ફરતા મોલ્ડમાં ધાતુ — પાઇપ, લાઇનર.",

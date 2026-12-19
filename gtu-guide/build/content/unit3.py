@@ -14,7 +14,7 @@ def build(b):
     b.tier_bar("TIER 1 — દર વર્ષે રિપીટ", "4 થી 5 વખત")
 
     b.qhead("Q1(a)", 3, "રિક્રિસ્ટલાઇઝેશન તાપમાન વ્યાખ્યાયિત કરો અને સમજાવો.",
-            "Define the recrystallization temperature and explain it.", "M-23, J-23, J-24, M-25, M-26 · 5 વખત")
+            "Define the recrystallization temperature and explain it.", "Mar-23, Jul-23, Jun-24, May-25, May-26 · 5 વખત")
     b.bullets([
         "**વ્યાખ્યા:** જે તાપમાને ઠંડી પ્રક્રિયા થયેલી ધાતુમાં કણો (grains) ફરી નવેસરથી રચાય અને તમામ વિકૃતિ દૂર થાય તેને રિક્રિસ્ટલાઇઝેશન તાપમાન કહે છે.",
         "**માપ:** સામાન્ય રીતે ધાતુના ગલનબિંદુના 30–50% (કેલ્વિનમાં). દા.ત. કોપર ~200 °C, સ્ટીલ ~500–700 °C.",
@@ -25,7 +25,7 @@ def build(b):
     b.trick("આ 5 વખત પૂછાયો છે — સૌથી સુરક્ષિત 3 માર્ક્સ. 'ગલનબિંદુના 30–50%' આ આંકડો લખવાથી જવાબ પૂરો ગણાય.")
 
     b.qhead("Q2(a)", 3, "હોટ વર્કિંગ પ્રોસેસ એટલે શું? તેના ફાયદા જણાવો.",
-            "What is hot working process? State the advantages of it.", "J-23, M-26")
+            "What is hot working process? State the advantages of it.", "Jul-23, May-26")
     b.bullets([
         "**વ્યાખ્યા:** રિક્રિસ્ટલાઇઝેશન તાપમાનથી ઉપર ધાતુને ગરમ કરીને આકાર આપવાની પ્રક્રિયા.",
         "**ફાયદો 1:** ધાતુ નરમ હોય એટલે ઓછા બળથી મોટું વિરૂપણ થાય.",
@@ -36,7 +36,7 @@ def build(b):
     b.trick("'નરમ ધાતુ + ઓછું બળ + સારી કણરચના' = હોટ વર્કિંગના ત્રણ ફાયદા. ગેરફાયદામાં 'સ્કેલ' શબ્દ ફરજિયાત.")
 
     b.qhead("Q3(a)", 3, "કોલ્ડ વર્કિંગ પ્રોસેસ એટલે શું? તેના ફાયદા જણાવો.",
-            "What is cold working process? State the advantages of it.", "J-23, D-25")
+            "What is cold working process? State the advantages of it.", "Jul-23, Dec-25")
     b.bullets([
         "**વ્યાખ્યા:** રિક્રિસ્ટલાઇઝેશન તાપમાનથી નીચે (સામાન્ય રૂમ ટેમ્પરેચરે) ધાતુને આકાર આપવી.",
         "**ફાયદો 1:** સપાટી ચોખ્ખી અને ચમકતી; ઓક્સાઇડ સ્કેલ નહીં.",
@@ -47,7 +47,7 @@ def build(b):
     b.trick("કોલ્ડ = 'ચમકતી સપાટી + ચોક્કસ માપ + મજબૂત'. ત્રણ ફાયદા લખો, પછી એક ગેરફાયદો.")
 
     b.qhead("Q4(a)", 3, "રેસિડ્યુઅલ સ્ટ્રેસની ઉત્પાદન પ્રક્રિયા પર થતી અસર જણાવો.",
-            "State the effect of residual stresses on manufacturing process.", "J-24, M-25")
+            "State the effect of residual stresses on manufacturing process.", "Jun-24, May-25")
     b.bullets([
         "**વ્યાખ્યા:** પ્રક્રિયા પૂરી થયા પછી ધાતુની અંદર રહી જતાં આંતરિક તણાવને રેસિડ્યુઅલ સ્ટ્રેસ કહે છે.",
         "**અસર 1:** ભાગ વળી જાય કે આકાર બદલાય (distortion).",
@@ -58,7 +58,7 @@ def build(b):
     b.trick("'વળે, તિરાડ પડે, માપ બદલાય' — ત્રણ અસર યાદ રાખો અને ઉપાયમાં 'સ્ટ્રેસ રિલિવિંગ' લખો.")
 
     b.qhead("Q5(a)", 3, "ફોર્જિંગ એટલે શું? તેના પ્રકારો જણાવો.",
-            "Define the term forging / classify the method of metal forging process.", "J-24, D-25, M-26")
+            "Define the term forging / classify the method of metal forging process.", "Jun-24, Dec-25, May-26")
     b.bullets([
         "**વ્યાખ્યા:** ધાતુને ગરમ કરીને હેમરના આઘાત કે પ્રેસના દબાણથી આકાર આપવાની પ્રક્રિયા.",
         "**હેન્ડ (સ્મિથ) ફોર્જિંગ:** હથોડા અને એન્વિલથી; નાના ભાગ, રિપેરિંગ.",
@@ -70,7 +70,7 @@ def build(b):
     b.trick("'હેન્ડ, ડ્રોપ, પ્રેસ, અપસેટ, રોલ' — પાંચ પ્રકાર. પરીક્ષામાં પ્રોડક્ટ પૂછે (બોલ્ટ = અપસેટ + ડ્રોપ).")
 
     b.qhead("Q6(a)", 3, "વ્યાખ્યાયિત કરો: (1) શીયરિંગ (2) બ્લેન્કિંગ (3) લાન્સિંગ / નિબલિંગ.",
-            "Define: Shearing, Blanking, Lancing / Nibbling.", "M-23, M-25")
+            "Define: Shearing, Blanking, Lancing / Nibbling.", "Mar-23, May-25")
     b.bullets([
         "**શીયરિંગ:** પંચ અને ડાઇ વચ્ચે શીટને સીધી લાઇનમાં કાપવી (કોઈ આકાર નહીં).",
         "**બ્લેન્કિંગ:** શીટમાંથી ઇચ્છિત આકારનો ટુકડો (blank) કાપવો — કટેલો ભાગ પ્રોડક્ટ છે.",
@@ -81,7 +81,7 @@ def build(b):
     b.trick("બ્લેન્કિંગ અને પંચિંગ વચ્ચેનો ફરક જ પરીક્ષક જુએ: 'બ્લેન્ક = કટેલો ભાગ પ્રોડક્ટ, પંચ = છિદ્ર પ્રોડક્ટ'.")
 
     b.qhead("Q7(a)", 3, "ટૂંકી નોંધ લખો: ટ્યુબ ડ્રોઇંગ.",
-            "Write short note: Tube drawing.", "J-24")
+            "Write short note: Tube drawing.", "Jun-24")
     b.bullets([
         "**વ્યાખ્યા:** ટ્યુબને ડાઇમાંથી ખેંચીને તેનો વ્યાસ અને દિવાલની જાડાઈ ઘટાડવાની પ્રક્રિયા.",
         "**પદ્ધતિઓ:** ફિક્સ્ડ પ્લગ, ફ્લોટિંગ પ્લગ, સિંકિંગ (પ્લગ વગર).",
@@ -93,7 +93,7 @@ def build(b):
     b.tier_bar("TIER 2 — વારંવાર રિપીટ", "2 થી 3 વખત", color=(70, 96, 138))
 
     b.qhead("Q8(a)", 3, "ધાતુના કોઈપણ ચાર મિકેનિકલ ગુણધર્મો સમજાવો.",
-            "Explain any four mechanical properties of metals.", "J-24, M-25")
+            "Explain any four mechanical properties of metals.", "Jun-24, May-25")
     b.bullets([
         "**સ્ટ્રેન્થ (Strength):** તૂટ્યા વગર ભાર સહન કરવાની ક્ષમતા (tensile strength = તાણ સહન).",
         "**ટફનેસ (Toughness):** આઘાત (impact) સહન કરવાની ક્ષમતા — ઊર્જા શોષે.",
@@ -105,7 +105,7 @@ def build(b):
     b.trick("'સ્ટ્રેન્થ-ટફનેસ-હાર્ડનેસ-ડક્ટિલિટી' ચાર લખો, દરેકની સામે એક લાઇન — 3 માર્ક્સ પૂરા.")
 
     b.qhead("Q9(a)", 3, "ડ્રોઇંગ પ્રક્રિયાને અસર કરતા પરિબળો જણાવો.",
-            "List factors affecting drawing process.", "D-24")
+            "List factors affecting drawing process.", "Dec-24")
     b.bullets([
         "**ડાઇ એંગલ:** ખૂબ તીવ્ર હોય તો બળ વધે, ખૂબ ખુલ્લો હોય તો ઘર્ષણ વધે (યોગ્ય 12–16°).",
         "**રિડક્શન:** એક પાસમાં વ્યાસ કેટલો ઘટે — 20–30% થી વધુ ન કરવું.",
@@ -117,7 +117,7 @@ def build(b):
     b.trick("'એંગલ, રિડક્શન, લુબ્રિકેશન, સ્પીડ, મટીરિયલ' — પાંચ પરિબળ. દરેક સાથે એક લાઇન.")
 
     b.qhead("Q10(a)", 3, "મેટલ ફોર્મિંગ પ્રક્રિયાઓનું વર્ગીકરણ કરો.",
-            "Classify metal forming processes.", "M-25, M-26")
+            "Classify metal forming processes.", "May-25, May-26")
     b.bullets([
         "**બલ્ક ફોર્મિંગ:** ફોર્જિંગ, રોલિંગ, એક્સટ્રુઝન, ડ્રોઇંગ (જાડા ભાગ, ઓછું સ્થાનિક વિરૂપણ).",
         "**શીટ મેટલ ફોર્મિંગ:** બેન્ડિંગ, ડીપ ડ્રોઇંગ, શીયરિંગ, સ્ટેમ્પિંગ.",
@@ -129,7 +129,7 @@ def build(b):
     b.trick("'બલ્ક + શીટ' એ મુખ્ય બે જૂથ બનાવો, પછી દરેકમાં 3 ઉદાહરણ. પરીક્ષકને સ્પષ્ટ દેખાય.")
 
     b.qhead("Q11(a)", 3, "ઇન્ગોટ, બિલેટ, બ્લૂમ અને સ્લેબ વ્યાખ્યાયિત કરો.",
-            "Explain: ingot, billet, bloom, slab.", "J-23")
+            "Explain: ingot, billet, bloom, slab.", "Jul-23")
     b.table(
         ["પ્રકાર", "આકાર", "ઉપયોગ"],
         [
@@ -171,7 +171,7 @@ def build(b):
     b.tier_bar("TIER 1 — સૌથી વધુ રિપીટ", "3 થી 5 વખત")
 
     b.qhead("Q1(b)", 4, "વિવિધ પ્રકારના રોલિંગ મિલની યાદી બનાવો અને ફોર-હાઇ રોલિંગ મિલ આકૃતિ સાથે સમજાવો.",
-            "List various types of rolling mills and explain four high rolling mill with neat sketch.", "M-23, J-23, D-24, D-25, M-26 · 5 વખત")
+            "List various types of rolling mills and explain four high rolling mill with neat sketch.", "Mar-23, Jul-23, Dec-24, Dec-25, May-26 · 5 વખત")
     b.figure("rolling_mills", "આકૃતિ 3.1 — રોલિંગ મિલના પ્રકાર",
              "ચાર નાની આકૃતિ: 2-હાઇ, 3-હાઇ, 4-હાઇ, ક્લસ્ટર. દરેકમાં રોલના વર્તુળ અને સ્ટોકની લાઇન બતાવો.")
     b.bullets([
@@ -185,7 +185,7 @@ def build(b):
     b.trick("5 વખત પૂછાયો — આ 4 માર્ક્સ 'ફ્રી માર્ક્સ' ગણાય. ચાર મિલના નામ + 4-હાઇની આકૃતિ (2 નાના + 2 મોટા રોલ).")
 
     b.qhead("Q2(b)", 4, "કનેક્ટિંગ રોડ બનાવવા માટે યોગ્ય ફોર્જિંગ પદ્ધતિ પસંદ કરી સમજાવો.",
-            "Select the appropriate forging method to manufacture connecting rod / spanner / I-section and explain it.", "J-24, D-24, D-25, M-25 · 4 વખત")
+            "Select the appropriate forging method to manufacture connecting rod / spanner / I-section and explain it.", "Jun-24, Dec-24, Dec-25, May-25 · 4 વખત")
     b.bullets([
         "**પસંદગી:** ડ્રોપ ફોર્જિંગ (closed die drop forging). કનેક્ટિંગ રોડ માટે કેટલીક વાર પ્રેસ ફોર્જિંગ પણ વપરાય.",
         "**કારણ:** કનેક્ટિંગ રોડનો આકાર જટિલ (મોટો છેડો, નાનો છેડો, I-સેક્શન શેંક) અને મજબૂતાઈ ખૂબ જરૂરી — એટલે ડાઇમાં ચોક્કસ આકાર જોઈએ.",
@@ -199,7 +199,7 @@ def build(b):
     b.trick("પ્રોડક્ટ પૂછે તો પહેલા પદ્ધતિનું નામ લખો, પછી કારણ, પછી 4 સ્ટેપ. 'ડ્રોપ ફોર્જિંગ = મોટા પ્રમાણમાં ચોક્કસ આકાર'.")
 
     b.qhead("Q3(b)", 4, "સ્પષ્ટ આકૃતિ સાથે વાયર ડ્રોઇંગ પ્રક્રિયા સમજાવો.",
-            "Explain the wire drawing process with a neat sketch.", "M-23, M-25, D-25")
+            "Explain the wire drawing process with a neat sketch.", "Mar-23, May-25, Dec-25")
     b.figure("wire_drawing", "આકૃતિ 3.3 — વાયર ડ્રોઇંગ",
              "ડાબે જાડો વાયર, વચ્ચે કોનિકલ ડાઇ, જમણે પાતળો વાયર અને કેપ્સ્ટન ડ્રમ. d1 અને d2 દર્શાવો.")
     b.bullets([
@@ -212,7 +212,7 @@ def build(b):
     b.trick("'ડાઇ + ખેંચાણ' — બે શબ્દ. d1 > d2 અને લંબાઈ વધે એ આકૃતિમાં બતાવો, તો જવાબ પૂરો.")
 
     b.qhead("Q4(b)", 4, "ટૂથપેસ્ટ ટ્યુબ બનાવવા માટે યોગ્ય એક્સટ્રુઝન પદ્ધતિ પસંદ કરી સમજાવો.",
-            "Select the appropriate extrusion method to manufacture tooth paste tube and explain it.", "M-23, M-25")
+            "Select the appropriate extrusion method to manufacture tooth paste tube and explain it.", "Mar-23, May-25")
     b.bullets([
         "**પસંદગી:** બેકવર્ડ (ઇનડાયરેક્ટ) એક્સટ્રુઝન અથવા ઇમ્પેક્ટ એક્સટ્રુઝન — પાતળી દિવાલવાળી ટ્યુબ માટે ઇમ્પેક્ટ એક્સટ્રુઝન સૌથી યોગ્ય.",
         "**કારણ:** ટૂથપેસ્ટ ટ્યુબ પાતળી દિવાલ, એક છેડે ખુલ્લી અને બંધ તળિયું — ઇમ્પેક્ટ એક્સટ્રુઝનમાં પંચ ઝડપથી પડે અને ધાતુ ડાઇમાંથી બહાર નીકળી ટ્યુબ બને.",
@@ -227,7 +227,7 @@ def build(b):
     b.tier_bar("TIER 2 — વારંવાર રિપીટ", "2 થી 3 વખત", color=(70, 96, 138))
 
     b.qhead("Q5(b)", 4, "હોટ વર્કિંગ અને કોલ્ડ વર્કિંગ વચ્ચેનો તફાવત આપો.",
-            "Differentiate Hot Working and Cold Working.", "M-26, J-23")
+            "Differentiate Hot Working and Cold Working.", "May-26, Jul-23")
     b.table(
         ["મુદ્દો", "હોટ વર્કિંગ", "કોલ્ડ વર્કિંગ"],
         [
@@ -243,7 +243,7 @@ def build(b):
     b.trick("ટેબલ દોરો: તાપમાન, બળ, સપાટી, ટોલરન્સ, તાકાત — પાંચ પંક્તિ. પરીક્ષામાં આ ટેબલ દર વખતે કામ આવે.")
 
     b.qhead("Q6(b)", 4, "ફોર્જિંગમાં જોવા મળતી સામાન્ય ખામીઓ જણાવો અને કોઈપણ ચાર સમજાવો.",
-            "State common defects found in forging. Explain any four defects.", "M-25")
+            "State common defects found in forging. Explain any four defects.", "May-25")
     b.bullets([
         "**લેપ્સ અને ફોલ્ડ્સ:** ધાતુ વળીને પોતાના પર ચઢી જવી — ડાઇ ડિઝાઇન ખોટી.",
         "**કોલ્ડ શટ:** બે સપાટી પૂરી જોડાય નહીં — તાપમાન ઓછું.",
@@ -256,7 +256,7 @@ def build(b):
     b.trick("ફોર્જિંગ ડિફેક્ટ = 'લેપ્સ, કોલ્ડ શટ, અન્ડરફિલ, ફ્લેશ, ક્રેક'. ચાર લખો + ઉપાયની એક લાઇન.")
 
     b.qhead("Q7(b)", 4, "હેન્ડ ફોર્જિંગ અને મશીન ફોર્જિંગની સરખામણી કરો.",
-            "Correlate hand forging with machine forging.", "M-26")
+            "Correlate hand forging with machine forging.", "May-26")
     b.table(
         ["મુદ્દો", "હેન્ડ ફોર્જિંગ", "મશીન ફોર્જિંગ"],
         [
@@ -272,7 +272,7 @@ def build(b):
     b.tier_bar("TIER 3 — નવો ટોપિક", "પરીક્ષામાં પૂછાવાની શક્યતા", color=(110, 74, 140))
 
     b.qhead("Q8(b)", 4, "રોલ ફોર્જિંગ પદ્ધતિ સમજાવો અને રેલવે ટ્રેક (I-સેક્શન) બનાવવા માટે તે કેમ યોગ્ય છે તે જણાવો.",
-            "Choose the best forging technique to manufacture a railway track (I section) and describe it.", "M-25")
+            "Choose the best forging technique to manufacture a railway track (I section) and describe it.", "May-25")
     b.bullets([
         "**પસંદગી:** રોલ ફોર્જિંગ (roll forging) — ફરતા રોલ વચ્ચે ધાતુ પસાર કરીને આકાર આપવો.",
         "**કારણ:** રેલનો આકાર લાંબો અને I-સેક્શન જેવો સ્થિર છે — રોલ ફોર્જિંગમાં સતત અને લાંબા ભાગ બને.",
@@ -289,7 +289,7 @@ def build(b):
     b.tier_bar("TIER 1 — દર વર્ષે આવે", "5 થી 6 વખત")
 
     b.qhead("Q1(c)", 7, "રોલિંગ પ્રક્રિયાનું સિદ્ધાંત, રોલિંગ મિલના પ્રકાર અને હોટ તથા કોલ્ડ રોલિંગ વચ્ચેનો તફાવત સમજાવો.",
-            "Explain working principle of rolling with types of rolling mills & difference between hot and cold rolling.", "M-23, J-23, D-24, D-25, M-26 · 5 વખત")
+            "Explain working principle of rolling with types of rolling mills & difference between hot and cold rolling.", "Mar-23, Jul-23, Dec-24, Dec-25, May-26 · 5 વખત")
     b.h3("(1) સિદ્ધાંત")
     b.bullets([
         "ધાતુને બે ફરતા રોલ વચ્ચે પસાર કરતાં ઘર્ષણને કારણે તે ખેંચાય છે અને દબાણથી જાડાઈ ઘટે છે.",
@@ -330,7 +330,7 @@ def build(b):
     b.trick("આ પ્રશ્નમાં ત્રણ ટેબલ/આકૃતિ આવે — તેથી 7 માર્ક્સ સહેલા. આકૃતિ + બે ટેબલ + 3 લાઇન સિદ્ધાંત = પૂરા માર્ક્સ.")
 
     b.qhead("Q2(c)", 7, "ફોર્જિંગ એટલે શું? તેના પ્રકારો સમજાવો અને ડ્રોપ ફોર્જિંગથી કનેક્ટિંગ રોડ બનાવવાનો ક્રમ લખો.",
-            "Define forging process & explain drop forging with sketch / process of manufacturing connecting rod by drop forging.", "J-24, D-24, D-25, M-25, M-26 · 5 વખત")
+            "Define forging process & explain drop forging with sketch / process of manufacturing connecting rod by drop forging.", "Jun-24, Dec-24, Dec-25, May-25, May-26 · 5 વખત")
     b.h3("(1) વ્યાખ્યા અને સિદ્ધાંત")
     b.bullets([
         "ધાતુને ગરમ કરીને હેમરના આઘાત કે પ્રેસના દબાણથી આકાર આપવો — કોઈ ધાતુ કાપી નાખવામાં નથી આવતી.",
@@ -365,7 +365,7 @@ def build(b):
     b.trick("ક્રમ યાદ રાખો: 'કાપો » ગરમ કરો » બ્લોકર » ફાઇનલ ડાઇ » ટ્રિમ » હીટ ટ્રીટ » મશીન'. આ ક્રમમાં લખો, 7 માર્ક્સ.")
 
     b.qhead("Q3(c)", 7, "વાયર ડ્રોઇંગ પ્રક્રિયા આકૃતિ સાથે વિગતે સમજાવો અને તેના પર અસર કરતા પરિબળો જણાવો.",
-            "Explain wire drawing process with neat sketch and factors affecting it.", "M-23, M-25, D-25")
+            "Explain wire drawing process with neat sketch and factors affecting it.", "Mar-23, May-25, Dec-25")
     b.h3("(1) સિદ્ધાંત")
     b.bullets([
         "વાયરને કોનિકલ ડાઇમાંથી ખેંચીને વ્યાસ ઘટાડવો — ફોર્મિંગ પ્રક્રિયા જેમાં ટેન્સાઇલ બળ મુખ્ય છે.",
@@ -393,7 +393,7 @@ def build(b):
     b.trick("'એંગલ, રિડક્શન, લુબ્રિકેશન, સ્પીડ, ડક્ટિલિટી, ડાઇ' — છ પરિબળ. આકૃતિમાં d1 > d2 બતાવવાનું ભૂલશો નહીં.")
 
     b.qhead("Q4(c)", 7, "એક્સટ્રુઝન પ્રક્રિયાની વિવિધ પદ્ધતિઓ જણાવો અને કોઈ એક આકૃતિ સાથે સમજાવો.",
-            "State different methods of extrusion process. Explain any one with neat sketch.", "M-23, J-24, M-26")
+            "State different methods of extrusion process. Explain any one with neat sketch.", "Mar-23, Jun-24, May-26")
     b.h3("(1) વ્યાખ્યા")
     b.para("ધાતુને કન્ટેનરમાં ભરી, રેમ વડે દબાણ આપી, ડાઇના મુખમાંથી દબાવીને લાંબો પ્રોડક્ટ બનાવવો — જેમ ટૂથપેસ્ટ ટ્યુબમાંથી પેસ્ટ નીકળે.")
     b.h3("(2) પદ્ધતિઓ")
@@ -415,7 +415,7 @@ def build(b):
     b.trick("પદ્ધતિના નામમાં 'દિશા' જ મુખ્ય: ફોરવર્ડ = રેમની દિશા, બેકવર્ડ = વિરુદ્ધ. આ એક વાક્ય 4 માર્ક્સ બચાવે.")
 
     b.qhead("Q5(c)", 7, "ધાતુના કાર્ય પર રિક્રિસ્ટલાઇઝેશન તાપમાનની અસર જણાવો અને હોટ તથા કોલ્ડ વર્કિંગની તુલના કરો.",
-            "State the effect of recrystallization temperature on working of metals / differentiate hot and cold working.", "J-24, M-26, J-23, D-25 · 4 વખત")
+            "State the effect of recrystallization temperature on working of metals / differentiate hot and cold working.", "Jun-24, May-26, Jul-23, Dec-25 · 4 વખત")
     b.h3("(1) રિક્રિસ્ટલાઇઝેશન તાપમાન")
     b.bullets([
         "જે તાપમાને વિકૃત કણો ફરી નવા કણોમાં ફેરવાય અને વર્ક હાર્ડનિંગ દૂર થાય.",

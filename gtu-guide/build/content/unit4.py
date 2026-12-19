@@ -14,7 +14,7 @@ def build(b):
     b.tier_bar("TIER 1 — દર વર્ષે રિપીટ", "3 થી 4 વખત")
 
     b.qhead("Q1(a)", 3, "પ્લાસ્ટિકના ગુણધર્મો જણાવો.",
-            "State the properties of plastics.", "D-24, D-25, M-26")
+            "State the properties of plastics.", "Dec-24, Dec-25, May-26")
     b.bullets([
         "**હલકું વજન:** ધાતુ કરતાં 5–7 ગણું હલકું — વાહનમાં ઇંધણ બચે.",
         "**કાટ ન લાગે:** પાણી અને રસાયણ સામે ટકે — એટલે ટાંકી, પાઇપમાં વપરાય.",
@@ -26,7 +26,7 @@ def build(b):
     b.trick("'હલકું, કાટ નહીં, ઇન્સ્યુલેટર, સહેલું ફોર્મિંગ, રંગ' — પાંચ ગુણધર્મ પૂરતા. અંતે એક લાઇન મર્યાદા લખો.")
 
     b.qhead("Q2(a)", 3, "પ્લાસ્ટિક મોલ્ડિંગ પ્રક્રિયાઓની યાદી બનાવો અને દરેકનો એક ઉપયોગ જણાવો.",
-            "List plastic moulding processes with its application.", "M-26")
+            "List plastic moulding processes with its application.", "May-26")
     b.bullets([
         "**ઇન્જેક્શન મોલ્ડિંગ:** બકેટ, ટૂથબ્રશ હેન્ડલ, ટોય કાર, ટીવી કેબિનેટ.",
         "**બ્લો મોલ્ડિંગ:** પાણી/કોલ્ડ ડ્રિંકની બોટલ, જાર, ડ્રમ.",
@@ -38,7 +38,7 @@ def build(b):
     b.trick("'ઇન્જેક્શન-બ્લો-એક્સટ્રુઝન-કમ્પ્રેશન-ટ્રાન્સફર-રોટેશનલ' — છ નામ + એક ઉપયોગ. આ ટેબલ 4 માર્ક્સમાં પણ કામ આવશે.")
 
     b.qhead("Q3(a)", 3, "નીચેના પ્લાસ્ટિકની ઉપયોગિતા જણાવો: (1) PVC (2) HDPE (3) ABS.",
-            "Give application of following plastics: PVC, HDPE, ABS.", "M-26")
+            "Give application of following plastics: PVC, HDPE, ABS.", "May-26")
     b.bullets([
         "**PVC (પોલીવિનાઇલ ક્લોરાઇડ):** પાણીની પાઇપ, ડ્રેનેજ પાઇપ, વાયર-કેબલ ઇન્સ્યુલેશન, ફ્લોર ટાઇલ, વિન્ડો ફ્રેમ.",
         "**HDPE (હાઇ ડેન્સિટી પોલીથિલિન):** દૂધ/તેલની બોટલ, પાણીની ટાંકી, પાઇપ, શોપિંગ બેગ, બાલ્ટી.",
@@ -48,7 +48,7 @@ def build(b):
     b.trick("ત્રણ નામ સાથે ત્રણ ઉપયોગ લખો: 'PVC = પાઇપ, HDPE = ટાંકી, ABS = કેબિનેટ'. ટૂંકું અને પૂરું.")
 
     b.qhead("Q4(a)", 3, "ઇન્જેક્શન મોલ્ડિંગ અને કમ્પ્રેશન મોલ્ડિંગ વચ્ચેનો તફાવત આપો.",
-            "Difference between injection moulding and compression moulding.", "J-23, D-25")
+            "Difference between injection moulding and compression moulding.", "Jul-23, Dec-25")
     b.table(
         ["મુદ્દો", "ઇન્જેક્શન મોલ્ડિંગ", "કમ્પ્રેશન મોલ્ડિંગ"],
         [
@@ -64,7 +64,7 @@ def build(b):
     b.tier_bar("TIER 2 — વારંવાર રિપીટ", "2 થી 3 વખત", color=(70, 96, 138))
 
     b.qhead("Q5(a)", 3, "LDPE, HDPE અને PP ના ઉપયોગ જણાવો.",
-            "Give the applications of LDPE, HDPE and PP.", "M-25, D-25")
+            "Give the applications of LDPE, HDPE and PP.", "May-25, Dec-25")
     b.bullets([
         "**LDPE (લો ડેન્સિટી પોલીથિલિન):** પ્લાસ્ટિક બેગ, કેરી બેગ, ફિલ્મ પેકિંગ, સ્ક્વિઝ બોટલ, વાયર કવર.",
         "**HDPE:** દૂધ-તેલની બોટલ, પાણીની ટાંકી, પાઇપ, બાલ્ટી, ક્રેટ, શેમ્પૂ બોટલ.",
@@ -107,7 +107,7 @@ def build(b):
     b.tier_bar("TIER 1 — સૌથી વધુ રિપીટ", "3 વખત")
 
     b.qhead("Q1(b)", 4, "બ્લો મોલ્ડિંગ પ્રક્રિયા આકૃતિ સાથે સમજાવો.",
-            "Explain blow moulding process with neat sketch.", "M-23, M-25, M-26")
+            "Explain blow moulding process with neat sketch.", "Mar-23, May-25, May-26")
     b.figure("blow_moulding", "આકૃતિ 4.2 — બ્લો મોલ્ડિંગ",
              "ડાબે એક્સટ્રુડેડ પેરિસન (ટ્યુબ), વચ્ચે મોલ્ડ બંધ થતો, જમણે હવા ફૂંકાઈને બોટલ બનતી. 4 સ્ટેજ બતાવો.")
     b.bullets([
@@ -121,7 +121,7 @@ def build(b):
     b.trick("આકૃતિમાં 4 સ્ટેજ દોરો — પેરિસન, મોલ્ડ બંધ, હવા, બોટલ. 'હવા ફૂંકવી' એ મુખ્ય શબ્દ છે.")
 
     b.qhead("Q2(b)", 4, "એક્સટ્રુઝન મોલ્ડિંગ પ્રક્રિયા આકૃતિ સાથે સમજાવો.",
-            "Explain extrusion moulding process with neat sketch / figure.", "M-26, D-25, M-25")
+            "Explain extrusion moulding process with neat sketch / figure.", "May-26, Dec-25, May-25")
     b.figure("plastic_extrusion", "આકૃતિ 4.3 — પ્લાસ્ટિક એક્સટ્રુઝન",
              "ડાબે હોપર, વચ્ચે બેરલ + ફરતો સ્ક્રુ + હીટર, જમણે ડાઇ અને સતત નીકળતો પ્રોડક્ટ. લેબલ 5 થી 7.")
     b.bullets([
@@ -136,7 +136,7 @@ def build(b):
     b.tier_bar("TIER 2 — વારંવાર રિપીટ", "2 વખત", color=(70, 96, 138))
 
     b.qhead("Q3(b)", 4, "વિવિધ પ્રકારના પ્લાસ્ટિકની વિગતવાર સમજૂતી આપો.",
-            "Explain in detail types of plastic materials.", "J-24")
+            "Explain in detail types of plastic materials.", "Jun-24")
     b.bullets([
         "**થર્મોપ્લાસ્ટિક:** ગરમ કરતાં નરમ થાય, ઠંડા કરતાં કઠણ; વારંવાર ફરી વાપરી શકાય — PE, PP, PVC, PS, ABS, PC, નાયલોન.",
         "**થર્મોસેટિંગ:** એક વખત આકાર લીધા પછી ગરમીમાં ફરી નરમ ન થાય — બેકલાઇટ, ઇપોક્સી, પોલિએસ્ટર, મેલામાઇન.",
@@ -147,7 +147,7 @@ def build(b):
     b.trick("વર્ગીકરણમાં 'થર્મોપ્લાસ્ટિક, થર્મોસેટિંગ, ઇલાસ્ટોમર' ત્રણ જૂથ + એન્જિનિયરિંગ/કોમોડિટી. દરેકમાં 2 ઉદાહરણ.")
 
     b.qhead("Q4(b)", 4, "પેટ (PET) બોટલ બનાવવા માટે યોગ્ય મોલ્ડિંગ પ્રક્રિયા પસંદ કરી સમજાવો.",
-            "Select the appropriate moulding process to manufacture PET bottle and explain it.", "M-23")
+            "Select the appropriate moulding process to manufacture PET bottle and explain it.", "Mar-23")
     b.bullets([
         "**પસંદગી:** ઇન્જેક્શન બ્લો મોલ્ડિંગ (injection blow moulding) અથવા સ્ટ્રેચ બ્લો મોલ્ડિંગ.",
         "**કારણ:** PET થર્મોપ્લાસ્ટિક છે, બોટલ પોલી અને પાતળી દિવાલવાળી જોઈએ, અને મજબૂતાઈ માટે બે દિશામાં ખેંચાણ જરૂરી.",
@@ -158,7 +158,7 @@ def build(b):
     b.trick("'PET બોટલ = પ્રીફોર્મ + સ્ટ્રેચ બ્લો'. 'પ્રીફોર્મ' શબ્દ લખવો ફરજિયાત — એ જ ટેકનિકલ પોઇન્ટ છે.")
 
     b.qhead("Q5(b)", 4, "મોલ્ડિંગ પ્રક્રિયા પસંદ કરવા માટેના પરિબળો જણાવો.",
-            "State the factors for selecting moulding process.", "M-26")
+            "State the factors for selecting moulding process.", "May-26")
     b.bullets([
         "**મટીરિયલ:** થર્મોપ્લાસ્ટિક કે થર્મોસેટ — એ પ્રક્રિયા નક્કી કરે.",
         "**ઉત્પાદનનું પ્રમાણ:** મોટા પ્રમાણમાં ઇન્જેક્શન/બ્લો; ઓછા નંગમાં હેન્ડ લે-અપ/કમ્પ્રેશન.",
@@ -176,7 +176,7 @@ def build(b):
     b.tier_bar("TIER 1 — દર વર્ષે આવે", "4 વખત")
 
     b.qhead("Q1(c)", 7, "ઇન્જેક્શન મોલ્ડિંગ પ્રક્રિયા સ્વચ્છ આકૃતિ સાથે વિગતે સમજાવો અને તેના ફાયદા-ગેરફાયદા જણાવો.",
-            "Explain injection moulding process with neat sketch. Give its advantages and disadvantages.", "J-23, J-24, D-24, M-25 · 4 વખત")
+            "Explain injection moulding process with neat sketch. Give its advantages and disadvantages.", "Jul-23, Jun-24, Dec-24, May-25 · 4 વખત")
     b.h3("(1) સિદ્ધાંત")
     b.para("પ્લાસ્ટિકના દાણા ગરમ કરીને પિગાળવામાં આવે, પછી સ્ક્રુના દબાણથી પિગળેલું પ્લાસ્ટિક બંધ મોલ્ડની કેવિટીમાં ભરાય; ઠંડું થતાં પ્રોડક્ટ આકાર લે. પ્રક્રિયા ઇન્જેક્શન સિરિંજ જેવી છે.")
     b.h3("(2) રચના (મશીનના ભાગ)")
@@ -210,7 +210,7 @@ def build(b):
     b.tier_bar("TIER 2 — વારંવાર રિપીટ", "2 વખત", color=(70, 96, 138))
 
     b.qhead("Q2(c)", 7, "એક્સટ્રુઝન મોલ્ડિંગ પ્રક્રિયા વિગતે સમજાવો અને PVC પાઇપ બનાવવા માટે તે કેમ યોગ્ય છે તે જણાવો.",
-            "Explain extrusion moulding process with sketch / select process to manufacture PVC pipe and explain.", "M-23, M-26, D-25")
+            "Explain extrusion moulding process with sketch / select process to manufacture PVC pipe and explain.", "Mar-23, May-26, Dec-25")
     b.h3("(1) સિદ્ધાંત")
     b.para("એક્સટ્રુઝન એ સતત ચાલતી પ્રક્રિયા છે — દાણા પિગળીને સ્ક્રુના દબાણથી ડાઇમાંથી બહાર ધકેલાય, અને પ્રોડક્ટ સતત લાંબો બનતો જાય. જેમ ટૂથપેસ્ટ ટ્યુબમાંથી પેસ્ટ.")
     b.h3("(2) રચના")
@@ -274,7 +274,7 @@ def build(b):
     b.trick("'બે અક્ષે ફરે + પાવડર ચોંટે = સીમલેસ પોલો ભાગ'. આકૃતિમાં ફરવાના બે તીર અને ઓવન ફરજિયાત.")
 
     b.qhead("Q4(c)", 7, "પ્લાસ્ટિક પ્રોસેસિંગમાં સેફ્ટી અને પર્યાવરણની કાળજી સમજાવો.",
-            "Explain safety and environmental care in plastic processing.", "M-23")
+            "Explain safety and environmental care in plastic processing.", "Mar-23")
     b.h3("(1) જોખમો")
     b.bullets([
         "**ગરમી:** બેરલ/મોલ્ડ 200–300 °C — દાઝવાનું જોખમ.",

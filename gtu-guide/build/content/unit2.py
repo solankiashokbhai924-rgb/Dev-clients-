@@ -14,7 +14,7 @@ def build(b):
     b.tier_bar("TIER 1 — દર વર્ષે રિપીટ", "4 થી 5 વખત")
 
     b.qhead("Q1(a)", 3, "ઇલેક્ટ્રોડ એટલે શું? કન્ઝ્યુમેબલ અને નોન-કન્ઝ્યુમેબલ ઇલેક્ટ્રોડ સમજાવો.",
-            "What is electrode? Explain consumable and non-consumable electrode.", "J-23, D-24, D-25")
+            "What is electrode? Explain consumable and non-consumable electrode.", "Jul-23, Dec-24, Dec-25")
     b.bullets([
         "**વ્યાખ્યા:** વેલ્ડિંગમાં જે દ્વારા કરંટ પસાર થઈને આર્ક ઉત્પન્ન થાય અને જે ધાતુને પિગળાવે તેને ઇલેક્ટ્રોડ કહે છે.",
         "**કન્ઝ્યુમેબલ:** ઇલેક્ટ્રોડ પોતે પિગળીને ફિલર મેટલ તરીકે વેલ્ડમાં ભળી જાય. દા.ત. MIG વાયર, SMAW ની કોટિંગવાળી સળિયા.",
@@ -25,7 +25,7 @@ def build(b):
     b.trick("'કન્ઝ્યુમેબલ = ખર્ચાય, નોન-કન્ઝ્યુમેબલ = ટકે'. ટંગસ્ટનનું નામ લખો, ગલનબિંદુ 3422 °C લખો — 3 માર્ક્સ પૂરા.")
 
     b.qhead("Q2(a)", 3, "વેલ્ડિંગમાં વપરાતા જોઇન્ટના પ્રકારો જણાવો અને દરેકની આકૃતિ દોરો.",
-            "List various welding joints and draw sketch of each.", "M-25, J-23")
+            "List various welding joints and draw sketch of each.", "May-25, Jul-23")
     b.bullets([
         "**બટ જોઇન્ટ:** બે પ્લેટના છેડા સામસામે મળે — સૌથી વધુ વપરાય.",
         "**લેપ જોઇન્ટ:** એક પ્લેટ બીજા પર ઓવરલેપ થાય.",
@@ -38,7 +38,7 @@ def build(b):
     b.trick("યાદ રાખો: 'બટ-લેપ-T-કોર્નર-એજ'. પાંચ નામ + પાંચ નાની આકૃતિ = 3 માર્ક્સ.")
 
     b.qhead("Q3(a)", 3, "વેલ્ડિંગમાં જોવા મળતી ખામીઓની યાદી બનાવો.",
-            "List the various welding defects.", "M-25, J-23")
+            "List the various welding defects.", "May-25, Jul-23")
     b.bullets([
         "**અન્ડરકટ (Undercut):** વેલ્ડની બાજુમાં ધાતુ ખોદાઈ જવી.",
         "**પોરોસિટી / બ્લોહોલ:** ગેસ ફસાઈને અંદર નાના છિદ્ર.",
@@ -50,7 +50,7 @@ def build(b):
     b.trick("ખામી લખવાનું કહે તો 5 લખો: અન્ડરકટ, પોરોસિટી, સ્લેગ, લેક ઓફ ફ્યુઝન, ક્રેક. દરેક 1 લાઇન.")
 
     b.qhead("Q4(a)", 3, "સોલ્ડરિંગ અને બ્રેઝિંગ વચ્ચેનો તફાવત આપો.",
-            "Give the difference between soldering and brazing.", "M-23, D-25")
+            "Give the difference between soldering and brazing.", "Mar-23, Dec-25")
     b.table(
         ["મુદ્દો", "સોલ્ડરિંગ", "બ્રેઝિંગ"],
         [
@@ -64,7 +64,7 @@ def build(b):
     b.trick("'સોલ્ડરિંગ = નરમ (Sn-Pb, 450 થી નીચે), બ્રેઝિંગ = કઠણ (Cu-Zn, 450 થી ઉપર)'. આ એક વાક્ય યાદ રાખો.")
 
     b.qhead("Q5(a)", 3, "TIG અને MIG વેલ્ડિંગ વચ્ચેનો તફાવત લખો.",
-            "Difference between TIG and MIG welding process.", "D-25")
+            "Difference between TIG and MIG welding process.", "Dec-25")
     b.table(
         ["મુદ્દો", "TIG (GTAW)", "MIG (GMAW)"],
         [
@@ -80,7 +80,7 @@ def build(b):
     b.tier_bar("TIER 2 — વારંવાર રિપીટ", "2 થી 3 વખત", color=(70, 96, 138))
 
     b.qhead("Q6(a)", 3, "મેટલ જોઇનિંગ પ્રક્રિયાઓનું વર્ગીકરણ કરો.",
-            "Classify the metal joining processes.", "M-26")
+            "Classify the metal joining processes.", "May-26")
     b.bullets([
         "**કાયમી જોડાણ (Permanent):** વેલ્ડિંગ — આર્ક, ગેસ, રેઝિસ્ટન્સ, થર્મિટ, સોલિડ સ્ટેટ.",
         "**અર્ધ-કાયમી:** બ્રેઝિંગ અને સોલ્ડરિંગ (ફિલર ધાતુ અલગ, બેઝ મેટલ પિગળે નહીં).",
@@ -91,7 +91,7 @@ def build(b):
     b.trick("વર્ગીકરણ કરવાનું કહે તો 'કાયમી / અર્ધ-કાયમી / ટેમ્પરરી' એ ત્રણ જૂથ બનાવો અને દરેકમાં 2 ઉદાહરણ.")
 
     b.qhead("Q7(a)", 3, "મેટલ જોઇનિંગમાં જરૂરી સેફ્ટી પ્રિકોશન્સ જણાવો.",
-            "State different safety precautions in metal joining processes.", "M-26, D-25")
+            "State different safety precautions in metal joining processes.", "May-26, Dec-25")
     b.bullets([
         "**આંખની સુરક્ષા:** ફેસ શિલ્ડ, ગોગલ્સ — આર્કનું અલ્ટ્રાવાયોલેટ કિરણ આંખ બળે.",
         "**હાથ/શરીર:** ચામડાના ગ્લોવ્ઝ, એપ્રોન, લેગિંગ્સ, સેફ્ટી શૂઝ.",
@@ -103,7 +103,7 @@ def build(b):
     b.trick("સેફ્ટીમાં 5 મુદ્દા: આંખ, હાથ, સિલિન્ડર, વેન્ટિલેશન, ફાયર. દરેકમાં એક ઉપકરણનું નામ લખો.")
 
     b.qhead("Q8(a)", 3, "ગેસ જ્યોતના પ્રકારો ટૂંકમાં જણાવો.",
-            "Write short note on various gas flames.", "M-23, J-23, M-26")
+            "Write short note on various gas flames.", "Mar-23, Jul-23, May-26")
     b.bullets([
         "**ન્યુટ્રલ જ્યોત:** O2 : C2H2 = 1 : 1 — સ્ટીલ વેલ્ડિંગ માટે સૌથી યોગ્ય.",
         "**ઓક્સિડાઇઝિંગ જ્યોત:** ઓક્સિજન વધુ (1.5 : 1) — આંતરિક કોન ટૂંકો, ધાતુ ઓક્સિડાઇઝ થાય; પિત્તળ/બ્રોન્ઝ માટે.",
@@ -114,7 +114,7 @@ def build(b):
     b.trick("'ન્યુ-ઓક્સી-કાર્બ્યુ' — ત્રણ જ્યોત. દરેક સાથે ગુણોત્તર લખો (1:1, 1.5:1, 1:1.5); ગુણોત્તર લખવાથી માર્ક્સ પક્કા.")
 
     b.qhead("Q9(a)", 3, "થર્મિટ વેલ્ડિંગના ફાયદા અને ગેરફાયદા લખો.",
-            "Write down advantages & disadvantages of thermit welding.", "J-24")
+            "Write down advantages & disadvantages of thermit welding.", "Jun-24")
     b.bullets([
         "**ફાયદો 1:** પાવર સપ્લાય કે ઇલેક્ટ્રિક કેબલની જરૂર નહીં — રેલવે ટ્રેક પર જ કામ થાય.",
         "**ફાયદો 2:** ખૂબ મોટા ક્રોસ-સેક્શન (રેલ, શાફ્ટ) એક જ વખતે જોડાય.",
@@ -125,7 +125,7 @@ def build(b):
     b.trick("'પાવર નહીં, મોટું ક્રોસ-સેક્શન, રેલ માટે બેસ્ટ' — આ ત્રણ વાક્ય ફાયદામાં લખો, બે વાક્ય ગેરફાયદામાં.")
 
     b.qhead("Q10(a)", 3, "આર્ક વેલ્ડિંગમાં સીધી અને વિપરીત પોલેરિટી વચ્ચેનો તફાવત જણાવો.",
-            "Differentiate between straight and reverse polarity in arc welding.", "D-24")
+            "Differentiate between straight and reverse polarity in arc welding.", "Dec-24")
     b.bullets([
         "**સીધી પોલેરિટી (DCEN):** ઇલેક્ટ્રોડ (−) અને વર્ક (+) — ઇલેક્ટ્રોડ ઓછો ગરમ, પેનિટ્રેશન વધુ.",
         "**વિપરીત પોલેરિટી (DCEP):** ઇલેક્ટ્રોડ (+) અને વર્ક (−) — ઇલેક્ટ્રોડ વધુ ગરમ, પાતળી શીટ માટે સારું.",
@@ -136,7 +136,7 @@ def build(b):
     b.trick("યાદ રાખો: 'સીધી = ઇલેક્ટ્રોડ માઇનસ (ઊંડું), વિપરીત = ઇલેક્ટ્રોડ પ્લસ (ઉપર ગરમ)'.")
 
     b.qhead("Q11(a)", 3, "સબમર્જ્ડ આર્ક વેલ્ડિંગમાં ફ્લક્સનું કાર્ય જણાવો.",
-            "State the function of flux used in submerged arc welding.", "J-23")
+            "State the function of flux used in submerged arc welding.", "Jul-23")
     b.bullets([
         "**ઢાંકે:** આર્ક અને વેલ્ડ પૂલને ફ્લક્સના થર નીચે ઢાંકે, જેથી ધુમાડો અને UV બહાર ન જાય.",
         "**શિલ્ડિંગ ગેસ બનાવે:** ઉષ્માથી ફ્લક્સ પિગળી CO2/H2 જેવા ગેસ બનાવે, ઓક્સિડેશન રોકે.",
@@ -160,7 +160,7 @@ def build(b):
     b.trick("ક્રમ: 'સાફ » ફ્લક્સ » ગરમ » ટિન » ચેક'. આ પાંચ શબ્દ લખો, દરેકની સામે એક લાઇન.")
 
     b.qhead("Q13(a)", 3, "વેલ્ડિંગ પોઝિશનના પ્રકારો જણાવો.",
-            "Explain the welding positioning.", "J-23")
+            "Explain the welding positioning.", "Jul-23")
     b.bullets([
         "**ફ્લેટ (1G):** વર્કપીસ સપાટી પર, વેલ્ડ નીચે તરફ — સૌથી સહેલું.",
         "**હોરિઝોન્ટલ (2G):** વર્કપીસ ઊભું, વેલ્ડ આડું ચાલે.",
@@ -176,7 +176,7 @@ def build(b):
     b.tier_bar("TIER 1 — સૌથી વધુ રિપીટ", "3 થી 5 વખત")
 
     b.qhead("Q1(b)", 4, "ઓક્સી-એસિટિલિન જ્યોતના ત્રણ પ્રકાર સ્પષ્ટ ઝોન સાથે દર્શાવો.",
-            "Sketch types of oxy-acetylene flames showing clearly different zones.", "M-23, J-23, D-24, D-25, M-26 · 5 વખત")
+            "Sketch types of oxy-acetylene flames showing clearly different zones.", "Mar-23, Jul-23, Dec-24, Dec-25, May-26 · 5 વખત")
     b.figure("flames", "આકૃતિ 2.2 — ઓક્સી-એસિટિલિન જ્યોતના ત્રણ પ્રકાર",
              "ત્રણ જ્યોત સાથે સાથે દોરો. દરેકમાં બે લાઇન: બહારનો પર્દો અને અંદરનો કોન. ગુણોત્તર નીચે લખો.")
     b.table(
@@ -194,7 +194,7 @@ def build(b):
     b.trick("'1:1 ન્યુટ્રલ, ઓક્સિજન વધે તો ઓક્સિડાઇઝિંગ, એસિટિલિન વધે તો કાર્બ્યુરાઇઝિંગ'. ગુણોત્તર ટેબલમાં લખવાથી 2 માર્ક્સ સહેલા.")
 
     b.qhead("Q2(b)", 4, "ટંગસ્ટન ઇનર્ટ ગેસ (TIG) વેલ્ડિંગ સ્વચ્છ આકૃતિ સાથે સમજાવો.",
-            "With neat sketch explain TIG welding process.", "M-23, M-25, D-24, D-25")
+            "With neat sketch explain TIG welding process.", "Mar-23, May-25, Dec-24, Dec-25")
     b.figure("tig", "આકૃતિ 2.3 — TIG વેલ્ડિંગનું સેટ-અપ",
              "ડાબે ગેસ સિલિન્ડર, વચ્ચે ટોર્ચ (નોઝલ + ટંગસ્ટન), જમણે ફિલર રોડ. નીચે વર્ક-પીસ અને આર્ક.")
     b.bullets([
@@ -207,7 +207,7 @@ def build(b):
     b.trick("TIG ના 4 ભાગ આકૃતિમાં ફરજિયાત: ટોર્ચ, ટંગસ્ટન, નોઝલ, ફિલર રોડ. ગેસનું નામ 'આર્ગોન' લખવું ભૂલશો નહીં.")
 
     b.qhead("Q3(b)", 4, "મેટલ ઇનર્ટ ગેસ (MIG) વેલ્ડિંગ સ્વચ્છ આકૃતિ સાથે સમજાવો.",
-            "Explain Metal Inert Gas (MIG) welding with neat sketch.", "M-23, M-25, D-25")
+            "Explain Metal Inert Gas (MIG) welding with neat sketch.", "Mar-23, May-25, Dec-25")
     b.figure("mig", "આકૃતિ 2.4 — MIG વેલ્ડિંગનું સેટ-અપ",
              "ડાબે વાયર સ્પૂલ, પછી વાયર ફીડ યુનિટ, ટોર્ચ, નીચે ગેસ સિલિન્ડર; જમણે વર્ક-પીસ અને આર્ક.")
     b.bullets([
@@ -220,7 +220,7 @@ def build(b):
     b.trick("MIG માં 'વાયર ફીડ' શબ્દ ફરજિયાત. આકૃતિમાં સ્પૂલ + ટોર્ચ + ગેસ સિલિન્ડર + વર્ક-પીસ ચાર લેબલ પૂરતા.")
 
     b.qhead("Q4(b)", 4, "થર્મિટ વેલ્ડિંગ આકૃતિ સાથે સમજાવો.",
-            "Explain Thermit welding with neat sketch.", "M-26, D-25, J-24")
+            "Explain Thermit welding with neat sketch.", "May-26, Dec-25, Jun-24")
     b.figure("thermit", "આકૃતિ 2.5 — થર્મિટ વેલ્ડિંગ",
              "ઉપર ક્રુસિબલ (અંદર થર્મિટ મિક્સ), નીચે મોલ્ડમાં રેલના બે છેડા. ટેપ હોલ અને ઇગ્નાઇટર બતાવો.")
     b.bullets([
@@ -233,7 +233,7 @@ def build(b):
     b.trick("રિએક્શન લખવું ફરજિયાત: 8Al + 3Fe3O4 » 9Fe + 4Al2O3. આ એક લાઇન 2 માર્ક્સની હોય છે.")
 
     b.qhead("Q5(b)", 4, "વેલ્ડિંગ ઇલેક્ટ્રોડની 6-ડિજિટ કોડિંગ સિસ્ટમ સમજાવો.",
-            "Explain welding electrode 6-digit coding system.", "D-24")
+            "Explain welding electrode 6-digit coding system.", "Dec-24")
     b.bullets([
         "**ઉદાહરણ:** E 60 1 3 — જેમાં પહેલા બે આંકડા તાકાત, પછી પોઝિશન, પછી કોટિંગ/કરંટ.",
         "**E:** ઇલેક્ટ્રોડ (Electric). **પહેલા 2 અંક:** ટેન્સાઇલ સ્ટ્રેન્થ (60 = 60 ksi).",
@@ -245,7 +245,7 @@ def build(b):
     b.trick("E-XX-Y-Z ક્રમ યાદ રાખો: 'ઇ-તાકાત-પોઝિશન-કોટિંગ'. ઉદાહરણ E6013 લખો — GTU ને આ ઉદાહરણ ગમે છે.")
 
     b.qhead("Q6(b)", 4, "મેટલ જોઇનિંગમાં સેફ્ટીના મહત્વ અને સેફ્ટી ઇક્વિપમેન્ટની ચર્ચા કરો.",
-            "Discuss the importance of safety and various safety equipment in metal joining processes.", "D-25, M-26, M-25")
+            "Discuss the importance of safety and various safety equipment in metal joining processes.", "Dec-25, May-26, May-25")
     b.bullets([
         "**મહત્વ:** આર્કનું UV કિરણ, સ્પેટર, ગરમ ધાતુ, ગેસ સિલિન્ડરનો બ્લાસ્ટ, ઇલેક્ટ્રિક શોક — દરેક જાનલેવા છે.",
         "**ચહેરો:** વેલ્ડિંગ હેલ્મેટ (DIN 10–13 ફિલ્ટર), ફેસ શિલ્ડ.",
@@ -257,7 +257,7 @@ def build(b):
     b.trick("સેફ્ટીમાં 'હેલ્મેટ, ગોગલ્સ, ગ્લોવ્ઝ, એપ્રોન, એક્ઝોસ્ટ, એક્સ્ટિંગ્યુશર' — 6 વસ્તુના નામ લખો. દરેક સાથે એક લાઇન.")
 
     b.qhead("Q7(b)", 4, "ગેસ વેલ્ડિંગમાં વપરાતા સાધનોની યાદી બનાવો અને તેમનું કાર્ય જણાવો.",
-            "State the equipment used in gas welding with its function.", "M-23, M-26")
+            "State the equipment used in gas welding with its function.", "Mar-23, May-26")
     b.figure("gas_welding_setup", "આકૃતિ 2.6 — ગેસ વેલ્ડિંગ સેટ-અપ",
              "બે સિલિન્ડર (ઓક્સિજન, એસિટિલિન), ઉપર રેગ્યુલેટર, હોઝ, ટોર્ચ, નીચે વર્ક-પીસ. લેબલ 6 થી 8.")
     b.table(
@@ -277,7 +277,7 @@ def build(b):
     b.tier_bar("TIER 2 — વારંવાર રિપીટ", "2 થી 3 વખત", color=(70, 96, 138))
 
     b.qhead("Q8(b)", 4, "રેઝિસ્ટન્સ વેલ્ડિંગની પદ્ધતિઓ જણાવો અને સ્પોટ વેલ્ડિંગ સમજાવો.",
-            "List the types of electric resistance welding and explain spot welding with figure.", "J-23, D-24, M-26")
+            "List the types of electric resistance welding and explain spot welding with figure.", "Jul-23, Dec-24, May-26")
     b.figure("spot_welding", "આકૃતિ 2.7 — સ્પોટ વેલ્ડિંગ",
              "ઉપર ટ્રાન્સફોર્મર, બે આર્મ, નીચે કોપર ઇલેક્ટ્રોડ, વચ્ચે બે શીટ અને નગેટ. દબાણનું તીર બતાવો.")
     b.bullets([
@@ -291,7 +291,7 @@ def build(b):
     b.trick("સ્પોટ = 'એક ટપકું', સીમ = 'સતત લાઇન'. આકૃતિમાં નગેટ અને દબાણનું તીર બતાવવું ફરજિયાત.")
 
     b.qhead("Q9(b)", 4, "એક્સટ્રુઝન મોલ્ડિંગ... નહીં — સબમર્જ્ડ આર્ક વેલ્ડિંગ સ્વચ્છ આકૃતિ સાથે સમજાવો.",
-            "Explain Submerged Arc Welding with sketch.", "M-23")
+            "Explain Submerged Arc Welding with sketch.", "Mar-23")
     b.bullets([
         "**સિદ્ધાંત:** આર્ક ફ્લક્સના થર નીચે (submerged) બને — જ્યોત દેખાતી નથી, ધુમાડો પણ નહીં.",
         "**રચના:** વાયર ઇલેક્ટ્રોડ (સતત ફીડ), ફ્લક્સ હોપર, ફ્લક્સ ફીડિંગ ટ્યુબ, વેક્યુમ રિકવરી સિસ્ટમ, વર્ક-પીસ.",
@@ -302,7 +302,7 @@ def build(b):
     b.trick("SAW = 'દેખાતું નથી' (submerged). ફાયદામાં 'ઊંચો ડિપોઝિશન રેટ + કોઈ સ્પેટર નહીં' લખવું.")
 
     b.qhead("Q10(b)", 4, "વેલ્ડિંગ પોઝિશન અને જોઇન્ટના પ્રકાર આકૃતિ સાથે સમજાવો.",
-            "Explain the welding positioning with neat sketch.", "J-23")
+            "Explain the welding positioning with neat sketch.", "Jul-23")
     b.bullets([
         "**ફ્લેટ (1G):** વેલ્ડ નીચે, ગુરુત્વાકર્ષણ મદદ કરે — સૌથી સારી ગુણવત્તા.",
         "**હોરિઝોન્ટલ (2G):** ઊભી પ્લેટ પર આડો વેલ્ડ; ધાતુ નીચે પડવાની શક્યતા.",
@@ -328,7 +328,7 @@ def build(b):
     b.trick("'ગરમ કરો » ઓક્સિજન છોડો » ધાતુ બળે' — ત્રણ સ્ટેપ. કટિંગ ટિપમાં કેન્દ્રનું છિદ્ર શુદ્ધ ઓક્સિજન માટે હોય છે.")
 
     b.qhead("Q12(b)", 4, "સોલિડ સ્ટેટ વેલ્ડિંગ અને એડવાન્સ્ડ વેલ્ડિંગ પ્રક્રિયાઓ જણાવો.",
-            "State different advanced welding processes and explain any one.", "D-24, J-23")
+            "State different advanced welding processes and explain any one.", "Dec-24, Jul-23")
     b.bullets([
         "**લેસર બીમ વેલ્ડિંગ (LBW):** ફોકસ્ડ લેસર કિરણથી પિગળવું — ખૂબ ચોક્કસ, પાતળો HAZ.",
         "**ઇલેક્ટ્રોન બીમ વેલ્ડિંગ (EBW):** વેક્યુમમાં ઇલેક્ટ્રોનની ધારા — ઊંડું પેનિટ્રેશન.",
@@ -345,7 +345,7 @@ def build(b):
     b.tier_bar("TIER 1 — દર વર્ષે આવે", "સૌથી પહેલા આ પૂરા કરો")
 
     b.qhead("Q1(c)", 7, "વેલ્ડિંગ, બ્રેઝિંગ અને સોલ્ડરિંગની તુલના વિવિધ પ્રક્રિયા પરિમાણોના સંદર્ભમાં કરો.",
-            "Compare welding, brazing, and soldering processes in terms of various process parameters.", "J-23, M-25, D-25, M-26, M-23 · 5 વખત")
+            "Compare welding, brazing, and soldering processes in terms of various process parameters.", "Jul-23, May-25, Dec-25, May-26, Mar-23 · 5 વખત")
     b.h3("(1) પરિચય")
     b.para("ત્રણેય ધાતુ જોડવાની પ્રક્રિયાઓ છે, પણ ફિલર ધાતુના ગલનબિંદુ અને બેઝ મેટલ પિગળે છે કે નહીં એમાં ફરક છે. વેલ્ડિંગમાં બેઝ મેટલ પિગળે છે; બ્રેઝિંગ/સોલ્ડરિંગમાં ફક્ત ફિલર પિગળે છે.")
     b.table(
@@ -376,7 +376,7 @@ def build(b):
     b.trick("5 વખત પૂછાયેલો આ સૌથી 'સુરક્ષિત' 7 માર્ક્સનો પ્રશ્ન છે — ટેબલ દોરો, 8 પંક્તિ ભરો, નીચે 2 લાઇન ઉમેરો. પૂરા 7 માર્ક્સ.")
 
     b.qhead("Q2(c)", 7, "આર્ક વેલ્ડિંગનું સિદ્ધાંત સ્વચ્છ આકૃતિ સાથે સમજાવો અને તેના ફાયદા, ગેરફાયદા તથા ઉપયોગ જણાવો.",
-            "Explain working principle of Arc welding with neat sketch. Give advantages, disadvantages and uses.", "J-24, D-24, D-25 · 3 વખત")
+            "Explain working principle of Arc welding with neat sketch. Give advantages, disadvantages and uses.", "Jun-24, Dec-24, Dec-25 · 3 વખત")
     b.h3("(1) સિદ્ધાંત")
     b.bullets([
         "બે ધાતુના છેડા વચ્ચે ઊંચો કરંટ પસાર કરતાં હવાનું અંતર તૂટે અને ધાતુના બાષ્પ સાથે આર્ક (ઇલેક્ટ્રિક સ્પાર્ક) બને.",
@@ -408,7 +408,7 @@ def build(b):
     b.trick("આકૃતિમાં 'આર્ક' લખવાનું ભૂલશો નહીં — પરીક્ષક ત્યાં જ જુએ. પોલેરિટી (DCEN/DCEP) નો ઉલ્લેખ કરો તો એક્સ્ટ્રા ઇમ્પ્રેશન.")
 
     b.qhead("Q3(c)", 7, "સ્પોટ વેલ્ડિંગ અને સીમ વેલ્ડિંગનું સિદ્ધાંત આકૃતિ સાથે સમજાવો.",
-            "State working of resistance welding process & explain Spot / Seam welding with neat sketch.", "M-23, J-23, D-24, M-25, M-26 · 5 વખત")
+            "State working of resistance welding process & explain Spot / Seam welding with neat sketch.", "Mar-23, Jul-23, Dec-24, May-25, May-26 · 5 વખત")
     b.h3("(1) રેઝિસ્ટન્સ વેલ્ડિંગનું સિદ્ધાંત")
     b.bullets([
         "જ્યારે ઊંચો કરંટ ધાતુમાંથી પસાર થાય ત્યારે સંપર્ક અવરોધ (R) ને કારણે ઉષ્મા ઉત્પન્ન થાય: **H = I² R t**.",
@@ -436,7 +436,7 @@ def build(b):
     b.trick("H = I²Rt ફોર્મ્યુલા લખવું ફરજિયાત. સ્પોટ = ટપકું, સીમ = સતત લાઇન — બે આકૃતિ દોરો, 7 માર્ક્સ પક્કા.")
 
     b.qhead("Q4(c)", 7, "ઓક્સી-એસિટિલિન ગેસ વેલ્ડિંગનું સિદ્ધાંત, સાધનો અને કાર્યપદ્ધતિ આકૃતિ સાથે સમજાવો.",
-            "Explain working principle of Oxy-acetylene welding with neat sketch / gas welding techniques.", "J-24, M-26, M-23, J-23 · 4 વખત")
+            "Explain working principle of Oxy-acetylene welding with neat sketch / gas welding techniques.", "Jun-24, May-26, Mar-23, Jul-23 · 4 વખત")
     b.h3("(1) સિદ્ધાંત")
     b.bullets([
         "એસિટિલિન (C2H2) ઓક્સિજનમાં બળે ત્યારે ખૂબ ઉષ્મા મળે: **2C2H2 + 5O2 » 4CO2 + 2H2O + ઉષ્મા**.",
@@ -468,7 +468,7 @@ def build(b):
     b.trick("રિએક્શન 2C2H2 + 5O2 લખો અને 'ઓક્સિજન વધુ = ઓક્સિડાઇઝિંગ, એસિટિલિન વધુ = કાર્બ્યુરાઇઝિંગ' નોંધ ઉમેરો.")
 
     b.qhead("Q5(c)", 7, "થર્મિટ વેલ્ડિંગ સંપૂર્ણ સમજાવો અને રેલ જોડવા માટે કેમ યોગ્ય છે તે જણાવો.",
-            "Select appropriate welding process to join rail track and explain it.", "M-23, D-25, M-26 · 3 વખત")
+            "Select appropriate welding process to join rail track and explain it.", "Mar-23, Dec-25, May-26 · 3 વખત")
     b.h3("(1) યોગ્ય પ્રક્રિયાની પસંદગી")
     b.bullets([
         "રેલનો ક્રોસ-સેક્શન મોટો છે અને ટ્રેક પર જ જોડવાનું હોય છે — ત્યાં પાવર સપ્લાય મળે નહીં.",
@@ -501,7 +501,7 @@ def build(b):
     b.tier_bar("TIER 2 — વારંવાર રિપીટ", "2 થી 3 વખત", color=(70, 96, 138))
 
     b.qhead("Q6(c)", 7, "વેલ્ડિંગ ખામી એટલે શું? કોઈપણ ચાર ખામીના કારણ અને ઉપાય સમજાવો.",
-            "What is welding defect? Explain any four with causes and remedies.", "J-23, M-25")
+            "What is welding defect? Explain any four with causes and remedies.", "Jul-23, May-25")
     b.h3("(1) વ્યાખ્યા")
     b.para("વેલ્ડિંગ પછી જોડાણની તાકાત, આકાર કે સપાટીમાં જે ખામી રહી જાય અને જેના કારણે ભાગ નકામો ગણાય તેને વેલ્ડિંગ ખામી કહે છે.")
     b.table(
@@ -526,7 +526,7 @@ def build(b):
     b.trick("ટેબલમાં 'ખામી | કારણ | ઉપાય' ત્રણ કોલમ બનાવો. 5 પંક્તિ ભરો — પરીક્ષકને ટેબલ ગમે અને 7 માર્ક્સ પૂરા.")
 
     b.qhead("Q7(c)", 7, "મેટલ જોઇનિંગ પ્રક્રિયાઓમાં સેફ્ટીનું મહત્વ સમજાવો અને સેફ્ટી ઇક્વિપમેન્ટની યાદી આપો.",
-            "Discuss the importance of safety and various safety equipment in metal joining processes.", "D-25, M-26, M-25")
+            "Discuss the importance of safety and various safety equipment in metal joining processes.", "Dec-25, May-26, May-25")
     b.h3("(1) જોખમોની ઓળખ")
     b.bullets([
         "**આર્ક/જ્યોતનું કિરણ:** UV અને ઇન્ફ્રારેડ — આંખ અને ચામડી બળે (arc eye).",
@@ -560,7 +560,7 @@ def build(b):
     b.tier_bar("TIER 3 — નવો સિલેબસ ટોપિક", "પણ 100% તૈયારી રાખો", color=(110, 74, 140))
 
     b.qhead("Q8(c)", 7, "ગેસ વેલ્ડિંગ ટેકનિક (ડાબે-કમ અને જમણે-કમ) આકૃતિ સાથે સમજાવો.",
-            "State gas welding techniques and describe in brief giving sketch of each.", "J-23")
+            "State gas welding techniques and describe in brief giving sketch of each.", "Jul-23")
     b.bullets([
         "**લેફ્ટવર્ડ (forehand):** ટોર્ચ જમણી બાજુથી ડાબે ખસે? ના — ટોર્ચ ડાબેથી જમણે ખસે અને ફિલર રોડ આગળ રહે; પાતળી શીટ (1–3 mm) માટે.",
         "**રાઇટવર્ડ (backhand):** ટોર્ચ જમણેથી ડાબે ખસે અને ફિલર રોડ પાછળ રહે; જાડી શીટ (3 mm થી વધુ), ઊંડું પેનિટ્રેશન, ઓછો ગેસ.",
@@ -572,7 +572,7 @@ def build(b):
     b.trick("બંને ટેકનિકની એક-એક નાની આકૃતિ દોરો: ટોર્ચનું તીર + ફિલર રોડની સ્થિતિ. આકૃતિ હોય તો 7માંથી 5 ગેરંટી.")
 
     b.qhead("Q9(c)", 7, "એડવાન્સ્ડ વેલ્ડિંગ પ્રક્રિયાઓ જણાવો અને કોઈ એક વિગતવાર સમજાવો.",
-            "State different advanced welding processes and explain any one in detail with figures.", "D-24")
+            "State different advanced welding processes and explain any one in detail with figures.", "Dec-24")
     b.bullets([
         "**લેસર બીમ વેલ્ડિંગ:** ફોકસ્ડ લેસર — ખૂબ ચોક્કસ, ઓછો HAZ, ઓટોમેશન માટે ઉત્તમ.",
         "**ઇલેક્ટ્રોન બીમ વેલ્ડિંગ:** વેક્યુમમાં — ઊંડું પેનિટ્રેશન, થર્મલ ડિસ્ટોર્શન ઓછું.",
