@@ -712,21 +712,31 @@ def extrusion(g: G):
 
 
 def wire_drawing(g: G):
-    g.poly([(42, 10), (48, 13), (48, 27), (42, 30)], fill=LIGHT)
-    g.rect(26, 18.4, 16, 3.2, 0.4, fill=WARM)
-    g.rect(48, 19.2, 18, 1.6, 0.4, fill=HOT)
-    g.circle(74, 20, 7, 0.55, INK, fill=LIGHT)
-    g.circle(74, 20, 2.0, 0.35)
-    g.arrow(66, 30, 72, 26, 0.35, SAFF)
-    g.dim(30, 14, 30, 18.4, "d1")
-    g.dim(58, 15, 58, 19.2, "d2")
-    g.lab_l(42, 20, 8.0, "ડાઇ (કોનિકલ)")
-    g.lab_l(26.5, 20, 17.0, "વાયર (જાડો)")
-    g.lab_l(74, 20, 26.0, "કેપ્સ્ટન ડ્રમ")
-    g.lab_r(66, 19.2, 8.0, "વાયર (પાતળો)")
-    g.lab_r(76, 30, 17.0, "પુલિંગ બળ")
-    g.lab_r(52, 22, 26.0, "d2 < d1")
-    g.txt(50, 40.5, "દરેક પાસમાં વ્યાસ ઘટે, લંબાઈ વધે — કોલ્ડ વર્કિંગ", 5.4, GREY)
+    # die block
+    g.poly([(44, 12), (50, 15), (50, 29), (44, 32)], fill=LIGHT)
+    # thick wire entering
+    g.rect(16, 20.4, 28, 3.2, 0.4, fill=WARM)
+    # thin wire leaving
+    g.rect(50, 21.2, 22, 1.6, 0.4, fill=HOT)
+    # capstan drum
+    g.circle(78, 22, 6.5, 0.55, INK, fill=LIGHT)
+    g.circle(78, 22, 2.0, 0.35)
+    # pull arrow
+    g.arrow(70, 33, 75, 29, 0.35, SAFF)
+    # dims
+    g.dim(20, 15.5, 20, 20.4, "d1")
+    g.dim(62, 16.5, 62, 21.2, "d2")
+    # labels (top row, short words, no overlap)
+    g.txt(14, 6.5, "જાડો વાયર", 6.2, INK, False, "L")
+    g.txt(52, 6.5, "ડાઇ (કોનિકલ)", 6.2, INK, False, "L")
+    g.txt(74, 10.5, "પાતળો વાયર", 6.2, INK, False, "R")
+    g.txt(80, 35.5, "કેપ્સ્ટન ડ્રમ", 6.2, INK, False, "C")
+    g.txt(58, 35.5, "પુલિંગ બળ", 6.0, SAFF, False, "C")
+    # leaders
+    for (u, v1, v2) in ((26, 8.0, 19.6), (58, 8.0, 12.0), (70, 21.0, 20.4)):
+        g.line(u, v1, u, v2, 0.18, GREY)
+    g.line(78, 28.5, 78, 33.0, 0.18, GREY)
+    g.txt(50, 41.0, "દરેક પાસમાં વ્યાસ ઘટે, લંબાઈ વધે — કોલ્ડ વર્કિંગ", 5.4, GREY)
 
 
 def blasted_sheet(g: G):
